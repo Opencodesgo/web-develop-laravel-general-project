@@ -129,7 +129,6 @@ abstract class Calculator
 
     /**
      * Negates a number.
-	 * 否定一个数字
      */
     final public function neg(string $n) : string
     {
@@ -248,7 +247,7 @@ abstract class Calculator
 
     /**
      * Returns the modular multiplicative inverse of $x modulo $m.
-	 * 返回$x模$m的模乘法逆
+	 * 返回$x模$m的模乘法逆。
      *
      * If $x has no multiplicative inverse mod m, this method must return null.
 	 * 如果$x没有对m取模的乘法逆，则此方法必须返回null。
@@ -290,11 +289,10 @@ abstract class Calculator
 
     /**
      * Returns the greatest common divisor of the two numbers.
-	 * 返回两个数的最大公约数。
+	 * 返回两个数的最大公约数
      *
      * This method can be overridden by the concrete implementation if the underlying library
      * has built-in support for GCD calculations.
-	 * 如果底层库对GCD计算有内置支持,那么该方法就可以被具体的实现覆盖。
      *
      * @return string The GCD, always positive, or zero if both arguments are zero.
      */
@@ -343,7 +341,6 @@ abstract class Calculator
      *
      * This method can be overridden by the concrete implementation if the underlying library
      * has built-in support for base conversion.
-	 * 如果底层库对基本转换有内置支持,那么该方法就可以被具体的实现覆盖。
      *
      * @param string $number The number, positive or zero, non-empty, case-insensitively validated for the given base.
      * @param int    $base   The base of the number, validated from 2 to 36.
@@ -361,7 +358,6 @@ abstract class Calculator
      *
      * This method can be overridden by the concrete implementation if the underlying library
      * has built-in support for base conversion.
-	 * 如果底层库对基本转换有内置支持,那么该方法就可以被具体的实现覆盖。
      *
      * @param string $number The number to convert, following the Calculator conventions.
      * @param int    $base   The base to convert to, validated from 2 to 36.
@@ -464,7 +460,7 @@ abstract class Calculator
 
     /**
      * Performs a rounded division.
-	 * 执行四舍五入除法
+	 * 执行四舍五入除法。
      *
      * Rounding is performed when the remainder of the division is not zero.
 	 * 当除法的其余部分不为零时,就会进行舍入。
@@ -555,7 +551,6 @@ abstract class Calculator
      *
      * This method can be overridden by the concrete implementation if the underlying library
      * has built-in support for bitwise operations.
-	 * 如果底层库内置支持bitwise操作,那么该方法可以被具体的实现覆盖。
      */
     public function and(string $a, string $b) : string
     {
@@ -568,7 +563,6 @@ abstract class Calculator
      *
      * This method can be overridden by the concrete implementation if the underlying library
      * has built-in support for bitwise operations.
-	 * 如果底层库内置支持bitwise操作,那么该方法可以被具体的实现覆盖。
      */
     public function or(string $a, string $b) : string
     {

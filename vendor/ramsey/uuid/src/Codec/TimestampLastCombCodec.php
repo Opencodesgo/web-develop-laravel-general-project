@@ -19,6 +19,7 @@ namespace Ramsey\Uuid\Codec;
 
 /**
  * TimestampLastCombCodec encodes and decodes COMBs, with the timestamp as the last 48 bits
+ * TimestampLastCombCodec对COMBs进行编码和解码，时间戳作为最后48位。
  *
  * The CombGenerator when used with the StringCodec (and, by proxy, the TimestampLastCombCodec) adds the timestamp to
  * the last 48 bits of the COMB. The TimestampLastCombCodec is provided for the sake of consistency. In practice, it is

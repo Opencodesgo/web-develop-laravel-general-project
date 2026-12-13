@@ -45,6 +45,7 @@ interface PrettyPrinter {
      *
      * The format preservation is best effort. For some changes to the AST the formatting will not
      * be preserved (at least not locally).
+	 * 格式保存是最好的努力。对于一些对AST的更改,格式将不会被保存(至少在本地)。
      *
      * In order to use this method a number of prerequisites must be satisfied:
      *  * The startTokenPos and endTokenPos attributes in the lexer must be enabled.

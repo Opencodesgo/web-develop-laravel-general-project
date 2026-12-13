@@ -23,6 +23,7 @@ use ReflectionMethod;
 /**
  * Reflection information, and therefore DocBlock information, is static within
  * a single PHP process. It is therefore okay to use a Singleton registry here.
+ * 反射信息,因此DocBlock信息,在一个PHP过程中是静态的。因此,在这里使用单例注册表是可以的。
  *
  * @internal This class is not covered by the backward compatibility promise for PHPUnit
  */

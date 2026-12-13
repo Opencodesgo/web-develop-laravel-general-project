@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，PHP，抽象Php进程
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -91,6 +96,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Defines if should use STDERR redirection or not.
+	 * 定义是否应该使用STDERR重定向。
      *
      * Then $stderrRedirection is TRUE, STDERR is redirected to STDOUT.
      */
@@ -101,6 +107,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Returns TRUE if uses STDERR redirection or FALSE if not.
+	 * 如果使用STDERR重定向或错误返回TRUE
      */
     public function useStderrRedirection(): bool
     {
@@ -109,6 +116,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Sets the input string to be sent via STDIN.
+	 * 设置通过STDIN发送的输入字符串
      */
     public function setStdin(string $stdin): void
     {
@@ -117,6 +125,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Returns the input string to be sent via STDIN.
+	 * 返回通过STDIN发送的输入字符串
      */
     public function getStdin(): string
     {
@@ -125,6 +134,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Sets the string of arguments to pass to the php job.
+	 * 设置传递到php工作的参数串
      */
     public function setArgs(string $args): void
     {
@@ -133,6 +143,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Returns the string of arguments to pass to the php job.
+	 * 返回到php作业的参数串
      */
     public function getArgs(): string
     {
@@ -141,6 +152,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Sets the array of environment variables to start the child process with.
+	 * 设置启动子进程的环境变量数组
      *
      * @param array<string, string> $env
      */
@@ -151,6 +163,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Returns the array of environment variables to start the child process with.
+	 * 返回启动子进程的环境变量数组
      */
     public function getEnv(): array
     {
@@ -159,6 +172,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Sets the amount of seconds to wait before timing out.
+	 * 在超时前设置数秒
      */
     public function setTimeout(int $timeout): void
     {
@@ -167,6 +181,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Returns the amount of seconds to wait before timing out.
+	 * 在超时前返回时间
      */
     public function getTimeout(): int
     {
@@ -175,6 +190,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Runs a single test in a separate PHP process.
+	 * 在一个单独的PHP过程中运行一个测试
      *
      * @throws InvalidArgumentException
      */
@@ -201,6 +217,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Returns the command based into the configurations.
+	 * 返回基于配置的命令
      */
     public function getCommand(array $settings, ?string $file = null): string
     {
@@ -252,6 +269,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Runs a single job (PHP code) using a separate PHP process.
+	 * 使用单独的PHP进程运行单个作业(PHP代码)
      */
     abstract public function runJob(string $job, array $settings = []): array;
 
@@ -268,6 +286,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Processes the TestResult object from an isolated process.
+	 * 从隔离过程处理测试结果对象
      *
      * @throws InvalidArgumentException
      */
@@ -394,6 +413,7 @@ abstract class AbstractPhpProcess
 
     /**
      * Gets the thrown exception from a PHPUnit\Framework\TestFailure.
+	 * 从PHPUnit \ Framework \ TestFailure获取抛出的异常
      *
      * @see https://github.com/sebastianbergmann/phpunit/issues/74
      */

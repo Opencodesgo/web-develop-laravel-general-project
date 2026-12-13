@@ -114,6 +114,7 @@ class Shell extends Application
      *
      * This is used by the psysh bin to decide whether to start a shell on boot,
      * or to simply autoload the library.
+	 * psysh 二进制程序会利用它来判断在启动时是否打开一个 shell，还是仅仅自动加载该库。
      */
     public static function isIncluded(array $trace): bool
     {
@@ -161,7 +162,7 @@ class Shell extends Application
 
     /**
      * Adds a command object.
-	 * 添加命令对象。
+	 * 添加命令对象
      *
      * {@inheritdoc}
      *
@@ -244,6 +245,7 @@ class Shell extends Application
     {
         // Store the Commands Matcher for later. If more commands are added,
         // we'll update the Commands Matcher too.
+		// 将命令匹配器保存起来，以便稍后使用。如果添加了更多命令，我们也会同步更新命令匹配器。
         $this->commandsMatcher = new CommandsMatcher($this->all());
 
         return [
@@ -335,6 +337,7 @@ class Shell extends Application
     public function run(?InputInterface $input = null, ?OutputInterface $output = null): int
     {
         // We'll just ignore the input passed in, and set up our own!
+		// 我们将忽略传入的输入，并设置我们自己的输入！
         $input = new ArrayInput([]);
 
         if ($output === null) {
@@ -378,10 +381,11 @@ class Shell extends Application
 
     /**
      * Run PsySH in interactive mode.
-	 * 在交互模式下运行PsySH
+	 * 在交互模式下运行PsySH。
      *
      * Initializes tab completion and readline history, then spins up the
      * execution loop.
+	 * 初始化标签补全和 readline 历史记录，然后启动执行循环。
      *
      * @throws \Throwable if thrown via the `throw-up` command
      *
@@ -406,6 +410,7 @@ class Shell extends Application
             throw $e->getPrevious();
         } catch (BreakException $e) {
             // The ProcessForker throws a BreakException to finish the main thread.
+			// ProcessForker抛出一个BreakException来结束主线程
         }
 
         return 0;

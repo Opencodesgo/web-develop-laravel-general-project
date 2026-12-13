@@ -1,4 +1,7 @@
 <?php
+/**
+ * Psy，Readline，Hoa，事件源
+ */
 
 /**
  * Hoa

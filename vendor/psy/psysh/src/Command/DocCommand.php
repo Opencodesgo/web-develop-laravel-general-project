@@ -84,6 +84,7 @@ HELP
         }
 
         // Maybe include the declaring class
+		// 可能包括声明类
         if ($reflector instanceof \ReflectionMethod || $reflector instanceof \ReflectionProperty) {
             $output->writeln(SignatureFormatter::format($reflector->getDeclaringClass()));
         }
@@ -126,6 +127,7 @@ HELP
         }
 
         // Set some magic local variables
+		// 设置一些神奇的局部变量
         $this->setCommandScopeVariables($reflector);
 
         return 0;
@@ -174,6 +176,7 @@ HELP
      * traits and parent classes. Passing a Method or PropertyReflector will
      * yield Reflectors for the same-named method or property on all traits and
      * parent classes.
+	 * 例如，传入 Class、Object 或 TraitReflector 会返回所有特性及父类。传入 Method 或 PropertyReflector 则会返回所有特性和父类中同名方法或属性的 Reflectors。
      *
      * @return \Generator a whole bunch of \Reflector instances
      */

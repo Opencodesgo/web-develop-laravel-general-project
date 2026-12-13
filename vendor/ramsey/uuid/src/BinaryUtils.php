@@ -19,7 +19,7 @@ namespace Ramsey\Uuid;
 
 /**
  * Provides binary math utilities
- * 提供二进制数学实用程序
+ * 提供二进制数学实用程序。
  */
 class BinaryUtils
 {
@@ -42,7 +42,7 @@ class BinaryUtils
 
     /**
      * Applies the version field to the 16-bit `time_hi_and_version` field
-	 * 将version字段应用于16位‘ time_hi_and_version ’字段
+	 * 将version字段应用于16位‘ time_hi_and_version ’字段。
      *
      * @link https://www.rfc-editor.org/rfc/rfc9562#section-4.2 RFC 9562, 4.2. Version Field
      *

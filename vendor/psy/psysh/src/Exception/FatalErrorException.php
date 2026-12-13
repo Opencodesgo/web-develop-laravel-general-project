@@ -36,6 +36,7 @@ class FatalErrorException extends \ErrorException implements Exception
     public function __construct($message = '', $code = 0, $severity = 1, $filename = null, $lineno = null, ?\Throwable $previous = null)
     {
         // Since these are basically always PHP Parser Node line numbers, treat -1 as null.
+		// 因为这些基本上都是PHP解析器节点线号,将-1作为null。
         if ($lineno === -1) {
             $lineno = null;
         }

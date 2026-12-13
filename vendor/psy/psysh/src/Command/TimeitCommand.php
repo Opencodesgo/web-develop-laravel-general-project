@@ -32,6 +32,7 @@ class TimeitCommand extends Command
     const AVG_RESULT_MSG = '<info>Command took %.6f seconds on average (%.6f median; %.6f total) to complete.</info>';
 
     // All times stored as nanoseconds!
+	// 所有时间都储存在纳米秒内!
     private static ?int $start = null;
     private static array $times = [];
 

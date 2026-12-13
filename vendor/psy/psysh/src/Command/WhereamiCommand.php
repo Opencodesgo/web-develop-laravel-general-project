@@ -65,7 +65,7 @@ HELP
 
     /**
      * Obtains the correct stack frame in the full backtrace.
-	 * 在完整回溯中获取正确的堆栈帧。
+	 * 在完整回溯中获取正确的堆栈帧
      *
      * @return array
      */

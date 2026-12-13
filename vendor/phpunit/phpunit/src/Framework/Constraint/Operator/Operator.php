@@ -54,6 +54,7 @@ abstract class Operator extends Constraint
 
     /**
      * Returns true if the $constraint needs to be wrapped with braces.
+	 * 如果$约束需要用大括号包装，则返回true。
      */
     protected function constraintNeedsParentheses(Constraint $constraint): bool
     {

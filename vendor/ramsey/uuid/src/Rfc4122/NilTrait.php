@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，NilTrait
+ */
 
 /**
  * This file is part of the ramsey/uuid library
@@ -16,6 +19,7 @@ namespace Ramsey\Uuid\Rfc4122;
 
 /**
  * Provides common functionality for nil UUIDs
+ * 为nil uid提供通用功能。
  *
  * @immutable
  */
@@ -23,6 +27,7 @@ trait NilTrait
 {
     /**
      * Returns the bytes that comprise the fields
+	 * 返回组成字段的字节
      *
      * @pure
      */
@@ -30,6 +35,7 @@ trait NilTrait
 
     /**
      * Returns true if the byte string represents a nil UUID
+	 * 如果字节字符串表示nil UUID，则返回true。
      */
     public function isNil(): bool
     {

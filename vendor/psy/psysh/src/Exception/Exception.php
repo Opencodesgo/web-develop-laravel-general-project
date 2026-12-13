@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，异常，异常
+ * Psy，异常，Exception
  */
 
 /*
@@ -25,6 +25,7 @@ interface Exception
 	 * 这是唯一的事情，真的…
      *
      * Return a raw (unformatted) version of the message.
+	 * 返回一个原始(未格式化的)消息版本。
      *
      * @return string
      */

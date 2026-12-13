@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，文本UI，XML配置，加载器
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -322,6 +327,7 @@ final class Loader
         }
 
         // Matches the following on Windows:
+		// 在Windows上匹配以下内容：
         //  - \\NetworkComputer\Path
         //  - \\.\D:
         //  - \\.\c:

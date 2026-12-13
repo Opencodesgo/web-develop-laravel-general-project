@@ -145,6 +145,7 @@ final class RepositoryBuilder
      *
      * Accepts either a reader instance, or a class-string for an adapter. If
      * the adapter is not supported, then we silently skip adding it.
+	 * 接受一个读取器实例,或者一个适配器的类字符串。如果不支持适配器,那么我们就会默默地跳过添加它。
      *
      * @param \Dotenv\Repository\Adapter\ReaderInterface|string $reader
      *
@@ -179,6 +180,7 @@ final class RepositoryBuilder
      *
      * Accepts either a writer instance, or a class-string for an adapter. If
      * the adapter is not supported, then we silently skip adding it.
+	 * 接受一个写入实例,或者一个适配器的类字符串。如果不支持适配器,那么我们就会默默地跳过添加它。
      *
      * @param \Dotenv\Repository\Adapter\WriterInterface|string $writer
      *
@@ -214,6 +216,7 @@ final class RepositoryBuilder
      * Accepts either an adapter instance, or a class-string for an adapter. If
      * the adapter is not supported, then we silently skip adding it. We will
      * add the adapter as both a reader and a writer.
+	 * 接受适配器实例或适配器的类字符串。如果不支持适配器,那么我们就会默默地跳过添加它。我们将添加适配器作为读者和作者。
      *
      * @param \Dotenv\Repository\Adapter\WriterInterface|string $adapter
      *

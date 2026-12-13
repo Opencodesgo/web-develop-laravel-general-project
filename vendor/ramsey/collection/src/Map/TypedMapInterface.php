@@ -20,6 +20,7 @@ namespace Ramsey\Collection\Map;
 /**
  * A `TypedMapInterface` represents a map of elements where key and value are
  * typed.
+ * `TypedMapInterface` 表示一个键和值均有类型的元素映射。
  *
  * @template K of array-key
  * @template T

@@ -1,4 +1,7 @@
 <?php
+/**
+ * Psy，Readline，Hoa，文件链接读取
+ */
 
 /**
  * Hoa

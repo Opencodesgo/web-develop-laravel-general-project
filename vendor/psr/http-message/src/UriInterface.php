@@ -33,6 +33,7 @@ interface UriInterface
 	 * 检索URI的模式组件。
      *
      * If no scheme is present, this method MUST return an empty string.
+	 * 如果没有方案,此方法必须返回空字符串。
      *
      * The value returned MUST be normalized to lowercase, per RFC 3986
      * Section 3.1.
@@ -51,6 +52,7 @@ interface UriInterface
      *
      * If no authority information is present, this method MUST return an empty
      * string.
+	 * 如果没有权限信息,这种方法必须返回一个空字符串。
      *
      * The authority syntax of the URI is:
      *
@@ -72,6 +74,7 @@ interface UriInterface
      *
      * If no user information is present, this method MUST return an empty
      * string.
+	 * 如果没有用户信息,这种方法必须返回一个空字符串。
      *
      * If a user is present in the URI, this will return that value;
      * additionally, if the password is also present, it will be appended to the
@@ -89,6 +92,7 @@ interface UriInterface
 	 * 检索URI的主机组件。
      *
      * If no host is present, this method MUST return an empty string.
+	 * 如果没有主机存在,此方法必须返回一个空字符串。
      *
      * The value returned MUST be normalized to lowercase, per RFC 3986
      * Section 3.2.2.
@@ -105,6 +109,7 @@ interface UriInterface
      * If a port is present, and it is non-standard for the current scheme,
      * this method MUST return it as an integer. If the port is the standard port
      * used with the current scheme, this method SHOULD return null.
+	 * 如果端口是存在的,而它是当前方案的非标准,此方法必须将其返回为一个整数。如果端口是使用当前方案的标准端口,那么该方法应该返回null。
      *
      * If no port is present, and no scheme is present, this method MUST return
      * a null value.
@@ -118,10 +123,12 @@ interface UriInterface
 
     /**
      * Retrieve the path component of the URI.
+	 * 检索URI的路径组件。
      *
      * The path can either be empty or absolute (starting with a slash) or
      * rootless (not starting with a slash). Implementations MUST support all
      * three syntaxes.
+	 * 这条路径要么是空的,要么是绝对的(从斜杠开始)或无根(不从斜杠开始)。实现必须支持这三种合成税。
      *
      * Normally, the empty path "" and absolute path "/" are considered equal as
      * defined in RFC 7230 Section 2.7.3. But this method MUST NOT automatically
@@ -145,8 +152,10 @@ interface UriInterface
 
     /**
      * Retrieve the query string of the URI.
+	 * 检索URI的查询字符串。
      *
      * If no query string is present, this method MUST return an empty string.
+	 * 如果没有查询字符串,此方法必须返回一个空字符串。
      *
      * The leading "?" character is not part of the query and MUST NOT be
      * added.
@@ -167,6 +176,7 @@ interface UriInterface
 
     /**
      * Retrieve the fragment component of the URI.
+	 * 检索URI的片段组件。
      *
      * If no fragment is present, this method MUST return an empty string.
      *
@@ -185,6 +195,7 @@ interface UriInterface
 
     /**
      * Return an instance with the specified scheme.
+	 * 用指定的方案返回实例。
      *
      * This method MUST retain the state of the current instance, and return
      * an instance that contains the specified scheme.

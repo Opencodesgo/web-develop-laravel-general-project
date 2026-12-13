@@ -177,7 +177,7 @@ class ProgressIndicator
 
     /**
      * Gets the placeholder formatter for a given name (including the delimiter char like %).
-	 * 获取给定名称的占位符格式化程序（包括分隔符字符，如%）
+	 * 获取给定名称的占位符格式化程序（包括分隔符字符，如%）。
      */
     public static function getPlaceholderFormatterDefinition(string $name): ?callable
     {

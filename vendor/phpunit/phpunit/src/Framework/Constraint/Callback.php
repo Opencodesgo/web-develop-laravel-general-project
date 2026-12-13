@@ -46,6 +46,7 @@ final class Callback extends Constraint
     /**
      * Evaluates the constraint for parameter $value. Returns true if the
      * constraint is met, false otherwise.
+	 * 评估$值的约束。如果约束被满足,则返回true,否则将是假的。
      *
      * @param mixed $other value or object to evaluate
      *

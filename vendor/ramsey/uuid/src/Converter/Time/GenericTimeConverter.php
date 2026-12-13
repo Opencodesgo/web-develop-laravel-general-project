@@ -31,7 +31,7 @@ use const STR_PAD_LEFT;
 
 /**
  * GenericTimeConverter uses the provided calculator to calculate and convert time values
- * GenericTimeConverter 使用提供的计算器来计算和转换时间值
+ * GenericTimeConverter 使用提供的计算器来计算和转换时间值。
  *
  * @immutable
  */
@@ -39,17 +39,19 @@ class GenericTimeConverter implements TimeConverterInterface
 {
     /**
      * The number of 100-nanosecond intervals from the Gregorian calendar epoch to the Unix epoch.
-	 * 从公历历纪元到Unix纪元的100纳秒间隔数。
+	 * 从公历历纪元到Unix纪元的100纳秒间隔数
      */
     private const GREGORIAN_TO_UNIX_INTERVALS = '122192928000000000';
 
     /**
      * The number of 100-nanosecond intervals in one second.
+	 * 一秒钟内100纳秒间隔的次数
      */
     private const SECOND_INTERVALS = '10000000';
 
     /**
      * The number of 100-nanosecond intervals in one microsecond.
+	 * 一微秒内100纳秒间隔的次数
      */
     private const MICROSECOND_INTERVALS = '10';
 
@@ -63,12 +65,14 @@ class GenericTimeConverter implements TimeConverterInterface
         $timestamp = new Time($seconds, $microseconds);
 
         // Convert the seconds into a count of 100-nanosecond intervals.
+		// 将秒转换为100纳秒间隔的计数
         $sec = $this->calculator->multiply(
             $timestamp->getSeconds(),
             new IntegerObject(self::SECOND_INTERVALS), /** @phpstan-ignore possiblyImpure.new */
         );
 
         // Convert the microseconds into a count of 100-nanosecond intervals.
+		// 将微秒转换为100纳秒间隔的计数
         $usec = $this->calculator->multiply(
             $timestamp->getMicroseconds(),
             new IntegerObject(self::MICROSECOND_INTERVALS), /** @phpstan-ignore possiblyImpure.new */
@@ -78,6 +82,7 @@ class GenericTimeConverter implements TimeConverterInterface
          * Combine the intervals of seconds and microseconds and add the count of 100-nanosecond intervals from the
          * Gregorian calendar epoch to the Unix epoch. This gives us the correct count of 100-nanosecond intervals since
          * the Gregorian calendar epoch for the given seconds and microseconds.
+		 * 将秒间隔与微秒间隔合并，并将自公历纪元到 Unix 纪元之间的 100 纳秒间隔数加上该值。这样，我们就能得到给定秒数和微秒数自公历纪元以来的正确 100 纳秒间隔数。
          *
          * @var IntegerObject $uuidTime
          * @phpstan-ignore possiblyImpure.new

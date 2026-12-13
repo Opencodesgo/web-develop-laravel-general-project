@@ -20,7 +20,7 @@ use Symfony\Component\Console\Completion\CompletionSuggestions;
 
 /**
  * Eases the testing of command completion.
- * 简化命令完成的测试
+ * 简化命令完成的测试。
  *
  * @author Jérôme Tamarelle <jerome@tamarelle.net>
  */

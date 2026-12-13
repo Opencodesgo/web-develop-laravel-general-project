@@ -1,4 +1,7 @@
 <?php
+/**
+ * Psy，Readline，Hoa，控制台窗口
+ */
 
 /**
  * Hoa
@@ -38,6 +41,7 @@ namespace Psy\Readline\Hoa;
 
 /**
  * Allow to manipulate the window.
+ * 允许操作窗口。
  *
  * We can listen the event channel hoa://Event/Console/Window:resize to detect
  * if the window has been resized. Please, see the constructor documentation to
@@ -47,6 +51,7 @@ class ConsoleWindow implements EventSource
 {
     /**
      * Singleton (only for events).
+	 * 单例（仅用于事件）
      */
     private static $_instance = null;
 

@@ -1,4 +1,7 @@
 <?php
+/**
+ * Psy，Readline，Hoa，控制台光标
+ */
 
 /**
  * Hoa

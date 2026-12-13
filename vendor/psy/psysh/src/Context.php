@@ -20,6 +20,7 @@ namespace Psy;
  *
  * This class encapsulates the current variables, most recent return value and
  * exception, and the current namespace.
+ * 该类封装了当前变量、最近一次返回值和异常，以及当前命名空间。
  */
 class Context
 {
@@ -27,6 +28,7 @@ class Context
 
     // Include a very limited number of command-scope magic variable names.
     // This might be a bad idea, but future me can sort it out.
+	// 只包含极少数命令作用域的魔法变量名。这也许是个坏主意，但未来的我可以再处理。
     private const COMMAND_SCOPE_NAMES = [
         '__function', '__method', '__class', '__namespace', '__file', '__line', '__dir',
     ];

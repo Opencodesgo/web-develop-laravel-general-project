@@ -63,6 +63,7 @@ class Processor
 		// 删除字符集
         $css = preg_replace('/@charset "[^"]++";/', '', $css) ?? $css;
         // remove media queries
+		// 删除媒体查询
         $css = preg_replace('/@media [^{]*+{([^{}]++|{[^{}]*+})*+}/', '', $css) ?? $css;
 
         $css = str_replace(array("\r", "\n"), '', $css);

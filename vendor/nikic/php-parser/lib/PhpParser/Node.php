@@ -37,9 +37,10 @@ interface Node {
 
     /**
      * Gets line the node started in.
-	 * 获取节点开始所在的行
+	 * 获取节点开始所在的行。
      *
      * Requires the 'startLine' attribute to be enabled in the lexer (enabled by default).
+	 * 要求词法分析器中启用‘startLine’属性（默认启用）。
      *
      * @return int Start line (or -1 if not available)
      * @phpstan-return -1|positive-int
@@ -51,6 +52,7 @@ interface Node {
 	 * 获取节点结束的行。
      *
      * Requires the 'endLine' attribute to be enabled in the lexer (enabled by default).
+	 * 要求词法分析器中启用‘endLine’属性（默认为启用）。
      *
      * @return int End line (or -1 if not available)
      * @phpstan-return -1|positive-int
@@ -74,6 +76,7 @@ interface Node {
 	 * 获取作为此节点一部分的最后一个令牌的令牌偏移量。
      *
      * The offset is an index into the array returned by Lexer::getTokens().
+	 * 偏移量是Lexer::getTokens（）返回的数组的索引。
      *
      * Requires the 'endTokenPos' attribute to be enabled in the lexer (DISABLED by default).
      *
@@ -86,6 +89,7 @@ interface Node {
 	 * 获取作为此节点一部分的第一个字符的文件偏移量。
      *
      * Requires the 'startFilePos' attribute to be enabled in the lexer (DISABLED by default).
+	 * 要求在lexer中启用“startFilePos”属性(默认禁用)。
      *
      * @return int File start position (or -1 if not available)
      */
@@ -96,6 +100,7 @@ interface Node {
 	 * 获取作为该节点一部分的最后一个字符的文件偏移量。
      *
      * Requires the 'endFilePos' attribute to be enabled in the lexer (DISABLED by default).
+	 * 要求词法分析器中启用‘endFilePos’属性（默认为禁用）。
      *
      * @return int File end position (or -1 if not available)
      */
@@ -106,6 +111,7 @@ interface Node {
 	 * 获取直接在此节点前面的所有注释。
      *
      * The comments are also available through the "comments" attribute.
+	 * 注释也可以通过“comments”属性获得。
      *
      * @return Comment[]
      */
@@ -124,6 +130,7 @@ interface Node {
 	 * 设置节点的文档注释。
      *
      * This will either replace an existing doc comment or add it to the comments array.
+	 * 这将替换现有的文档注释或将其添加到注释数组中。
      *
      * @param Comment\Doc $docComment Doc comment to set
      */

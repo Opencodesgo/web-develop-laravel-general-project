@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，表达式，PreDec
+ */
+
 namespace PhpParser\Node\Expr;
 
 use PhpParser\Node\Expr;
@@ -10,6 +14,7 @@ class PreDec extends Expr {
 
     /**
      * Constructs a pre decrement node.
+	 * 构造预减量节点
      *
      * @param Expr $var Variable
      * @param array<string, mixed> $attributes Additional attributes

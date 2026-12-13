@@ -1,4 +1,7 @@
 <?php
+/**
+ * Termwind，异常，无效的子
+ */
 
 declare(strict_types=1);
 

@@ -19,7 +19,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 
 /**
  * Clear the Psy Shell.
- * 清除 Psy Shell
+ * 清除 Psy Shell。
  *
  * Just what it says on the tin.
  */

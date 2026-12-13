@@ -43,7 +43,7 @@ class BuilderFactory {
 
     /**
      * Creates a class builder.
-	 * 创建一个类构建器。
+	 * 创建一个类构建器
      *
      * @param string $name Name of the class
      *
@@ -55,7 +55,7 @@ class BuilderFactory {
 
     /**
      * Creates an interface builder.
-	 * 创建接口构建器。
+	 * 创建接口构建器
      *
      * @param string $name Name of the interface
      *

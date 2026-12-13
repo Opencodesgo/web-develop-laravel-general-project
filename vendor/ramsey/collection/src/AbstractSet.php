@@ -21,7 +21,7 @@ namespace Ramsey\Collection;
  * This class contains the basic implementation of a collection that does not
  * allow duplicated values (a set), to minimize the effort required to implement
  * this specific type of collection.
- * 这个类包含一个集合的基本实现。
+ * 该类包含不允许重复值的集合（即 Set）的基本实现，以尽量减少实现此类集合所需的努力。
  *
  * @template T
  * @extends AbstractCollection<T>

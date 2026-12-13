@@ -61,6 +61,7 @@ class ChoiceQuestion extends Question
 	 * 设置多选选项。
      *
      * When multiselect is set to true, multiple choices can be answered.
+	 * 当multiselect设置为true时，可以回答多个选项。
      *
      * @return $this
      */
@@ -108,6 +109,7 @@ class ChoiceQuestion extends Question
 	 * 为无效值设置错误消息。
      *
      * The error message has a string placeholder (%s) for the invalid value.
+	 * 错误消息为无效值提供了一个字符串占位符（%s）。
      *
      * @return $this
      */
@@ -129,6 +131,7 @@ class ChoiceQuestion extends Question
         return function ($selected) use ($choices, $errorMessage, $multiselect, $isAssoc) {
             if ($multiselect) {
                 // Check for a separated comma values
+				// 检查是否有逗号分隔的值
                 if (!preg_match('/^[^,]+(?:,[^,]+)*$/', (string) $selected, $matches)) {
                     throw new InvalidArgumentException(\sprintf($errorMessage, $selected));
                 }
@@ -174,6 +177,7 @@ class ChoiceQuestion extends Question
                 }
 
                 // For associative choices, consistently return the key as string:
+				// 对于关联选项，一致地以字符串形式返回键：
                 $multiselectChoices[] = $isAssoc ? (string) $result : $result;
             }
 

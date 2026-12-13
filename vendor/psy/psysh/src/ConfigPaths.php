@@ -30,6 +30,7 @@ class ConfigPaths
 	 * ConfigPaths构造函数。
      *
      * Optionally provide `configDir`, `dataDir` and `runtimeDir` overrides.
+	 * 可选地提供‘ configDir ’， ‘ dataDir ’和‘ runtimeDir ’覆盖。
      *
      * @see self::overrideDirs
      *
@@ -49,6 +50,7 @@ class ConfigPaths
      *
      * If a key is set but empty, the override will be removed. If it is not set
      * at all, any existing override will persist.
+	 * 如果设置了键但值为空，则覆盖项将被移除。如果该键完全未设置，则现有的覆盖项将保留。
      *
      * @param string[] $overrides Directory overrides
      */
@@ -137,6 +139,7 @@ class ConfigPaths
      * exists. If none of them exists, returns the highest precedence home
      * config directory (`%APPDATA%/PsySH` on Windows, `~/.config/psysh`
      * everywhere else).
+	 * 返回实际存在且优先级最高的主配置目录。
      *
      * @see self::homeConfigDir
      */
@@ -159,7 +162,7 @@ class ConfigPaths
 
     /**
      * Find real config files in config directories.
-	 * 在配置目录中查找真正的配置文件。
+	 * 在配置目录中查找真正的配置文件
      *
      * @param string[] $names Config file names
      *
@@ -172,7 +175,7 @@ class ConfigPaths
 
     /**
      * Get potential data directory paths.
-	 * 获取潜在的数据目录路径
+	 * 获取潜在的数据目录路径。
      *
      * If a `dataDir` option was explicitly set, returns an array containing
      * just that directory.
@@ -221,6 +224,7 @@ class ConfigPaths
         }
 
         // Fallback to a boring old folder in the system temp dir.
+		// 退回到系统临时目录中一个无聊的旧文件夹
         $runtimeDir = $this->getEnv('XDG_RUNTIME_DIR') ?: \sys_get_temp_dir();
 
         return \strtr($runtimeDir, '\\', '/').'/psysh';
@@ -309,6 +313,7 @@ class ConfigPaths
     /**
      * Given a list of directories, and a list of filenames, find the ones that
      * are real files.
+	 * 给定一个目录列表和一个文件名列表，找出其中真实存在的文件。
      *
      * @return string[]
      */
@@ -341,6 +346,7 @@ class ConfigPaths
     {
         if (!\is_dir($dir)) {
             // Just try making it and see if it works
+			// 试着做一下，看看是否有效。
             @\mkdir($dir, 0700, true);
         }
 
@@ -358,6 +364,7 @@ class ConfigPaths
 	 * 确保$file存在并且是可写的，必要时创建父目录。
      *
      * Generates E_USER_NOTICE error if either $file or its directory is not writable.
+	 * 如果$file或其目录不可写，则生成E_USER_NOTICE错误。
      *
      * @param string $file
      *

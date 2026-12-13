@@ -21,7 +21,7 @@ use RuntimeException as PhpRuntimeException;
 
 /**
  * Thrown to indicate a builder is unable to build a UUID
- * 抛出以指示构建器无法构建UUID
+ * 抛出以指示构建器无法构建UUID。
  */
 class UnableToBuildUuidException extends PhpRuntimeException implements UuidExceptionInterface
 {

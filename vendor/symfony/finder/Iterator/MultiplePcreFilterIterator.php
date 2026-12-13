@@ -60,6 +60,7 @@ abstract class MultiplePcreFilterIterator extends \FilterIterator
     protected function isAccepted(string $string): bool
     {
         // should at least not match one rule to exclude
+		// 应该至少不匹配一条规则来排除吗
         foreach ($this->noMatchRegexps as $regex) {
             if (preg_match($regex, $string)) {
                 return false;
@@ -67,6 +68,7 @@ abstract class MultiplePcreFilterIterator extends \FilterIterator
         }
 
         // should at least match one rule
+		// 至少应该匹配一条规则吗
         if ($this->matchRegexps) {
             foreach ($this->matchRegexps as $regex) {
                 if (preg_match($regex, $string)) {

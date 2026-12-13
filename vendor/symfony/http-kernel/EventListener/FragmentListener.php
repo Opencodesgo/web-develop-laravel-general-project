@@ -65,6 +65,7 @@ class FragmentListener implements EventSubscriberInterface
 
         if ($request->attributes->has('_controller')) {
             // Is a sub-request: no need to parse _path but it should still be removed from query parameters as below.
+			// 是子请求：不需要解析_path，但仍应从查询参数中删除，如下所示。
             $request->query->remove('_path');
 
             return;
@@ -84,11 +85,13 @@ class FragmentListener implements EventSubscriberInterface
     protected function validateRequest(Request $request): void
     {
         // is the Request safe?
+		// 请求安全吗？
         if (!$request->isMethodSafe()) {
             throw new AccessDeniedHttpException();
         }
 
         // is the Request signed?
+		// 请求签名了吗？
         if ($this->signer->checkRequest($request)) {
             return;
         }

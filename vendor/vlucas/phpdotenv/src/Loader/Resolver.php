@@ -1,6 +1,6 @@
 <?php
 /**
- * Dotenv，加载器，解析器 
+ * Dotenv，加载器，Resolver 
  */
 
 declare(strict_types=1);
@@ -34,6 +34,7 @@ final class Resolver
      *
      * Replaces ${varname} patterns in the allowed positions in the variable
      * value by an existing environment variable.
+	 * 在现有环境变量的变量值中替换允许的位置的$ { varname }模式。
      *
      * @param \Dotenv\Repository\RepositoryInterface $repository
      * @param \Dotenv\Parser\Value                   $value

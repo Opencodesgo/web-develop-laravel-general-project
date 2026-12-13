@@ -93,6 +93,7 @@ class DateTimeComparator extends ObjectComparator
      * Returns an ISO 8601 formatted string representation of a datetime or
      * 'Invalid DateTimeInterface object' if the provided DateTimeInterface was not properly
      * initialized.
+	 * 如果未正确初始化了DateTimeInterface,则返回一个格式化的datetime或“无效DateTimeInterface对象”的格式化字符串表示。
      */
     private function dateTimeToString(DateTimeInterface $datetime): string
     {

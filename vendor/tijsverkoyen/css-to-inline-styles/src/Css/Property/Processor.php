@@ -29,6 +29,7 @@ class Processor
             $properties[$i] = trim($properties[$i]);
 
             // if the new property begins with base64 it is part of the current property
+			// 如果新属性从base64开始,它是当前属性的一部分。
             if (isset($properties[$i + 1]) && strpos(trim($properties[$i + 1]), 'base64,') === 0) {
                 $properties[$i] .= ';' . trim($properties[$i + 1]);
                 $keysToRemove[] = $i + 1;

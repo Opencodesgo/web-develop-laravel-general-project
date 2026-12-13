@@ -47,6 +47,7 @@ final class BuilderHelpers {
 	 * 将节点规范化为语句。
      *
      * Expressions are wrapped in a Stmt\Expression node.
+	 * 表达式被封装在Stmt\Expression节点中。
      *
      * @param Node|Builder $node The node to normalize
      *
@@ -165,6 +166,7 @@ final class BuilderHelpers {
      *
      * In particular, builtin types become Identifiers, custom types become Names and nullables
      * are wrapped in NullableType nodes.
+	 * 特别是，内置类型会变成标识符，自定义类型会变成名称，而可空类型则会被包装在 NullableType 节点中。
      *
      * @param string|Name|Identifier|ComplexType $type The type to normalize
      *
@@ -226,6 +228,7 @@ final class BuilderHelpers {
     /**
      * Normalizes a value: Converts nulls, booleans, integers,
      * floats, strings and arrays into their respective nodes
+	 * 规范化值：将空值、布尔值、整数、浮点数、字符串和数组转换为其对应的节点。
      *
      * @param Node\Expr|bool|null|int|float|string|array|\UnitEnum $value The value to normalize
      *
@@ -344,7 +347,7 @@ final class BuilderHelpers {
 
     /**
      * Adds a modifier and returns new modifier bitmask.
-	 * 添加一个修饰符并返回新的修饰符位掩码。
+	 * 添加一个修饰符并返回新的修饰符位掩码
      * @return int New modifiers
      */
     public static function addClassModifier(int $existingModifiers, int $modifierToSet): int {

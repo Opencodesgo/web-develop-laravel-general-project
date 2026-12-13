@@ -19,10 +19,11 @@ interface StoppableEventInterface
 {
     /**
      * Is propagation stopped?
-	 * 传播停止了吗
+	 * 传播停止了吗？
      *
      * This will typically only be used by the Dispatcher to determine if the
      * previous listener halted propagation.
+	 * 这通常只由Dispatcher使用,以确定前一个侦听器是否停止传播。
      *
      * @return bool
      *   True if the Event is complete and no further listeners should be called.

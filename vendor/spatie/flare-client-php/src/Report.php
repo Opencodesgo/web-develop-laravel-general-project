@@ -422,6 +422,7 @@ class Report
     protected function generateUuid(): string
     {
         // Generate 16 bytes (128 bits) of random data or use the data passed into the function.
+		// 生成16个字节(128位)的随机数据或使用传递到函数的数据。
         $data = random_bytes(16);
 
         // Set version to 0100

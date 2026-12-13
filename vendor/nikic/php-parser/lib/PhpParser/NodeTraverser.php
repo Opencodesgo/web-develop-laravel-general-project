@@ -1,7 +1,7 @@
 <?php declare(strict_types=1);
 
 /**
- * PhpParser，节点转盘
+ * PhpParser，节点否认者
  */
 
 namespace PhpParser;

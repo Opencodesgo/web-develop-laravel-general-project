@@ -217,6 +217,7 @@ final class ASCII
 
     /**
      * Get all languages from the constants "ASCII::.*LANGUAGE_CODE".
+	 * 从常量“ASCII::. *语言_code”中获取所有语言。
      *
      * @return array<string, string>
      *                                 <p>An associative array where the key is the language code in lowercase
@@ -274,7 +275,7 @@ final class ASCII
 
     /**
      * Returns an replacement array for ASCII methods with a mix of multiple languages.
-	 * 返回包含多种语言的ASCII方法的替换数组
+	 * 返回包含多种语言的ASCII方法的替换数组。
      *
      * EXAMPLE: <code>
      * $array = ASCII::charsArrayWithMultiLanguageValues();
@@ -468,6 +469,7 @@ final class ASCII
 
     /**
      * Accepts a string and removes all non-UTF-8 characters from it + extras if needed.
+	 * 接受一个字符串,如果需要,删除所有非utf - 8字符。
      *
      * @param string $str                         <p>The string to be sanitized.</p>
      * @param bool   $normalize_whitespace        [optional] <p>Set to true, if you need to normalize the
@@ -526,6 +528,7 @@ final class ASCII
 
     /**
      * Checks if a string is 7 bit ASCII.
+	 * 检查字符串是否为7位ASCII。
      *
      * EXAMPLE: <code>
      * ASCII::is_ascii('白'); // false
@@ -554,6 +557,7 @@ final class ASCII
      * Returns a string with smart quotes, ellipsis characters, and dashes from
      * Windows-1252 (commonly used in Word documents) replaced by their ASCII
      * equivalents.
+	 * 返回一个带有智能引号、省略字符的字符串,并从Windows-1252(Word文档中常用的文档)中删除它们的ASCII对等物。
      *
      * EXAMPLE: <code>
      * ASCII::normalize_msword('„Abcdef…”'); // '"Abcdef..."'
@@ -670,6 +674,7 @@ final class ASCII
 	 * 从字符串中删除不可见字符。
      *
      * This prevents malicious code injection through null bytes or other control characters.
+	 * 这可以防止恶意代码注入null字节或其他控制字符。
      *
      * copy&past from https://github.com/bcit-ci/CodeIgniter/blob/develop/system/core/Common.php
      *
@@ -743,6 +748,8 @@ final class ASCII
      * for language-specific transliteration in any of the following formats:
      * en, en_GB, or en-GB. For example, passing "de" results in "äöü" mapping
      * to "aeoeue" rather than "aou" as in other languages.
+	 * 返回字符串的ASCII版本。一组非ASCII字符被替换为最接近的ASCII字符,其余的则在默认情况下删除。
+	 * 源字符串的语言或区域可以在以下任何一种格式中提供语言特定的转换:en,en_GB,或- gb。例如,将“de”结果传递到“aou”映射到“aeoeue”,而不是“aou”,就像其他语言一样。
      *
      * EXAMPLE: <code>
      * ASCII::to_ascii('�Düsseldorf�', 'en'); // Dusseldorf
@@ -1016,7 +1023,7 @@ final class ASCII
 
     /**
      * Converts a string into a URL-friendly slug.
-	 * 将字符串转换为url友好的段鼻涕虫。
+	 * 将字符串转换为url友好的slug。
      *
      * - This includes replacing non-ASCII characters with their closest ASCII equivalents, removing remaining
      *   non-ASCII and non-alphanumeric characters, and replacing whitespace with $separator.
@@ -1097,6 +1104,7 @@ final class ASCII
      * Returns an ASCII version of the string. A set of non-ASCII characters are
      * replaced with their closest ASCII counterparts, and the rest are removed
      * unless instructed otherwise.
+	 * 返回字符串的ASCII版本。一组非ASCII字符被替换为最接近的ASCII字符,其余则删除,除非另有指示。
      *
      * EXAMPLE: <code>
      * ASCII::to_transliterate('déjà σσς iıii'); // 'deja sss iiii'
@@ -1132,6 +1140,7 @@ final class ASCII
         }
 
         // check if we only have ASCII, first (better performance)
+		// 检查是否只有ASCII,首先(性能更好)。
         $str_tmp = $str;
         if (self::is_ascii($str)) {
             return $str;
@@ -1325,12 +1334,14 @@ final class ASCII
     private static function to_ascii_remap_intern(string $str, array &$map): string
     {
         // find all utf-8 characters
+		// 找到所有utf-8字符
         $matches = [];
         if (!\preg_match_all('/[\xC0-\xF7][\x80-\xBF]+/', $str, $matches)) {
             return $str; // plain ascii string
         }
 
         // update the encoding map with the characters not already met
+		// 更新编码地图与尚未见过的字符
         $mapCount = \count($map);
         foreach ($matches[0] as $mbc) {
             if (!isset($map[$mbc])) {
@@ -1340,6 +1351,7 @@ final class ASCII
         }
 
         // finally, remap non-ascii characters
+		// 最后,重新映射非ascii字符。
         return \strtr($str, $map);
     }
 

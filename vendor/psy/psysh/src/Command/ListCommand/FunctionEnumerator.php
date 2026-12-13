@@ -29,11 +29,13 @@ class FunctionEnumerator extends Enumerator
     protected function listItems(InputInterface $input, ?\Reflector $reflector = null, $target = null): array
     {
         // if we have a reflector, ensure that it's a namespace reflector
+		// 如果我们有一个反射器，确保它是一个命名空间反射器。
         if (($target !== null || $reflector !== null) && !$reflector instanceof ReflectionNamespace) {
             return [];
         }
 
         // only list functions if we are specifically asked
+		// 只有在被特别要求时才列出函数
         if (!$input->getOption('functions')) {
             return [];
         }
@@ -67,6 +69,7 @@ class FunctionEnumerator extends Enumerator
 	 * 获取已定义的函数。
      *
      * Optionally limit functions to "user" or "internal" functions.
+	 * 可选地将函数限制为“用户”或“内部”函数。
      *
      * @param string|null $type "user" or "internal" (default: both)
      *

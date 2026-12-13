@@ -1,6 +1,6 @@
 <?php
 /**
- * Dotenv，解析器，解析器 
+ * Dotenv，解析器，Parser 
  */
 
 declare(strict_types=1);

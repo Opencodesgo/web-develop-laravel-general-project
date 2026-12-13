@@ -1926,6 +1926,7 @@ class Assert
 
         // The nil UUID is special form of UUID that is specified to have all
         // 128 bits set to zero.
+		// nil UUID是UUID的特殊形式,它指定将所有128位设置为零。
         if ('00000000-0000-0000-0000-000000000000' === $value) {
             return;
         }

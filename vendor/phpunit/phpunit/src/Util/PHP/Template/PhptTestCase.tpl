@@ -1,4 +1,9 @@
 <?php
+
+/**
+ * PHPUnit，模板，PhptTestCase
+ */
+
 use SebastianBergmann\CodeCoverage\CodeCoverage;
 use SebastianBergmann\CodeCoverage\Driver\Selector;
 use SebastianBergmann\CodeCoverage\Filter;

@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Static_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\StaticVar;
@@ -11,6 +15,7 @@ class Static_ extends Stmt {
 
     /**
      * Constructs a static variables list node.
+	 * 构造静态变量列表节点
      *
      * @param StaticVar[] $vars Variable definitions
      * @param array<string, mixed> $attributes Additional attributes

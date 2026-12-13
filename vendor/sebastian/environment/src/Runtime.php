@@ -59,6 +59,7 @@ final class Runtime
     /**
      * Returns true when Zend OPcache is loaded, enabled,
      * and is configured to discard comments.
+	 * 当Zend OPcache被加载、启用并配置为丢弃注释时返回true。
      */
     public function discardsComments(): bool
     {
@@ -76,6 +77,7 @@ final class Runtime
     /**
      * Returns true when Zend OPcache is loaded, enabled,
      * and is configured to perform just-in-time compilation.
+	 * 当Zend OPcache加载、启用并配置为执行即时编译时返回true。
      */
     public function performsJustInTimeCompilation(): bool
     {
@@ -97,6 +99,7 @@ final class Runtime
     /**
      * Returns the path to the binary of the current runtime.
      * Appends ' --php' to the path when the runtime is HHVM.
+	 * 返回到当前运行时的二进制值的路径。当运行时为HHVM时,将“- php”附加到路径上。
      */
     public function getBinary(): string
     {
@@ -212,6 +215,7 @@ final class Runtime
 
     /**
      * Returns true when the runtime used is PHP and Xdebug is loaded.
+	 * 当运行时使用的是PHP和Xdebug加载时返回true
      */
     public function hasXdebug(): bool
     {
@@ -220,6 +224,7 @@ final class Runtime
 
     /**
      * Returns true when the runtime used is HHVM.
+	 * 当运行时使用的是HHVM时返回true
      */
     public function isHHVM(): bool
     {
@@ -228,6 +233,7 @@ final class Runtime
 
     /**
      * Returns true when the runtime used is PHP without the PHPDBG SAPI.
+	 * 当运行时使用的是PHP,而没有PHPDBG SAPI。
      */
     public function isPHP(): bool
     {
@@ -236,6 +242,7 @@ final class Runtime
 
     /**
      * Returns true when the runtime used is PHP with the PHPDBG SAPI.
+	 * 运行时使用的是PHP与PHPDBG SAPI
      */
     public function isPHPDBG(): bool
     {

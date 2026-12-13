@@ -141,7 +141,7 @@ class Configuration
 	 * 构造一个Configuration实例。
      *
      * Optionally, supply an array of configuration values to load.
-	 * 可选地提供一组配置值来加载。
+	 * 可选地，提供要加载的配置值数组。
      *
      * @param array $config Optional array of configuration values
      */
@@ -150,6 +150,7 @@ class Configuration
         $this->configPaths = new ConfigPaths();
 
         // explicit configFile option
+		// 显式configFile选项
         if (isset($config['configFile'])) {
             $this->configFile = $config['configFile'];
         } elseif (isset($_SERVER['PSYSH_CONFIG']) && $_SERVER['PSYSH_CONFIG']) {
@@ -159,6 +160,7 @@ class Configuration
         }
 
         // legacy baseDir option
+		// 遗留的baseDir选项
         if (isset($config['baseDir'])) {
             $msg = "The 'baseDir' configuration option is deprecated; ".
                 "please specify 'configDir' and 'dataDir' options instead";
@@ -262,6 +264,7 @@ class Configuration
     private static function getOptionFromInput(InputInterface $input, array $names, array $otherParams = []): bool
     {
         // Best case, input is properly bound and validated.
+		// 最好的情况是，输入得到了正确的绑定和验证。
         foreach ($names as $name) {
             if ($input->hasOption($name) && $input->getOption($name)) {
                 return true;
@@ -298,6 +301,7 @@ class Configuration
         }
 
         // Best case, input is properly bound and validated.
+		// 最好的情况是，输入得到了正确的绑定和验证。
         //
         // Note that if the `--verbose` option is incorrectly defined as `VALUE_NONE` rather than
         // `VALUE_OPTIONAL` (as it is in Symfony Console by default) it doesn't actually work with
@@ -331,6 +335,7 @@ class Configuration
         }
 
         // quiet and normal have to come before verbose, because it eats everything else.
+		// 安静和正常必须排在冗长之前，因为冗长会吞噬一切。
         if ($input->hasParameterOption('--verbose=-1', true) || $input->getParameterOption('--verbose', false, true) === '-1') {
             return self::VERBOSITY_QUIET;
         }
@@ -394,8 +399,10 @@ class Configuration
 	 * 初始化配置。
      *
      * This checks for the presence of Readline and Pcntl extensions.
+	 * 这将检查是否存在Readline和Pcntl扩展。
      *
      * If a config file is available, it will be loaded and merged with the current config.
+	 * 如果配置文件可用，它将被加载并与当前配置合并。
      *
      * If no custom config file was specified and a local project config file
      * is available, it will be loaded and merged with the current config.

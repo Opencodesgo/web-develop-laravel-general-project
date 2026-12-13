@@ -22,6 +22,7 @@ use Throwable;
 
 /**
  * RandomBytesGenerator generates strings of random binary data using the built-in `random_bytes()` PHP function
+ * RandomBytesGenerator使用内置的‘ random_bytes() ’ PHP函数生成随机二进制数据字符串。
  *
  * @link http://php.net/random_bytes random_bytes()
  */

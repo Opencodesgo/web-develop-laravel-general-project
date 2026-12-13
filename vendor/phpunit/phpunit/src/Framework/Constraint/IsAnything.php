@@ -23,6 +23,7 @@ final class IsAnything extends Constraint
 {
     /**
      * Evaluates the constraint for parameter $other.
+	 * 计算参数$ other的约束。
      *
      * If $returnResult is set to false (the default), an exception is thrown
      * in case of a failure. null is returned otherwise.
@@ -40,6 +41,7 @@ final class IsAnything extends Constraint
 
     /**
      * Returns a string representation of the constraint.
+	 * 返回约束的字符串表示
      */
     public function toString(): string
     {
@@ -48,6 +50,7 @@ final class IsAnything extends Constraint
 
     /**
      * Counts the number of constraint elements.
+	 * 计算约束元素的数量
      */
     public function count(): int
     {

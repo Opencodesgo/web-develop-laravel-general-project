@@ -115,6 +115,7 @@ final class CodeRenderer
 
     /**
      * Returns content split into lines with numbers.
+	 * 返回内容分成带数字的行
      *
      * @return array<int, array<int, array{0: string, 1: non-empty-string}>>
      */
@@ -128,6 +129,7 @@ final class CodeRenderer
 
     /**
      * Splits content into tokens.
+	 * 将内容分割为令牌
      *
      * @return array<int, array{0: string, 1: string}>
      */
@@ -177,6 +179,7 @@ final class CodeRenderer
 
     /**
      * Splits tokens into lines.
+	 * 将标记分割成行
      *
      * @param  array<int, array{0: string, 1: string}>  $tokens
      * @return array<int, array<int, array{0: string, 1: non-empty-string}>>
@@ -208,6 +211,7 @@ final class CodeRenderer
 
     /**
      * Applies colors to tokens according to a color schema.
+	 * 根据颜色模式对标记应用颜色
      *
      * @param  array<int, array<int, array{0: string, 1: non-empty-string}>>  $tokenLines
      * @return array<int, string>
@@ -231,6 +235,7 @@ final class CodeRenderer
 
     /**
      * Prepends line numbers into lines.
+	 * 将线编号成线
      *
      * @param  array<int, string>  $lines
      */
@@ -267,6 +272,7 @@ final class CodeRenderer
 
     /**
      * Formats line number and applies color according to a color schema.
+	 * 格式线编号,并根据颜色模式应用颜色
      */
     private function coloredLineNumber(string $token, int $lineNumber, int $length): string
     {
@@ -277,6 +283,7 @@ final class CodeRenderer
 
     /**
      * Formats string and applies color according to a color schema.
+	 * 格式字符串,根据颜色模式应用颜色
      */
     private function styleToken(string $token, string $string): string
     {

@@ -20,6 +20,7 @@ use Symfony\Component\VarDumper\Dumper\CliDumper;
 
 /**
  * A PsySH-specialized CliDumper.
+ * 一个psysh专用的CliDumper。
  */
 class Dumper extends CliDumper
 {

@@ -75,6 +75,7 @@ class GitHubChecker implements Checker
         \set_error_handler(function () {
             // Just ignore all errors with this. The checker will throw an exception
             // if it doesn't work :)
+			// 请忽略所有错误。
         });
 
         $result = @\file_get_contents(self::URL, false, $context);

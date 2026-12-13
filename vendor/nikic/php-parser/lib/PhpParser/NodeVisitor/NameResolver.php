@@ -177,8 +177,10 @@ class NameResolver extends NodeVisitorAbstract {
     /** @param Stmt\Use_::TYPE_* $type */
     private function addAlias(Node\UseItem $use, int $type, ?Name $prefix = null): void {
         // Add prefix for group uses
+		// 为组用户添加前缀
         $name = $prefix ? Name::concat($prefix, $use->name) : $use->name;
         // Type is determined either by individual element or whole use declaration
+		// 类型由单个元素或整个use声明决定
         $type |= $use->type;
 
         $this->nameContext->addAlias(
@@ -240,6 +242,7 @@ class NameResolver extends NodeVisitorAbstract {
 
         if ($this->preserveOriginalNames) {
             // Save the original name
+			// 保存原始名称
             $originalName = $name;
             $name = clone $originalName;
             $name->setAttribute('originalName', $originalName);
@@ -252,6 +255,7 @@ class NameResolver extends NodeVisitorAbstract {
 
         // unqualified names inside a namespace cannot be resolved at compile-time
         // add the namespaced version of the name as an attribute
+		// 命名空间内的无限定名称无法在编译时解析，请将该名称的命名空间版本作为属性添加。
         $name->setAttribute('namespacedName', FullyQualified::concat(
             $this->nameContext->getNamespace(), $name, $name->getAttributes()));
         return $name;

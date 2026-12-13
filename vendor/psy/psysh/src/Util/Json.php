@@ -22,6 +22,7 @@ class Json
 {
     /**
      * Encode a value as JSON.
+	 * 编码值为JSON
      *
      * @param mixed $val
      * @param int   $opt

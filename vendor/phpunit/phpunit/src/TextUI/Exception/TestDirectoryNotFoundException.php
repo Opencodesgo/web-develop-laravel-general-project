@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，文本UI，测试目录未发现异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *

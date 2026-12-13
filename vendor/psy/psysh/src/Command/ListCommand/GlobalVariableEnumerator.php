@@ -28,11 +28,13 @@ class GlobalVariableEnumerator extends Enumerator
     protected function listItems(InputInterface $input, ?\Reflector $reflector = null, $target = null): array
     {
         // only list globals when no Reflector is present.
+		// 仅在没有反射器存在时列出全局变量
         if ($reflector !== null || $target !== null) {
             return [];
         }
 
         // only list globals if we are specifically asked
+		// 只有在被特别要求时才列出全局变量
         if (!$input->getOption('globals')) {
             return [];
         }
@@ -80,6 +82,7 @@ class GlobalVariableEnumerator extends Enumerator
     protected function prepareGlobals(array $globals): array
     {
         // My kingdom for a generator.
+		// 生成器
         $ret = [];
 
         foreach ($globals as $name => $value) {

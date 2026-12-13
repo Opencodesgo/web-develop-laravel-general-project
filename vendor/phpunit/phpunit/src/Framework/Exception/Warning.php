@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，警告
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -16,6 +21,7 @@ final class Warning extends Exception implements SelfDescribing
 {
     /**
      * Wrapper for getMessage() which is declared as final.
+	 * getMessage()的包装器被宣布为final
      */
     public function toString(): string
     {

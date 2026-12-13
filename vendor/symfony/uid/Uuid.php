@@ -53,6 +53,7 @@ class Uuid extends AbstractUid
 
         if (16 === \strlen($uuid)) {
             // don't use uuid_unparse(), it's slower
+			// 不要使用uuid_unparse()，它比较慢。
             $uuid = bin2hex($uuid);
             $uuid = substr_replace($uuid, '-', 8, 0);
             $uuid = substr_replace($uuid, '-', 13, 0);
@@ -100,6 +101,7 @@ class Uuid extends AbstractUid
     final public static function v3(self $namespace, string $name): UuidV3
     {
         // don't use uuid_generate_md5(), some versions are buggy
+		// 不要使用uuid_generate_md5()，一些版本有bug。
         $uuid = md5(hex2bin(str_replace('-', '', $namespace->uid)).$name, true);
 
         return new UuidV3(self::format($uuid, '-3'));

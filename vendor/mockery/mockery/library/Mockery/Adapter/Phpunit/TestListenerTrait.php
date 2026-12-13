@@ -50,12 +50,15 @@ class TestListenerTrait
             // verifyMockObjects and assertPostConditions have been called.
             // And even if it did, the point here is to prevent false
             // negatives, not to make failing tests fail for more reasons.
+			// 如果测试没有通过,就不能保证verifyMockObjects和断言条件被调用。
+			// 即使是这样,这里的要点是防止错误的否定,而不是因为更多的原因而失败的测试失败。
             return;
         }
 
         try {
             // The self() call is used as a sentinel. Anything that throws if
             // the container is closed already will do.
+			// 自()调用被用作哨兵。如果容器已经关闭,任何会抛出的东西都已经完成了。
             Mockery::self();
         } catch (LogicException $logicException) {
             return;

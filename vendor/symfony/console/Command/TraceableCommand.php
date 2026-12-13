@@ -60,6 +60,7 @@ final class TraceableCommand extends Command implements SignalableCommandInterfa
         $this->command = $command;
 
         // prevent call to self::getDefaultDescription()
+		// 防止调用self:getDefaultDescription()
         $this->setDescription($command->getDescription());
 
         parent::__construct($command->getName());

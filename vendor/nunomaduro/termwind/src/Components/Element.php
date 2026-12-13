@@ -1,4 +1,7 @@
 <?php
+/**
+ * Termwind，组件，Element
+ */
 
 declare(strict_types=1);
 
@@ -34,6 +37,7 @@ abstract class Element
 
     /**
      * Creates an element instance.
+	 * 创建一个元素实例
      *
      * @param  array<int, Element|string>|string  $content
      */
@@ -48,6 +52,7 @@ abstract class Element
 
     /**
      * Creates an element instance with the given styles.
+	 * 用给定的样式创建一个元素实例
      *
      * @param  array<int, Element|string>|string  $content
      * @param  array<string, mixed>  $properties
@@ -66,6 +71,7 @@ abstract class Element
 
     /**
      * Get the string representation of the element.
+	 * 获取元素的字符串表示
      */
     public function toString(): string
     {
@@ -96,6 +102,7 @@ abstract class Element
 
     /**
      * Sets the content of the element.
+	 * 设置元素的内容
      *
      * @param  array<int, Element|string>|string  $content
      */
@@ -106,6 +113,7 @@ abstract class Element
 
     /**
      * Renders the string representation of the element on the output.
+	 * 呈现输出元素的字符串表示
      */
     final public function render(int $options): void
     {
@@ -114,6 +122,7 @@ abstract class Element
 
     /**
      * Get the string representation of the element.
+	 * 获取元素的字符串表示
      */
     final public function __toString(): string
     {

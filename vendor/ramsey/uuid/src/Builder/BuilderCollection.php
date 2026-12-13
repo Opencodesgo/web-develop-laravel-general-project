@@ -29,7 +29,7 @@ use Traversable;
 
 /**
  * A collection of UuidBuilderInterface objects
- * uidbuilderinterface对象的集合
+ * uidbuilderinterface对象的集合。
  *
  * @deprecated this class has been deprecated and will be removed in 5.0.0. The use-case for this class comes from a
  *     pre-`phpstan/phpstan` and pre-`vimeo/psalm` ecosystem, in which type safety had to be mostly enforced at runtime:

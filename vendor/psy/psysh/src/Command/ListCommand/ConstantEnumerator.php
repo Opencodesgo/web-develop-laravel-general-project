@@ -24,6 +24,7 @@ use Symfony\Component\Console\Input\InputInterface;
 class ConstantEnumerator extends Enumerator
 {
     // Because `Json` is ugly.
+	// 因为Json是丑陋的
     private const CATEGORY_LABELS = [
         'libxml'   => 'libxml',
         'openssl'  => 'OpenSSL',
@@ -56,11 +57,13 @@ class ConstantEnumerator extends Enumerator
     protected function listItems(InputInterface $input, ?\Reflector $reflector = null, $target = null): array
     {
         // if we have a reflector, ensure that it's a namespace reflector
+		// 如果我们有一个反射器，确保它是一个命名空间反射器。
         if (($target !== null || $reflector !== null) && !$reflector instanceof ReflectionNamespace) {
             return [];
         }
 
         // only list constants if we are specifically asked
+		// 只列出常数,如果我们特别问。
         if (!$input->getOption('constants')) {
             return [];
         }

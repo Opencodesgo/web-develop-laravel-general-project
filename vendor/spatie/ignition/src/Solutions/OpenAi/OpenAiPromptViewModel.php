@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，Ignition，解决方案，OpenAi，打开Ai提示视图模型
+ * Spatie，Ignition，解决方案，OpenAi，OpenAI提示视图模型
  */
 
 namespace Spatie\Ignition\Solutions\OpenAi;

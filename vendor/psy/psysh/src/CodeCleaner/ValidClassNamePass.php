@@ -33,6 +33,7 @@ use Psy\Exception\FatalErrorException;
  *
  * This pass throws a FatalErrorException rather than letting PHP run
  * headfirst into a real fatal error and die.
+ * 这个传递传递了一个FatalErrorException,而不是让PHP运行,首先变成一个真正的致命错误,然后死亡。
  */
 class ValidClassNamePass extends NamespaceAwarePass
 {
@@ -49,6 +50,7 @@ class ValidClassNamePass extends NamespaceAwarePass
      * Validate them upon entering the node, so that we know about their
      * presence and can validate constant fetches and static calls in class or
      * trait methods.
+	 * 在进入节点后验证它们,以便我们了解它们的存在,并可以在类或特性方法中验证常量的fetches和静态调用。
      *
      * @param Node $node
      *
@@ -146,6 +148,7 @@ class ValidClassNamePass extends NamespaceAwarePass
     protected function ensureCanDefine(Stmt $stmt, string $scopeType = self::CLASS_TYPE)
     {
         // Anonymous classes don't have a name, and uniqueness shouldn't be enforced.
+		// 匿名类没有名字,而独特性不应该被强制执行。
         if ($stmt->name === null) {
             return;
         }
@@ -234,6 +237,7 @@ class ValidClassNamePass extends NamespaceAwarePass
         $this->ensureClassOrTraitExists($class, $stmt);
 
         // let's pretend all calls to self, parent and static are valid
+		// 让我们假装所有对self、父和静态的调用都是有效的。
         if (\in_array(\strtolower($class), ['self', 'parent', 'static'])) {
             return;
         }
@@ -244,6 +248,7 @@ class ValidClassNamePass extends NamespaceAwarePass
         }
 
         // if method name is an expression, give it a pass for now
+		// 如果方法名称是一个表达式,现在就给它一个通行证。
         if ($name instanceof Expr) {
             return;
         }

@@ -22,6 +22,7 @@ use Symfony\Component\HttpFoundation\Exception\SuspiciousOperationException;
 use Symfony\Component\HttpFoundation\Session\SessionInterface;
 
 // Help opcache.preload discover always-needed symbols
+// 帮助opcache。预加载发现总是需要的符号。
 class_exists(AcceptHeader::class);
 class_exists(FileBag::class);
 class_exists(HeaderBag::class);

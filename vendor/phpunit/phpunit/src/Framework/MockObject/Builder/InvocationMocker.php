@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，模拟对象，构建器，调用监听器
+ */
+
 /*
  * This file is part of PHPUnit.
  *

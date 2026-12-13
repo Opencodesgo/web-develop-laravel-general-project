@@ -22,6 +22,7 @@ use InvalidArgumentException;
  *
  * This matcher provides completion for properties of objects in the current
  * Context.
+ * 此匹配器可为当前上下文中的对象属性提供补全。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */
@@ -37,6 +38,7 @@ class ObjectAttributesMatcher extends AbstractContextAwareMatcher
         $firstToken = \array_pop($tokens);
         if (self::tokenIs($firstToken, self::T_STRING)) {
             // second token is the object operator
+			// 第二个令牌是对象操作符
             \array_pop($tokens);
         }
         $objectToken = \array_pop($tokens);

@@ -16,7 +16,7 @@ namespace Symfony\Component\ErrorHandler;
 
 /**
  * Registers all the debug tools.
- * 注册所有调试工具
+ * 注册所有调试工具。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  */
@@ -30,6 +30,7 @@ class Debug
             ini_set('display_errors', 0);
         } elseif (!filter_var(\ini_get('log_errors'), \FILTER_VALIDATE_BOOL) || \ini_get('error_log')) {
             // CLI - display errors only if they're not already logged to STDERR
+			// CLI -显示错误，如果他们还没有被记录到STDERR。
             ini_set('display_errors', 1);
         }
 

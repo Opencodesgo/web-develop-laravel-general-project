@@ -20,7 +20,7 @@ interface NetworkExceptionInterface extends ClientExceptionInterface
 {
     /**
      * Returns the request.
-	 * 返回请求
+	 * 返回请求。
      *
      * The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
      *

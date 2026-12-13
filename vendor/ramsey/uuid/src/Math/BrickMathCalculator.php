@@ -29,7 +29,7 @@ use Ramsey\Uuid\Type\NumberInterface;
 
 /**
  * A calculator using the brick/math library for arbitrary-precision arithmetic
- * 使用brick/math库进行任意精度运算的计算器
+ * 使用brick/math库进行任意精度运算的计算器。
  *
  * @immutable
  */

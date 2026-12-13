@@ -27,7 +27,7 @@ use Throwable;
 
 /**
  * Nonstandard\UuidBuilder builds instances of Nonstandard\Uuid
- * Nonstandard\Uuid builder 构建Nonstandard\Uuid的实例
+ * Nonstandard\Uuid builder 构建Nonstandard\Uuid的实例。
  *
  * @immutable
  */

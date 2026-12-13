@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，FlareClient，Flare中间件，添加环境令牌
+ * Spatie，FlareClient，Flare中间件，添加环境信息
  */
 
 namespace Spatie\FlareClient\FlareMiddleware;

@@ -29,7 +29,7 @@ class NoReturnValue
 {
     /**
      * Get PhpParser AST expression for creating a new NoReturnValue.
-	 * 获取PhpParser AST表达式来创建一个新的NoReturnValue。
+	 * 获取PhpParser AST表达式来创建一个新的NoReturnValue
      */
     public static function create(): New_
     {

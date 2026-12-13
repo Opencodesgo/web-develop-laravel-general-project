@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，TraitUse
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -12,6 +16,7 @@ class TraitUse extends Node\Stmt {
 
     /**
      * Constructs a trait use node.
+	 * 构造一个trait使用节点
      *
      * @param Node\Name[] $traits Traits
      * @param TraitUseAdaptation[] $adaptations Adaptations

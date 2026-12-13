@@ -56,6 +56,7 @@ class SymfonyStyle extends OutputStyle
         $this->input = $input;
         $this->bufferedOutput = new TrimmedBufferOutput(\DIRECTORY_SEPARATOR === '\\' ? 4 : 2, $output->getVerbosity(), false, clone $output->getFormatter());
         // Windows cmd wraps lines as soon as the terminal width is reached, whether there are following chars or not.
+		// Windows cmd在达到终端宽度时立即换行，无论是否有后续字符。
         $width = (new Terminal())->getWidth() ?: self::MAX_LINE_LENGTH;
         $this->lineLength = min($width - (int) (\DIRECTORY_SEPARATOR === '\\'), self::MAX_LINE_LENGTH);
 
@@ -448,6 +449,7 @@ class SymfonyStyle extends OutputStyle
             return;
         }
         // Prepend new line for each non LF chars (This means no blank line was output before)
+		// 为每个非LF字符添加新行（这意味着之前没有输出空行）
         $this->newLine(2 - substr_count($chars, "\n"));
     }
 
@@ -455,6 +457,7 @@ class SymfonyStyle extends OutputStyle
     {
         $fetched = $this->bufferedOutput->fetch();
         // Prepend new line if last char isn't EOL:
+		// 如果最后一个字符不是EOL，则添加新行：
         if ($fetched && !str_ends_with($fetched, "\n")) {
             $this->newLine();
         }
@@ -463,6 +466,7 @@ class SymfonyStyle extends OutputStyle
     private function writeBuffer(string $message, bool $newLine, int $type): void
     {
         // We need to know if the last chars are PHP_EOL
+		// 我们需要知道最后一个字符是否为PHP_EOL
         $this->bufferedOutput->write($message, $newLine, $type);
     }
 
@@ -479,6 +483,7 @@ class SymfonyStyle extends OutputStyle
         }
 
         // wrap and add newlines for each element
+		// 为每个元素换行并添加换行符
         $outputWrapper = new OutputWrapper();
         foreach ($messages as $key => $message) {
             if ($escape) {

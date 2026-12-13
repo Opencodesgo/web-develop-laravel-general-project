@@ -18,7 +18,7 @@ use Symfony\Component\Finder\SplFileInfo;
 
 /**
  * ExcludeDirectoryFilterIterator filters out directories.
- * ExcludeDirectoryFilterIterator过滤掉目录
+ * ExcludeDirectoryFilterIterator过滤掉目录。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  *

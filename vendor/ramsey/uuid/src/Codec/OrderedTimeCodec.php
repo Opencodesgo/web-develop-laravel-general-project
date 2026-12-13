@@ -87,6 +87,7 @@ class OrderedTimeCodec extends StringCodec
         }
 
         // Rearrange the bytes to their original order.
+		// 将字节重新排列到原始顺序
         $rearrangedBytes = $bytes[4] . $bytes[5] . $bytes[6] . $bytes[7]
             . $bytes[2] . $bytes[3] . $bytes[0] . $bytes[1]
             . substr($bytes, 8);

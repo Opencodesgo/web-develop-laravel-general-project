@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，输出，Passthru 寻呼机
+ * Psy，输出，Passthru Pager
  */
 
 /*

@@ -38,6 +38,7 @@ abstract class Option implements IteratorAggregate
      * This is intended for consuming existing APIs and allows you to easily
      * convert them to an option. By default, we treat ``null`` as the None
      * case, and everything else as Some.
+	 * 此功能用于消费现有的 API，并允许您轻松地将其转换为一个选项。默认情况下，我们将 ``null`` 视为 None 情况，其余所有情况均视为 Some。
      *
      * @template S
      *
@@ -63,6 +64,7 @@ abstract class Option implements IteratorAggregate
      * If the key does not exist in the array, the array is not actually an
      * array, or the array's value at the given key is null, None is returned.
      * Otherwise, Some is returned wrapping the value at the given key.
+	 * 如果键不存在于数组中，那么该数组实际上并非数组，或者给定键的值为 null，则返回 None；否则，返回一个包含指定键对应值的 Some。
      *
      * @template S
      *
@@ -87,6 +89,7 @@ abstract class Option implements IteratorAggregate
      * This is also a helper constructor for lazy-consuming existing APIs where
      * the return value is not yet an option. By default, we treat ``null`` as
      * None case, and everything else as Some.
+	 * 这同时也是对懒惰消费现有 API 的辅助构造函数，其中返回值尚未为 Option 类型。默认情况下，我们将 ``null`` 视为 None 情况，其余情况则视为 Some。
      *
      * @template S
      *
@@ -119,6 +122,7 @@ abstract class Option implements IteratorAggregate
      * LazyOption with passed callback created and returned. If Option
      * returned from callback, it returns directly. On other case value passed
      * to Option::fromValue() method.
+	 * 如果 value 已经是一个选项，则直接返回。如果 value 是可调用的，创建并返回一个带有传入回调的 LazyOption。如果回调返回的是 Option，则直接返回。其他情况下，将 value 传递给 Option::fromValue() 方法。
      *
      * @template S
      *
@@ -190,6 +194,7 @@ abstract class Option implements IteratorAggregate
                 static function (self $o) {
                     // it is safe to do so because the fold above checked
                     // that all arguments are of type Some
+					// 这样做是安全的，因为上面的折叠检查了所有参数都是 Some 类型。
                     /** @var T */
                     return $o->get();
                 },
@@ -286,6 +291,7 @@ abstract class Option implements IteratorAggregate
      * This is similar to map() below except that the return value has no meaning;
      * the passed callable is simply executed if the option is non-empty, and
      * ignored if the option is empty.
+	 * 这与map()类似,只是返回值没有意义;如果选项是非空的,则可以简单地执行通过的可调用的可调用性,如果选项是空的,则忽略它。
      *
      * In all cases, the return value of the callable is discarded.
      *
@@ -323,6 +329,7 @@ abstract class Option implements IteratorAggregate
     /**
      * Applies the callable to the value of the option if it is non-empty,
      * and returns the return value of the callable wrapped in Some().
+	 * 如果选项值非空，则将可调用对象应用于该值，并返回封装在 Some() 中的可调用对象的返回值。
      *
      * If the option is empty, then the callable is not applied.
      *
@@ -341,6 +348,7 @@ abstract class Option implements IteratorAggregate
     /**
      * Applies the callable to the value of the option if it is non-empty, and
      * returns the return value of the callable directly.
+	 * 如果选项的值非空，则将可调用对象应用于该值，并直接返回可调用对象的返回值。
      *
      * In contrast to ``map``, the return value of the callable is expected to
      * be an Option itself; it is not automatically wrapped in Some().

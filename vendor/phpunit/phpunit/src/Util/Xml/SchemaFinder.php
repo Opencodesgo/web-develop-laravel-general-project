@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Xml，模式查找器
+ */
+
 /*
  * This file is part of PHPUnit.
  *

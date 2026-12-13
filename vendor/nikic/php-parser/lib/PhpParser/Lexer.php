@@ -47,6 +47,7 @@ class Lexer {
         $chr = $token->text;
         if ($chr === "\0") {
             // PHP cuts error message after null byte, so need special case
+			// PHP在空字节后删除错误信息，因此需要特殊情况。
             $errorMsg = 'Unexpected null byte';
         } else {
             $errorMsg = sprintf(
@@ -81,6 +82,7 @@ class Lexer {
         $numTokens = \count($tokens);
         if ($numTokens === 0) {
             // Empty input edge case: Just add the sentinel token.
+			// 空输入边缘情况：只需添加哨兵令牌。
             $tokens[] = new Token(0, "\0", 1, 0);
             return;
         }

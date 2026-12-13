@@ -102,6 +102,7 @@ class TimestampFirstCombCodec extends StringCodec
 
     /**
      * Swaps bytes according to the timestamp-first COMB rules
+	 * 根据时间戳优先的COMB规则交换字节
      *
      * @pure
      */

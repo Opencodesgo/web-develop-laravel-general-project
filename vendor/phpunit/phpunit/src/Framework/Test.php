@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，测试
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -18,6 +23,7 @@ interface Test extends Countable
 {
     /**
      * Runs a test and collects its result in a TestResult instance.
+	 * 运行测试并在TestResult实例中收集其结果
      */
     public function run(?TestResult $result = null): TestResult;
 }

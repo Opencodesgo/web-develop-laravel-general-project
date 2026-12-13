@@ -186,6 +186,7 @@ final class Dashboard extends Renderer
 
     /**
      * Returns the classes / methods with insufficient coverage.
+	 * 返回覆盖率不足的类/方法
      */
     private function insufficientCoverage(array $classes, string $baseLink): array
     {
@@ -240,6 +241,7 @@ final class Dashboard extends Renderer
 
     /**
      * Returns the project risks according to the CRAP index.
+	 * 根据CRAP指数返回项目风险
      */
     private function projectRisks(array $classes, string $baseLink): array
     {

@@ -29,6 +29,7 @@ use PhpParser\NodeTraverser;
  * 为后续执行提供隐式使用语句。
  *
  * The use statement pass remembers the last use statement line encountered:
+ * 使用语句传递记得上次使用的语句行:
  *
  *     use Foo\Bar as Baz;
  *
@@ -48,6 +49,7 @@ class UseStatementPass extends CodeCleanerPass
      * This isn't how namespaces normally work, but because PsySH has to spin
      * up a new namespace for every line of code, we do this to make things
      * work like you'd expect.
+	 * 这并不是名称空间通常工作的方式,而是因为PsySH必须为每一行代码创建一个新的名称空间,我们这样做是为了让事情像你预料的那样工作。
      *
      * @param Node $node
      *
@@ -58,6 +60,7 @@ class UseStatementPass extends CodeCleanerPass
         if ($node instanceof Namespace_) {
             // If this is the same namespace as last namespace, let's do ourselves
             // a favor and reload all the aliases...
+			// 如果这是与最后名称空间相同的名称空间,那么让我们帮自己一个忙,重新加载所有的别名……
             if (\strtolower($node->name ?: '') === \strtolower($this->lastNamespace ?: '')) {
                 $this->aliases = $this->lastAliases;
             }
@@ -70,6 +73,7 @@ class UseStatementPass extends CodeCleanerPass
      *
      * If it's a use statement, remember the alias for later. Otherwise, apply
      * remembered aliases to the code.
+	 * 如果是使用语句,请记住此别名。否则,将记住的别名应用到代码中。
      *
      * @param Node $node
      *
@@ -78,6 +82,7 @@ class UseStatementPass extends CodeCleanerPass
     public function leaveNode(Node $node)
     {
         // Store a reference to every "use" statement, because we'll need them in a bit.
+		// 存储对每一个“使用”语句的引用,因为我们需要一些。
         if ($node instanceof Use_) {
             foreach ($node->uses as $useItem) {
                 $this->aliases[\strtolower($useItem->getAlias())] = $useItem->name;
@@ -101,6 +106,7 @@ class UseStatementPass extends CodeCleanerPass
         }
 
         // Start fresh, since we're done with this namespace.
+		// 开始新鲜,因为我们已经完成了这个命名空间。
         if ($node instanceof Namespace_) {
             $this->lastNamespace = $node->name;
             $this->lastAliases = $this->aliases;
@@ -110,12 +116,14 @@ class UseStatementPass extends CodeCleanerPass
         }
 
         // Do nothing with UseItem; this an entry in the list of uses in the use statement.
+		// 对UseItem不做任何操作；这是use语句中使用列表中的一个条目。
         // @todo Remove UseUse once we drop support for PHP-Parser 4.x
         if ($node instanceof UseUse || $node instanceof UseItem) {
             return;
         }
 
         // For everything else, we'll implicitly thunk all aliases into fully-qualified names.
+		// 对于其他所有内容，我们将隐式地将所有别名视为完全限定名称。
         foreach ($node as $name => $subNode) {
             if ($subNode instanceof Name) {
                 if ($replacement = $this->findAlias($subNode)) {

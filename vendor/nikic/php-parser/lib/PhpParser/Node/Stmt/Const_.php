@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Const_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -12,6 +16,7 @@ class Const_ extends Node\Stmt {
 
     /**
      * Constructs a const list node.
+	 * 构造const列表节点
      *
      * @param Node\Const_[] $consts Constant declarations
      * @param array<string, mixed> $attributes Additional attributes

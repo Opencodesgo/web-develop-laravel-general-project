@@ -42,6 +42,7 @@ class ObjectComparator extends ArrayComparator
 
     /**
      * Asserts that two values are equal.
+	 * 断言两个值是相等的
      *
      * @param mixed $expected     First value to compare
      * @param mixed $actual       Second value to compare
@@ -70,6 +71,7 @@ class ObjectComparator extends ArrayComparator
         }
 
         // don't compare twice to allow for cyclic dependencies
+		// 不要两次比较,以允许循环依赖。
         if (in_array([$actual, $expected], $processed, true) ||
             in_array([$expected, $actual], $processed, true)) {
             return;
@@ -107,6 +109,7 @@ class ObjectComparator extends ArrayComparator
     /**
      * Converts an object to an array containing all of its private, protected
      * and public properties.
+	 * 将对象转换为包含其私有、受保护和公共属性的数组。
      *
      * @param object $object
      *

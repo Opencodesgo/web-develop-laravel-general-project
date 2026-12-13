@@ -73,6 +73,7 @@ final class GuardedWriter implements WriterInterface
     public function delete(string $name)
     {
         // Don't clear non-allowed variables
+		// 不要清除不允许的变量
         if (!$this->isAllowed($name)) {
             return false;
         }

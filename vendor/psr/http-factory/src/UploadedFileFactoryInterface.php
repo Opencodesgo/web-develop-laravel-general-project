@@ -13,6 +13,7 @@ interface UploadedFileFactoryInterface
      *
      * If a size is not provided it will be determined by checking the size of
      * the file.
+	 * 如果不提供一个大小,则将通过检查文件的大小来确定它。
      *
      * @see http://php.net/manual/features.file-upload.post-method.php
      * @see http://php.net/manual/features.file-upload.errors.php

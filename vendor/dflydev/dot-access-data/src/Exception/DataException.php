@@ -18,7 +18,7 @@ namespace Dflydev\DotAccessData\Exception;
 
 /**
  * Base runtime exception type thrown by this library
- * 此库抛出的基本运行时异常类型
+ * 此库抛出的基本运行时异常类型。
  */
 class DataException extends \RuntimeException
 {

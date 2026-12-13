@@ -9,6 +9,7 @@ namespace PhpParser;
 /*
  * This parser is based on a skeleton written by Moriyoshi Koizumi, which in
  * turn is based on work by Masato Bito.
+ * 该解析器基于Moriyoshi Koizumi编写的框架，而该框架又源自Masato Bito的工作。
  */
 
 use PhpParser\Node\Arg;
@@ -144,11 +145,13 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Initialize $reduceCallbacks map.
+	 * 初始化$reduceCallbacks映射
      */
     abstract protected function initReduceCallbacks(): void;
 
     /**
      * Creates a parser instance.
+	 * 创建解析器实例。
      *
      * Options:
      *  * phpVersion: ?PhpVersion,
@@ -173,9 +176,11 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Parses PHP code into a node tree.
+	 * 将PHP代码解析为节点树。
      *
      * If a non-throwing error handler is used, the parser will continue parsing after an error
      * occurred and attempt to build a partial AST.
+	 * 如果使用了非抛出错误的错误处理程序，解析器在发生错误后将继续解析，并尝试构建一个部分 AST。
      *
      * @param string $code The source code to parse
      * @param ErrorHandler|null $errorHandler Error handler to use for lexer/parser errors, defaults
@@ -194,6 +199,7 @@ abstract class ParserAbstract implements Parser {
         // Report errors for any empty elements used inside arrays. This is delayed until after the main parse,
         // because we don't know a priori whether a given array expression will be used in a destructuring context
         // or not.
+		// 报告数组内部使用空元素的错误。由于我们无法预先确定某个数组表达式是否会在解构上下文中被使用，因此此操作会延迟到主解析之后进行。
         foreach ($this->createdArrays as $node) {
             foreach ($node->items as $item) {
                 if ($item->value instanceof Expr\Error) {
@@ -205,6 +211,7 @@ abstract class ParserAbstract implements Parser {
 
         // Clear out some of the interior state, so we don't hold onto unnecessary
         // memory between uses of the parser
+		// 清除一些内部状态，以便在解析器使用之间不保留不必要的内存。
         $this->tokenStartStack = [];
         $this->tokenEndStack = [];
         $this->semStack = [];
@@ -226,22 +233,27 @@ abstract class ParserAbstract implements Parser {
     /** @return Stmt[]|null */
     protected function doParse(): ?array {
         // We start off with no lookahead-token
+		// 我们开始时没有预先标记
         $symbol = self::SYMBOL_NONE;
         $tokenValue = null;
         $this->tokenPos = -1;
 
         // Keep stack of start and end attributes
+		// 保持堆栈的开始和结束属性
         $this->tokenStartStack = [];
         $this->tokenEndStack = [0];
 
         // Start off in the initial state and keep a stack of previous states
+		// 从初始状态开始，并保留先前状态的堆栈。
         $state = 0;
         $stateStack = [$state];
 
         // Semantic value stack (contains values of tokens and semantic action results)
+		// 语义值堆栈（包含令牌值和语义操作结果）。
         $this->semStack = [];
 
         // Current position in the stack(s)
+		// 堆栈中的当前位置
         $stackPos = 0;
 
         $this->errorState = 0;
@@ -259,6 +271,7 @@ abstract class ParserAbstract implements Parser {
                     } while (isset($this->dropTokens[$tokenId]));
 
                     // Map the lexer token id to the internally used symbols.
+					// 将词法分析器令牌id映射到内部使用的符号
                     $tokenValue = $token->text;
                     if (!isset($this->phpTokenToSymbol[$tokenId])) {
                         throw new \RangeException(sprintf(
@@ -338,6 +351,7 @@ abstract class ParserAbstract implements Parser {
 
                         $this->emitError($e);
                         // Can't recover from this type of error
+						// 无法从这种类型的错误中恢复
                         return null;
                     }
 
@@ -358,6 +372,7 @@ abstract class ParserAbstract implements Parser {
                     $this->tokenEndStack[$stackPos] = $lastTokenEnd;
                     if ($ruleLength === 0) {
                         // Empty productions use the start attributes of the lookahead token.
+						// 空结果使用向前看令牌的开始属性
                         $this->tokenStartStack[$stackPos] = $this->tokenPos;
                     }
                 } else {
@@ -394,6 +409,7 @@ abstract class ParserAbstract implements Parser {
 
                             // We treat the error symbol as being empty, so we reset the end attributes
                             // to the end attributes of the last non-error symbol
+							// 我们将错误符号视为为空，因此重置结束属性为上一个非错误符号的结束属性。
                             $this->tokenStartStack[$stackPos] = $this->tokenPos;
                             $this->tokenEndStack[$stackPos] = $this->tokenEndStack[$stackPos - 1];
                             break;
@@ -401,6 +417,7 @@ abstract class ParserAbstract implements Parser {
                         case 3:
                             if ($symbol === 0) {
                                 // Reached EOF without recovering from error
+								// 达到EOF而没有从错误中恢复
                                 return null;
                             }
 
@@ -426,6 +443,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Format error message including expected tokens.
+	 * 格式错误消息,包括预期的令牌。
      *
      * @param int $symbol Unexpected symbol
      * @param int $state State at time of error
@@ -443,6 +461,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Get limited number of expected tokens in given state.
+	 * 在给定状态下获得有限数量的预期令牌
      *
      * @param int $state State
      *
@@ -478,6 +497,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Get attributes for a node with the given start and end token positions.
+	 * 获取具有给定起始和结束令牌位置的节点的属性
      *
      * @param int $tokenStartPos Token position the node starts at
      * @param int $tokenEndPos Token position the node ends at
@@ -498,6 +518,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Get attributes for a single token at the given token position.
+	 * 获取给定标记位置上单个标记的属性
      *
      * @return array<string, mixed> Attributes
      */
@@ -507,6 +528,7 @@ abstract class ParserAbstract implements Parser {
         }
 
         // Get attributes for the sentinel token.
+		// 获取哨兵令牌的属性
         $token = $this->tokens[$tokenPos];
         return [
             'startLine' => $token->line,
@@ -520,6 +542,7 @@ abstract class ParserAbstract implements Parser {
 
     /*
      * Tracing functions used for debugging the parser.
+	 * 用于调试解析器的跟踪函数
      */
 
     /*
@@ -559,6 +582,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Moves statements of semicolon-style namespaces into $ns->stmts and checks various error conditions.
+	 * 将分号样式的命名空间语句移动到$ns->stmts中，并检查各种错误条件。
      *
      * @param Node\Stmt[] $stmts
      * @return Node\Stmt[]
@@ -568,10 +592,12 @@ abstract class ParserAbstract implements Parser {
         $style = $this->getNamespacingStyle($stmts);
         if (null === $style) {
             // not namespaced, nothing to do
+			// 没有命名空间，什么都不用做。
             return $stmts;
         }
         if ('brace' === $style) {
             // For braced namespaces we only have to check that there are no invalid statements between the namespaces
+			// 对于带括号的名称空间，我们只需要检查名称空间之间是否有无效语句。
             $afterFirstNamespace = false;
             foreach ($stmts as $stmt) {
                 if ($stmt instanceof Node\Stmt\Namespace_) {
@@ -587,6 +613,7 @@ abstract class ParserAbstract implements Parser {
             return $stmts;
         } else {
             // For semicolon namespaces we have to move the statements after a namespace declaration into ->stmts
+			// 对于分号名称空间，我们必须将名称空间声明后的语句移动到->stmts中。
             $resultStmts = [];
             $targetStmts = &$resultStmts;
             $lastNs = null;
@@ -601,12 +628,14 @@ abstract class ParserAbstract implements Parser {
                         $resultStmts[] = $stmt;
                     } else {
                         // This handles the invalid case of mixed style namespaces
+						// 这将处理混合样式名称空间的无效情况
                         $resultStmts[] = $stmt;
                         $targetStmts = &$resultStmts;
                     }
                     $lastNs = $stmt;
                 } elseif ($stmt instanceof Node\Stmt\HaltCompiler) {
                     // __halt_compiler() is not moved into the namespace
+					// __halt_compiler（）不会移动到命名空间中
                     $resultStmts[] = $stmt;
                 } else {
                     $targetStmts[] = $stmt;
@@ -622,12 +651,14 @@ abstract class ParserAbstract implements Parser {
     private function fixupNamespaceAttributes(Node\Stmt\Namespace_ $stmt): void {
         // We moved the statements into the namespace node, as such the end of the namespace node
         // needs to be extended to the end of the statements.
+		// 我们将语句移动到了命名空间节点中，因此需要将命名空间节点的末尾扩展到语句的末尾。
         if (empty($stmt->stmts)) {
             return;
         }
 
         // We only move the builtin end attributes here. This is the best we can do with the
         // knowledge we have.
+		// 我们仅在此处移动了内置的端属性。这在现有知识的基础上，是我们所能做的最好的事情了。
         $endAttributes = ['endLine', 'endFilePos', 'endTokenPos'];
         $lastStmt = $stmt->stmts[count($stmt->stmts) - 1];
         foreach ($endAttributes as $endAttribute) {
@@ -641,6 +672,7 @@ abstract class ParserAbstract implements Parser {
     private function getNamespaceErrorAttributes(Namespace_ $node): array {
         $attrs = $node->getAttributes();
         // Adjust end attributes to only cover the "namespace" keyword, not the whole namespace.
+		// 调整结束属性，使其只覆盖“namespace”关键字，而不是整个命名空间。
         if (isset($attrs['startLine'])) {
             $attrs['endLine'] = $attrs['startLine'];
         }
@@ -655,6 +687,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Determine namespacing style (semicolon or brace)
+	 * 确定命名空间样式（分号或大括号）
      *
      * @param Node[] $stmts Top-level statements.
      *
@@ -680,6 +713,7 @@ abstract class ParserAbstract implements Parser {
                         $this->getNamespaceErrorAttributes($stmt)
                     ));
                     // Treat like semicolon style for namespace normalization
+					// 将名称空间规范化视为分号样式
                     return 'semicolon';
                 }
                 continue;
@@ -719,6 +753,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Get combined start and end attributes at a stack location
+	 * 在堆栈位置获得组合的开始和结束属性
      *
      * @param int $stackPos Stack location
      *
@@ -781,6 +816,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Parse a T_NUM_STRING token into either an integer or string node.
+	 * 将T_NUM_STRING令牌解析成整数或字符串节点
      *
      * @param string $str Number string
      * @param array<string, mixed> $attributes Attributes
@@ -867,6 +903,7 @@ abstract class ParserAbstract implements Parser {
             ));
 
             // Proceed processing as if this doc string is not indented
+			// 继续处理，就像这个文档字符串没有缩进一样。
             $indentation = '';
         }
 
@@ -894,6 +931,7 @@ abstract class ParserAbstract implements Parser {
             assert(count($contents) > 0);
             if (!$contents[0] instanceof Node\InterpolatedStringPart) {
                 // If there is no leading encapsed string part, pretend there is an empty one
+				// 如果没有前导封装字符串部分，则假定有一个空字符串部分。
                 $this->stripIndentation(
                     '', $indentLen, $indentChar, true, false, $contents[0]->getAttributes()
                 );
@@ -933,6 +971,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Get last comment before the given token position, if any
+	 * 获取给定标记位置（如果有的话）之前的最后一条注释。
      */
     protected function getCommentBeforeToken(int $tokenPos): ?Comment {
         while (--$tokenPos >= 0) {
@@ -950,6 +989,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Create a zero-length nop to capture preceding comments, if any.
+	 * 创建一个零长度的nop来捕获前面的注释（如果有的话）
      */
     protected function maybeCreateZeroLengthNop(int $tokenPos): ?Nop {
         $comment = $this->getCommentBeforeToken($tokenPos);
@@ -980,6 +1020,7 @@ abstract class ParserAbstract implements Parser {
 
     protected function handleHaltCompiler(): string {
         // Prevent the lexer from returning any further tokens.
+		// 防止词法分析器返回任何进一步的令牌
         $nextToken = $this->tokens[$this->tokenPos + 1];
         $this->tokenPos = \count($this->tokens) - 2;
 
@@ -1012,6 +1053,7 @@ abstract class ParserAbstract implements Parser {
         return new Expr\List_(array_map(function (Node\ArrayItem $item) {
             if ($item->value instanceof Expr\Error) {
                 // We used Error as a placeholder for empty elements, which are legal for destructuring.
+				// 我们使用Error作为空元素的占位符，这对于析构是合法的。
                 return null;
             }
             if ($item->value instanceof Array_) {
@@ -1027,6 +1069,7 @@ abstract class ParserAbstract implements Parser {
         foreach ($node->items as $i => $item) {
             if ($item->value instanceof Expr\Error) {
                 // We used Error as a placeholder for empty elements, which are legal for destructuring.
+				// 我们使用Error作为空元素的占位符，这对于析构是合法的。
                 $node->items[$i] = null;
             }
         }
@@ -1035,6 +1078,7 @@ abstract class ParserAbstract implements Parser {
     /** @param ElseIf_|Else_ $node */
     protected function fixupAlternativeElse($node): void {
         // Make sure a trailing nop statement carrying comments is part of the node.
+		// 确保跟踪的nop语句是节点的一部分
         $numStmts = \count($node->stmts);
         if ($numStmts !== 0 && $node->stmts[$numStmts - 1] instanceof Nop) {
             $nopAttrs = $node->stmts[$numStmts - 1]->getAttributes();
@@ -1061,6 +1105,7 @@ abstract class ParserAbstract implements Parser {
 
     protected function checkModifier(int $a, int $b, int $modifierPos): void {
         // Jumping through some hoops here because verifyModifier() is also used elsewhere
+		// 在这里跳过一些hoops,因为verifyModifier()也在其他地方使用。
         try {
             Modifiers::verifyModifier($a, $b);
         } catch (Error $error) {
@@ -1276,6 +1321,7 @@ abstract class ParserAbstract implements Parser {
     protected function createExitExpr(string $name, int $namePos, array $args, array $attrs): Expr {
         if ($this->isSimpleExit($args)) {
             // Create Exit node for backwards compatibility.
+			// 为向后兼容性创建Exit节点
             $attrs['kind'] = strtolower($name) === 'exit' ? Expr\Exit_::KIND_EXIT : Expr\Exit_::KIND_DIE;
             return new Expr\Exit_(\count($args) === 1 ? $args[0]->value : null, $attrs);
         }
@@ -1284,6 +1330,7 @@ abstract class ParserAbstract implements Parser {
 
     /**
      * Creates the token map.
+	 * 创建令牌映射。
      *
      * The token map maps the PHP internal token identifiers
      * to the identifiers used by the Parser. Additionally it
@@ -1295,6 +1342,7 @@ abstract class ParserAbstract implements Parser {
         $tokenMap = [];
 
         // Single-char tokens use an identity mapping.
+		// 单字符令牌使用标识映射
         for ($i = 0; $i < 256; ++$i) {
             $tokenMap[$i] = $i;
         }
@@ -1306,12 +1354,14 @@ abstract class ParserAbstract implements Parser {
         }
 
         // T_OPEN_TAG_WITH_ECHO with dropped T_OPEN_TAG results in T_ECHO
+		// T_OPEN_TAG_WITH_ECHO与drop T_OPEN_TAG结果在T_ECHO
         $tokenMap[\T_OPEN_TAG_WITH_ECHO] = static::T_ECHO;
         // T_CLOSE_TAG is equivalent to ';'
         $tokenMap[\T_CLOSE_TAG] = ord(';');
 
         // We have created a map from PHP token IDs to external symbol IDs.
         // Now map them to the internal symbol ID.
+		// 我们已经从PHP令牌id创建了一个映射到外部符号id。现在把它们映射到内部符号ID。
         $fullTokenMap = [];
         foreach ($tokenMap as $phpToken => $extSymbol) {
             $intSymbol = $this->tokenToSymbol[$extSymbol];

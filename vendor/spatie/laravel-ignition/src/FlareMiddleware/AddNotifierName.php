@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，LaravelIgnition，异常，Flare 中间件，添加通知人名称
+ * Spatie，LaravelIgnition，Flare 中间件，添加通知人名称
  */
 
 namespace Spatie\LaravelIgnition\FlareMiddleware;

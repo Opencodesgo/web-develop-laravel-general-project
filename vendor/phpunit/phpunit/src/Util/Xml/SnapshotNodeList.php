@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Xml，快照节点列表
+ */
+
 /*
  * This file is part of PHPUnit.
  *

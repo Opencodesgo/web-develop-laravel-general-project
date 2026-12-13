@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Echo_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -10,6 +14,7 @@ class Echo_ extends Node\Stmt {
 
     /**
      * Constructs an echo node.
+	 * 构造一个echo节点
      *
      * @param Node\Expr[] $exprs Expressions
      * @param array<string, mixed> $attributes Additional attributes

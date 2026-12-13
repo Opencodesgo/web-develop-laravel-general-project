@@ -25,6 +25,7 @@ use Symfony\Component\Console\Input\InputOption;
  *
  * This input allows unfinished option names or values and exposes what kind of
  * completion is expected.
+ * 这个输入允许未完成的选项名称或值,并公开预期完成什么样的完成。
  *
  * @author Wouter de Jong <wouter@wouterj.nl>
  */
@@ -77,6 +78,7 @@ final class CompletionInput extends ArgvInput
         $relevantToken = $this->getRelevantToken();
         if ('-' === $relevantToken[0]) {
             // the current token is an input option: complete either option name or option value
+			// 当前令牌是一个输入选项:完成两个选项的名称或选项值。
             [$optionToken, $optionValue] = explode('=', $relevantToken, 2) + ['', ''];
 
             $option = $this->getOptionFromToken($optionToken);
@@ -99,6 +101,7 @@ final class CompletionInput extends ArgvInput
         $previousToken = $this->tokens[$this->currentIndex - 1];
         if ('-' === $previousToken[0] && '' !== trim($previousToken, '-')) {
             // check if previous option accepted a value
+			// 检查之前的选项是否接受了一个值
             $previousOption = $this->getOptionFromToken($previousToken);
             if ($previousOption?->acceptValue()) {
                 $this->completionType = self::TYPE_OPTION_VALUE;
@@ -110,6 +113,7 @@ final class CompletionInput extends ArgvInput
         }
 
         // complete argument value
+		// 完全参数值
         $this->completionType = self::TYPE_ARGUMENT_VALUE;
 
         foreach ($this->definition->getArguments() as $argumentName => $argument) {
@@ -193,6 +197,7 @@ final class CompletionInput extends ArgvInput
             return parent::parseToken($token, $parseOptions);
         } catch (RuntimeException) {
             // suppress errors, completed input is almost never valid
+			// 抑制错误,完成输入几乎是无效的。
         }
 
         return $parseOptions;

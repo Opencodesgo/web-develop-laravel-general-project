@@ -36,7 +36,7 @@ interface Writer
 
     /**
      * Declares whether or not the Writer should show the trace.
-	 * 声明Writer是否应该显示跟踪。
+	 * 声明Writer是否应该显示跟踪
      *
      * @return \NunoMaduro\Collision\Contracts\Writer
      */

@@ -19,7 +19,7 @@ use Symfony\Component\HttpFoundation\RequestMatcherInterface;
 
 /**
  * Checks the HTTP method of a Request.
- * 检查请求的HTTP方法
+ * 检查请求的HTTP方法。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  */

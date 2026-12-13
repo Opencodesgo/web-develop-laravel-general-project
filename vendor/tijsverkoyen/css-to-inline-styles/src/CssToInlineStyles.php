@@ -1,6 +1,6 @@
 <?php
 /**
- * TijsVerkoyen，CssToInlineStyles，Css，Css 到行内样式
+ * TijsVerkoyen，CssToInlineStyles，Css 到行内样式
  */
 
 namespace TijsVerkoyen\CssToInlineStyles;
@@ -26,7 +26,7 @@ class CssToInlineStyles
 
     /**
      * Will inline the $css into the given $html
-	 * 将内联$css到给定的$html
+	 * 将内联$css到给定的$html。
      *
      * Remark: if the html contains <style>-tags those will be used, the rules
      * in $css will be appended.
@@ -42,6 +42,7 @@ class CssToInlineStyles
         $processor = new Processor();
 
         // get all styles from the style-tags
+		// 从风格标签中获取所有样式
         $rules = $processor->getRules(
             $processor->getCssFromStyleTags($html)
         );
@@ -136,6 +137,7 @@ class CssToInlineStyles
     {
         // retrieve the document element
         // we do it this way to preserve the utf-8 encoding
+		// 检索文档元素我们这样做是为了保存utf-8编码。
         $htmlElement = $document->documentElement;
 
         if ($htmlElement === null) {
@@ -151,6 +153,7 @@ class CssToInlineStyles
         $html = trim($html);
 
         // retrieve the doctype
+		// 检索doctype
         $document->removeChild($htmlElement);
         $doctype = $document->saveHTML();
         if ($doctype === false) {
@@ -159,6 +162,7 @@ class CssToInlineStyles
         $doctype = trim($doctype);
 
         // if it is the html5 doctype convert it to lowercase
+		// 如果是html5 doctype将其转换为小写
         if ($doctype === '<!DOCTYPE html>') {
             $doctype = strtolower($doctype);
         }
@@ -234,11 +238,13 @@ class CssToInlineStyles
                 $existingProperty = $cssProperties[$property->getName()];
 
                 //skip check to overrule if existing property is important and current is not
+				// 如果现有的属性很重要,而电流不是,跳过检查来过度规则。
                 if ($existingProperty->isImportant() && !$property->isImportant()) {
                     continue;
                 }
 
                 //overrule if current property is important and existing is not, else check specificity
+				//如果当前属性是重要的和存在的,则要过度规则,否则就会检查特异性。
                 $overrule = !$existingProperty->isImportant() && $property->isImportant();
                 if (!$overrule) {
                     \assert($existingProperty->getOriginalSpecificity() !== null, 'Properties created for parsed CSS always have their associated specificity.');

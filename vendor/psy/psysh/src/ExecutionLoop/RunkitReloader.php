@@ -118,6 +118,7 @@ class RunkitReloader extends AbstractListener
             );
 
             // these two const cannot be used with RUNKIT_IMPORT_OVERRIDE  in runkit7
+			// 在runkit7中,这两个const不能使用runkit_import_覆盖。
             if (\extension_loaded('runkit7')) {
                 $flags &= ~RUNKIT_IMPORT_CLASS_PROPS & ~RUNKIT_IMPORT_CLASS_STATIC_PROPS;
                 runkit7_import($file, $flags);
@@ -132,6 +133,7 @@ class RunkitReloader extends AbstractListener
 	 * 是否应该重新导入该文件？
      *
      * Use PHP-Parser to ensure that the file is valid PHP.
+	 * 使用phmp解析器来确保文件是有效的PHP。
      *
      * @param string $file
      */

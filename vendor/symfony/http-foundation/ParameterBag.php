@@ -221,11 +221,13 @@ class ParameterBag implements \IteratorAggregate, \Countable
         $value = $this->get($key, $default);
 
         // Always turn $options into an array - this allows filter_var option shortcuts.
+		// 总是将$options转换为数组-这允许filter_var选项快捷方式
         if (!\is_array($options) && $options) {
             $options = ['flags' => $options];
         }
 
         // Add a convenience check for arrays.
+		// 为数组添加方便检查
         if (\is_array($value) && !isset($options['flags'])) {
             $options['flags'] = \FILTER_REQUIRE_ARRAY;
         }

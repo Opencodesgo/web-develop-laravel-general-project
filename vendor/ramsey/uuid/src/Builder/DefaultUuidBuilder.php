@@ -1,6 +1,6 @@
 <?php
 /**
- * Ramsey，Uuid，构建器，默认构建器
+ * Ramsey，Uuid，构建器，默认Uuid构建器
  */
 
 /**

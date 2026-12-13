@@ -153,6 +153,7 @@ class Standard extends PrettyPrinterAbstract {
                     }
 
                     // Make sure trailing \r is not combined with following \n into CRLF.
+					// 确保后面的\r没有与后面的\n组合成CRLF
                     if ($node->value[strlen($node->value) - 1] !== "\r") {
                         $value = $shouldIdent ? $this->indentString($node->value) : $node->value;
                         return "<<<'$label'$nl$value$nl$label{$this->docStringEndToken}";
@@ -204,6 +205,7 @@ class Standard extends PrettyPrinterAbstract {
         if ($node->value === -\PHP_INT_MAX - 1) {
             // PHP_INT_MIN cannot be represented as a literal,
             // because the sign is not part of the literal
+			// PHP_INT_MIN 无法作为字面量表示，因为其符号不属于字面量的一部分。
             return '(-' . \PHP_INT_MAX . '-1)';
         }
 
@@ -252,6 +254,7 @@ class Standard extends PrettyPrinterAbstract {
         // %G is locale dependent and there exists no locale-independent alternative. We don't want
         // mess with switching locales here, so let's assume that a comma is the only non-standard
         // decimal separator we may encounter...
+		// %G 依赖于本地化设置，目前不存在独立于本地化的替代方案。我们不想在这里改变本地化设置，因此假设逗号是唯一可能遇到的非标准小数分隔符……
         $stringValue = str_replace(',', '.', $stringValue);
 
         // ensure that number is really printed as float
@@ -1088,6 +1091,7 @@ class Standard extends PrettyPrinterAbstract {
     protected function escapeString(string $string, ?string $quote): string {
         if (null === $quote) {
             // For doc strings, don't escape newlines
+			// 对于文档字符串，不要转义换行符。
             $escaped = addcslashes($string, "\t\f\v$\\");
             // But do escape isolated \r. Combined with the terminating newline, it might get
             // interpreted as \r\n and dropped from the string contents.

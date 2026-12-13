@@ -111,7 +111,7 @@ class DayOfWeekField extends AbstractField
             }
 
             // The current weekday must match the targeted weekday to proceed
-			// 当前工作日必须与目标工作日相匹配
+			// 当前工作日必须与目标工作日匹配才能继续
             if ((int) $date->format('N') !== $weekday) {
                 return false;
             }
@@ -133,7 +133,6 @@ class DayOfWeekField extends AbstractField
         }
 
         // Handle day of the week values
-		// 一周的价值
         if (false !== strpos($value, '-')) {
             $parts = explode('-', $value);
             if ('7' === $parts[0]) {

@@ -19,6 +19,7 @@ namespace Psy\TabCompletion\Matcher;
  * 一个PHP关键字选项卡补全匹配器。
  *
  * This matcher provides completion for all function-like PHP keywords.
+ * 这个匹配器为所有类似函数的PHP关键字提供补全功能。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */

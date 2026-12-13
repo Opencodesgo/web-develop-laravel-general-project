@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Goto_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\Identifier;
@@ -11,6 +15,7 @@ class Goto_ extends Stmt {
 
     /**
      * Constructs a goto node.
+	 * 构造一个goto节点
      *
      * @param string|Identifier $name Name of label to jump to
      * @param array<string, mixed> $attributes Additional attributes

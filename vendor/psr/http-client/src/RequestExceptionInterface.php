@@ -19,7 +19,7 @@ interface RequestExceptionInterface extends ClientExceptionInterface
 {
     /**
      * Returns the request.
-	 * 返回请求
+	 * 返回请求。
      *
      * The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 	 * 请求对象可能与传递给ClientInterface::sendRequest()的对象不同。

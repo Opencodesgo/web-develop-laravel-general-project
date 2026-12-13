@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，文本UI，XML配置，生成器
+ */
+
 /*
  * This file is part of PHPUnit.
  *

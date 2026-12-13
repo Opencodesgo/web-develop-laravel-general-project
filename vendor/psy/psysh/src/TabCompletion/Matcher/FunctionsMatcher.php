@@ -19,6 +19,7 @@ namespace Psy\TabCompletion\Matcher;
  * 一个函数名称选项卡完成匹配器。
  *
  * This matcher provides completion for all internal and user-defined functions.
+ * 这个匹配器为所有内部函数和用户定义函数提供补全功能。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */

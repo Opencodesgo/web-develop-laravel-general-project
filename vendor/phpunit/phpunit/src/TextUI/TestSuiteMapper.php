@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，文本UI，测试套件映射
+ */
+
 /*
  * This file is part of PHPUnit.
  *

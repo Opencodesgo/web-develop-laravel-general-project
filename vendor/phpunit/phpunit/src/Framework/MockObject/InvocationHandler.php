@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，模拟对象，调用处理器
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -64,6 +69,7 @@ final class InvocationHandler
 
     /**
      * Looks up the match builder with identification $id and returns it.
+	 * 查找标识为$id的匹配生成器并返回它
      *
      * @param string $id The identification of the match builder
      */
@@ -79,6 +85,7 @@ final class InvocationHandler
     /**
      * Registers a matcher with the identification $id. The matcher can later be
      * looked up using lookupMatcher() to figure out if it has been invoked.
+	 * 用标识符注册一个matcher。可以用lookupMatcher()查找matcher()来计算是否调用了matcher()。
      *
      * @param string  $id      The identification of the matcher
      * @param Matcher $matcher The builder which is being registered

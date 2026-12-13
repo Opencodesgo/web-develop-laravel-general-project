@@ -19,10 +19,11 @@ namespace Ramsey\Uuid\Exception;
 
 /**
  * Thrown to indicate that the string received is not a valid UUID
- * 抛出以指示接收到的字符串不是有效的UUID
+ * 抛出以指示接收到的字符串不是有效的UUID。
  *
  * The InvalidArgumentException that this extends is the ramsey/uuid version of this exception. It exists in the same
  * namespace as this class.
+ * 此类继承的 IllegalArgumentException 是 ramsey/uuid 版本。它与本类位于同一命名空间中。
  */
 class InvalidUuidStringException extends InvalidArgumentException implements UuidExceptionInterface
 {

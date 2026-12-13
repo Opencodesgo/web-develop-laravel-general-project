@@ -25,6 +25,7 @@ use Symfony\Component\Console\Input\InputInterface;
 class VariableEnumerator extends Enumerator
 {
     // n.b. this array is the order in which special variables will be listed
+	// 这个数组是特殊变量被列出的顺序
     private const SPECIAL_NAMES = [
         '_', '_e', '__out', '__function', '__method', '__class', '__namespace', '__file', '__line', '__dir',
     ];
@@ -37,6 +38,7 @@ class VariableEnumerator extends Enumerator
      *
      * Unlike most other enumerators, the Variable Enumerator needs access to
      * the current scope variables, so we need to pass it a Context instance.
+	 * 与大多数其他枚举器不同，Variable Enumerator 需要访问当前作用域中的变量，因此我们需要向它传递一个 Context 实例。
      *
      * @param Presenter $presenter
      * @param Context   $context
@@ -53,11 +55,13 @@ class VariableEnumerator extends Enumerator
     protected function listItems(InputInterface $input, ?\Reflector $reflector = null, $target = null): array
     {
         // only list variables when no Reflector is present.
+		// 仅在没有反射器时列出变量
         if ($reflector !== null || $target !== null) {
             return [];
         }
 
         // only list variables if we are specifically asked
+		// 只有在被特别要求时才列出变量
         if (!$input->getOption('vars')) {
             return [];
         }

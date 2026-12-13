@@ -96,6 +96,7 @@ class ListPass extends CodeCleanerPass
 
         // We just kind of give up if it's a method call. We can't tell if it's
         // valid via static analysis.
+		// 如果是方法调用,我们就会放弃。我们不能通过静态分析来判断它是否有效。
         return $value instanceof Variable || $value instanceof MethodCall || $value instanceof FuncCall;
     }
 }

@@ -1,4 +1,7 @@
 <?php
+/**
+ * Laravel，可序列化闭包，可序列化闭包
+ */
 
 namespace Laravel\SerializableClosure;
 
@@ -12,6 +15,7 @@ class SerializableClosure
 {
     /**
      * The closure's serializable.
+	 * 闭包是可序列化的
      *
      * @var \Laravel\SerializableClosure\Contracts\Serializable
      */
@@ -19,6 +23,7 @@ class SerializableClosure
 
     /**
      * Creates a new serializable closure instance.
+	 * 创建一个新的可序列化的闭包实例
      *
      * @param  \Closure  $closure
      * @return void
@@ -36,6 +41,7 @@ class SerializableClosure
 
     /**
      * Resolve the closure with the given arguments.
+	 * 用给定的参数来解决闭包
      *
      * @return mixed
      */
@@ -50,6 +56,7 @@ class SerializableClosure
 
     /**
      * Gets the closure.
+	 * 得到闭包
      *
      * @return \Closure
      */
@@ -64,6 +71,7 @@ class SerializableClosure
 
     /**
      * Create a new unsigned serializable closure instance.
+	 * 创建一个新的未签名的可序列化的闭包实例
      *
      * @param  Closure  $closure
      * @return \Laravel\SerializableClosure\UnsignedSerializableClosure
@@ -75,6 +83,7 @@ class SerializableClosure
 
     /**
      * Sets the serializable closure secret key.
+	 * 设置可序列化闭包密钥
      *
      * @param  string|null  $secret
      * @return void
@@ -88,6 +97,7 @@ class SerializableClosure
 
     /**
      * Sets the serializable closure secret key.
+	 * 设置可序列化闭包密钥
      *
      * @param  \Closure|null  $transformer
      * @return void

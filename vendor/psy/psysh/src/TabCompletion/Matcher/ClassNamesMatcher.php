@@ -19,6 +19,7 @@ namespace Psy\TabCompletion\Matcher;
  * 类名称选项卡完成匹配器。
  *
  * This matcher provides completion for all declared classes.
+ * 这个匹配器为所有声明的类提供补全。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */
@@ -38,6 +39,7 @@ class ClassNamesMatcher extends AbstractMatcher
         return \array_map(
             function ($className) use ($class) {
                 // get the number of namespace separators
+				// 获取名称空间分隔符的数量
                 $nsPos = \substr_count($class, '\\');
                 $pieces = \explode('\\', $className);
 

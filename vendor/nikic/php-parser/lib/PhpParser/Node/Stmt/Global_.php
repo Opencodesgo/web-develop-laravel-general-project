@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Global_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -10,6 +14,7 @@ class Global_ extends Node\Stmt {
 
     /**
      * Constructs a global variables list node.
+	 * 构造一个全局变量列表节点
      *
      * @param Node\Expr[] $vars Variables to unset
      * @param array<string, mixed> $attributes Additional attributes

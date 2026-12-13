@@ -27,6 +27,7 @@ use function array_unshift;
 /**
  * This class provides a basic implementation of `DoubleEndedQueueInterface`, to
  * minimize the effort required to implement this interface.
+ * 该类提供了 `DoubleEndedQueueInterface` 的基本实现，以尽量减少实现该接口所需的努力。
  *
  * @template T
  * @extends Queue<T>
@@ -37,6 +38,7 @@ class DoubleEndedQueue extends Queue implements DoubleEndedQueueInterface
     /**
      * Constructs a double-ended queue (dequeue) object of the specified type,
      * optionally with the specified data.
+	 * 创建指定类型的双端队列（dequeue）对象，可选择性地包含指定数据。
      *
      * @param string $queueType The type or class name associated with this dequeue.
      * @param array<array-key, T> $data The initial items to store in the dequeue.

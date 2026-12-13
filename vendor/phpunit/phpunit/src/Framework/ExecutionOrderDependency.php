@@ -180,6 +180,7 @@ final class ExecutionOrderDependency
     public function isValid(): bool
     {
         // Invalid dependencies can be declared and are skipped by the runner
+		// 可以声明无效的依赖项，并由运行程序跳过。
         return $this->className !== '' && $this->methodName !== '';
     }
 

@@ -100,6 +100,7 @@ final class HtmlRenderer
 
         return match ($node->getName()) {
             'body' => $children[0], // Pick only the first element from the body node
+			// 仅从主体节点中选择第一个元素
             'div' => Termwind::div($children, $styles, $properties),
             'p' => Termwind::paragraph($children, $styles, $properties),
             'ul' => Termwind::ul($children, $styles, $properties),

@@ -97,6 +97,7 @@ interface ServerRequestInterface extends RequestInterface
 	 * 检索查询字符串参数。
      *
      * Retrieves the deserialized query string arguments, if any.
+	 * 检索反序列化的查询字符串参数。
      *
      * Note: the query params might not be in sync with the URI or server
      * params. If you need to ensure you are only getting the original
@@ -184,6 +185,7 @@ interface ServerRequestInterface extends RequestInterface
 	 * 返回具有指定体参数的实例。
      *
      * These MAY be injected during instantiation.
+	 * 这些可以在实例化过程中注入。
      *
      * If the request Content-Type is either application/x-www-form-urlencoded
      * or multipart/form-data, and the request method is POST, use this method

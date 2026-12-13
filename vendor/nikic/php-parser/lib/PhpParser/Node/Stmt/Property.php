@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，属性
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Modifiers;
@@ -23,6 +27,7 @@ class Property extends Node\Stmt {
 
     /**
      * Constructs a class property list node.
+	 * 构造一个类属性列表节点
      *
      * @param int $flags Modifiers
      * @param PropertyItem[] $props Properties
@@ -46,6 +51,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property is explicitly or implicitly public.
+	 * 属性是显式地还是隐式地公开
      */
     public function isPublic(): bool {
         return ($this->flags & Modifiers::PUBLIC) !== 0
@@ -54,6 +60,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property is protected.
+	 * 属性是否受保护
      */
     public function isProtected(): bool {
         return (bool) ($this->flags & Modifiers::PROTECTED);
@@ -61,6 +68,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property is private.
+	 * 该属性是否是私有的
      */
     public function isPrivate(): bool {
         return (bool) ($this->flags & Modifiers::PRIVATE);
@@ -68,6 +76,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property is static.
+	 * 属性是否是静态的
      */
     public function isStatic(): bool {
         return (bool) ($this->flags & Modifiers::STATIC);
@@ -75,6 +84,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property is readonly.
+	 * 属性是否是静态的
      */
     public function isReadonly(): bool {
         return (bool) ($this->flags & Modifiers::READONLY);
@@ -82,6 +92,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property is abstract.
+	 * 属性是否抽象
      */
     public function isAbstract(): bool {
         return (bool) ($this->flags & Modifiers::ABSTRACT);
@@ -89,6 +100,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property is final.
+	 * 属性是否最终
      */
     public function isFinal(): bool {
         return (bool) ($this->flags & Modifiers::FINAL);
@@ -96,6 +108,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property has explicit public(set) visibility.
+	 * 属性是否具有显式的公共（集）可见性
      */
     public function isPublicSet(): bool {
         return (bool) ($this->flags & Modifiers::PUBLIC_SET);
@@ -103,6 +116,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property has explicit protected(set) visibility.
+	 * 属性是否具有显式的受保护（设置）可见性
      */
     public function isProtectedSet(): bool {
         return (bool) ($this->flags & Modifiers::PROTECTED_SET);
@@ -110,6 +124,7 @@ class Property extends Node\Stmt {
 
     /**
      * Whether the property has explicit private(set) visibility.
+	 * 属性是否具有显式的私有（设置）可见性
      */
     public function isPrivateSet(): bool {
         return (bool) ($this->flags & Modifiers::PRIVATE_SET);

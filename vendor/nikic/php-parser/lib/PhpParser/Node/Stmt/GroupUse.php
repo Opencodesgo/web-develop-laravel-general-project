@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，GroupUse
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\Name;
@@ -18,6 +22,7 @@ class GroupUse extends Stmt {
 
     /**
      * Constructs a group use node.
+	 * 构造一个组使用节点
      *
      * @param Name $prefix Prefix for uses
      * @param UseItem[] $uses Uses

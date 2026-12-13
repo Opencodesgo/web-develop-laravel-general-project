@@ -24,6 +24,7 @@ use Psy\Shell;
  *
  * This is awesome, as the session won't die prematurely if user input includes
  * a fatal error, such as redeclaring a class or function.
+ * 这太棒了,因为会话不会过早地死亡,如果用户输入包含一个致命的错误,比如重新声明一个类或函数。
  */
 class ProcessForker extends AbstractListener
 {
@@ -79,6 +80,7 @@ class ProcessForker extends AbstractListener
 
     /**
      * Verify that all required posix functions are, in fact, available.
+	 * 验证所要求的posix函数实际上是可用的
      */
     public static function isPosixSupported(): bool
     {
@@ -107,10 +109,11 @@ class ProcessForker extends AbstractListener
 
     /**
      * Forks into a main and a loop process.
-	 * 分裂成一个主进程和一个循环进程
+	 * 分裂成一个主进程和一个循环进程。
      *
      * The loop process will handle the evaluation of all instructions, then
      * return its state via a socket upon completion.
+	 * 循环过程将处理所有指令的评估,然后在完成后通过套接字返回它的状态。
      *
      * @param Shell $shell
      */
@@ -127,11 +130,13 @@ class ProcessForker extends AbstractListener
             throw new \RuntimeException('Unable to start execution loop');
         } elseif ($pid > 0) {
             // This is the main thread. We'll just wait for a while.
+			// 这是主线。我们等一会儿。
 
             // We won't be needing this one.
             \fclose($up);
 
             // Wait for a return value from the loop process.
+			// 等待循环过程中的返回值。
             $read = [$down];
             $write = null;
             $except = null;
@@ -165,6 +170,7 @@ class ProcessForker extends AbstractListener
         }
 
         // This is the child process. It's going to do all the work.
+		// 这是子的过程。它会做所有的工作。
         if (!@\cli_set_process_title('psysh (loop)')) {
             // Fall back to `setproctitle` if that wasn't succesful.
             if (\function_exists('setproctitle')) {
@@ -173,6 +179,7 @@ class ProcessForker extends AbstractListener
         }
 
         // We won't be needing this one.
+		// 我们不需要这个
         \fclose($down);
 
         // Save this; we'll need to close it in `afterRun`
@@ -208,12 +215,14 @@ class ProcessForker extends AbstractListener
     /**
      * After the REPL session ends, send the scope variables back up to the main
      * thread (if this is a child thread).
+	 * 在REPL会话结束后,将范围变量发送到主线程(如果这是一个子线程)。
      *
      * @param Shell $shell
      */
     public function afterRun(Shell $shell)
     {
         // We're a child thread. Send the scope variables back up to the main thread.
+		// 我们是一个子的线程。将范围变量返回到主线程。
         if (isset($this->up)) {
             \fwrite($this->up, $this->serializeReturn($shell->getScopeVariables(false)));
             \fclose($this->up);
@@ -233,6 +242,7 @@ class ProcessForker extends AbstractListener
     private function createSavegame()
     {
         // the current process will become the savegame
+		// 当前进程将成为savegame
         $this->savegame = \posix_getpid();
 
         $pid = \pcntl_fork();
@@ -248,6 +258,7 @@ class ProcessForker extends AbstractListener
             }
 
             // worker didn't exit cleanly, we'll need to have another go
+			// 工人没有干净利落,我们需要再走一走。
             $this->createSavegame();
         }
     }
@@ -269,17 +280,20 @@ class ProcessForker extends AbstractListener
 
         foreach ($return as $key => $value) {
             // No need to return magic variables
+			// 不需要返回魔法变量
             if (Context::isSpecialVariableName($key)) {
                 continue;
             }
 
             // Resources and Closures don't error, but they don't serialize well either.
+			// 资源和闭包不会出错,但它们也不会完全序列化。
             if (\is_resource($value) || $value instanceof \Closure) {
                 continue;
             }
 
             if (\version_compare(\PHP_VERSION, '8.1', '>=') && $value instanceof \UnitEnum) {
                 // Enums defined in the REPL session can't be unserialized.
+				// 在REPL会话中定义的枚举不能被序列化。
                 $ref = new \ReflectionObject($value);
                 if (\strpos($ref->getFileName(), ": eval()'d code") !== false) {
                     continue;

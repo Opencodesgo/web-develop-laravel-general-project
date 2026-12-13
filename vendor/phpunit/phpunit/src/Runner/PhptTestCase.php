@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Runner，Phpt 测试用例
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -84,6 +89,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
 
     /**
      * Constructs a test case with the given filename.
+	 * 用给定的文件名构造一个测试用例
      *
      * @throws Exception
      */
@@ -104,6 +110,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
 
     /**
      * Counts the number of test cases executed by run(TestResult result).
+	 * 计算run（TestResult结果）执行的测试用例的数量
      */
     public function count(): int
     {
@@ -112,6 +119,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
 
     /**
      * Runs a test and collects its result in a TestResult instance.
+	 * 运行测试并在TestResult实例中收集其结果
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws Exception
@@ -247,6 +255,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
 
     /**
      * Returns the name of the test case.
+	 * 返回测试用例的名称
      */
     public function getName(): string
     {
@@ -255,6 +264,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
 
     /**
      * Returns a string representation of the test case.
+	 * 返回测试用例的字符串表示形式
      */
     public function toString(): string
     {
@@ -304,6 +314,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
 
     /**
      * Parse --INI-- section key value pairs and return as array.
+	 * 解析——INI——section键值对并作为数组返回。
      *
      * @param array|string $content
      */
@@ -799,6 +810,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
 
         if ($sectionName) {
             // String not found in specified section, show user the start of the named section
+			// 在指定的节中找不到字符串，请向用户显示指定节的开始部分。
             return [[
                 'file' => realpath($this->filename),
                 'line' => $sectionOffset,
@@ -806,6 +818,7 @@ final class PhptTestCase implements Reorderable, SelfDescribing, Test
         }
 
         // No section specified, show user start of code
+		// 没有指定节，显示用户开始的代码。
         return [[
             'file' => realpath($this->filename),
             'line' => 1,

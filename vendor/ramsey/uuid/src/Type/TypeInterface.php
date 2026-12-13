@@ -22,7 +22,7 @@ use Serializable;
 
 /**
  * TypeInterface ensures consistency in typed values returned by ramsey/uuid
- * TypeInterface 保证了ramsey/uuid返回的类型值的一致性
+ * TypeInterface 保证了ramsey/uuid返回的类型值的一致性。
  *
  * @immutable
  */

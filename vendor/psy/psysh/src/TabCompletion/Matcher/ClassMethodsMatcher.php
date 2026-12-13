@@ -20,6 +20,7 @@ namespace Psy\TabCompletion\Matcher;
  *
  * Given a namespace and class, this matcher provides completion for static
  * methods.
+ * 给定命名空间和类，此匹配器可为静态方法提供补全。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */
@@ -35,6 +36,7 @@ class ClassMethodsMatcher extends AbstractMatcher
         $firstToken = \array_pop($tokens);
         if (self::tokenIs($firstToken, self::T_STRING)) {
             // second token is the nekudotayim operator
+			// 第二个令牌是nekudotayim操作符
             \array_pop($tokens);
         }
 

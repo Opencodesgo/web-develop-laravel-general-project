@@ -110,6 +110,7 @@ class DefaultTimeGenerator implements TimeGeneratorInterface
         }
 
         // Convert the node to hex if it is still an integer.
+		// 如果它仍然是一个整数,将节点转换为hex。
         if (is_int($node)) {
             $node = dechex($node);
         }

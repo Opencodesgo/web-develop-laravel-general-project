@@ -45,6 +45,7 @@ class Mock implements MockInterface
     /**
      * Stores an initial number of expectations that can be manipulated
      * while using the getter method.
+	 * 存储在使用getter方法时可以操作的初始期望的数量
      *
      * @var int
      */
@@ -53,7 +54,7 @@ class Mock implements MockInterface
     /**
      * Flag to indicate whether we can ignore method calls missing from our
      * expectations
-	 * 标志是否可以忽略从我们的期望中丢失的方法调用
+	 * 标志用于指示我们是否可以忽略方法调用中缺失的预期
      *
      * @var bool
      */
@@ -62,7 +63,7 @@ class Mock implements MockInterface
     /**
      * Flag to indicate whether we want to set the ignoreMissing flag on
      * mocks generated form this calls to this one
-	 * 标志是否要在mocks中设置忽略的标记生成这个调用
+	 * 标志用于指示我们是否希望将忽略缺失的标志设置为通过此调用生成的模拟对象
      *
      * @var bool
      */
@@ -71,7 +72,7 @@ class Mock implements MockInterface
     /**
      * Flag to indicate whether we can defer method calls missing from our
      * expectations
-	 * 指示是否可以推迟从我们的期望中丢失的方法调用
+	 * 标志用于指示我们是否可以推迟那些未在预期中出现的方法调用
      *
      * @var bool
      */
@@ -111,6 +112,7 @@ class Mock implements MockInterface
 
     /**
      * Ordered groups
+	 * 有序组
      *
      * @var array
      */
@@ -128,8 +130,7 @@ class Mock implements MockInterface
      * Instance of a core object on which methods are called in the event
      * it has been set, and an expectation for one of the object's methods
      * does not exist. This implements a simple partial mock proxy system.
-	 * 一个核心对象的实例,在它所设置的事件中调用该方法,并且对对象的一个方法的期望不存在。
-	 * 实现了一个简单的部分模拟代理系统。
+	 * 一个核心对象的实例，当其被设置时会调用方法，但该对象的方法期望并不存在。这实现了一个简单的部分模拟代理系统。
      *
      * @var object
      */
@@ -139,7 +140,6 @@ class Mock implements MockInterface
      * Flag to indicate we should ignore all expectations temporarily. Used
      * mainly to prevent expectation matching when in the middle of a mock
      * object recording session.
-	 * 表示我们应该暂时忽略所有的期望。主要用于防止在模拟对象记录会话中间的期望匹配。
      *
      * @var bool
      */
@@ -148,7 +148,6 @@ class Mock implements MockInterface
     /**
      * Stores all stubbed public methods separate from any on-object public
      * properties that may exist.
-	 * 商店所有的公共方法都与可能存在的任何对象公共属性分开
      *
      * @var array
      */

@@ -46,6 +46,7 @@ abstract class AbstractDefaultParametersMatcher extends AbstractContextAwareMatc
      * Takes in the default value of a parameter and turns it into a
      *  string representation that fits inline.
      * This is not 100% true to the original (newlines are inlined, for example).
+	 * 获取参数的默认值，并将其转换为适合内联显示的字符串表示形式。
      *
      * @param mixed $value
      */

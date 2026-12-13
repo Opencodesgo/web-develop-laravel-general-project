@@ -24,7 +24,7 @@ use function gettimeofday;
 
 /**
  * SystemTimeProvider retrieves the current time using built-in PHP functions
- * SystemTimeProvider 使用内置的PHP函数检索当前时间
+ * SystemTimeProvider 使用内置的PHP函数检索当前时间。
  */
 class SystemTimeProvider implements TimeProviderInterface
 {

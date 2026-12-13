@@ -17,7 +17,7 @@ namespace Psy\VarDumper;
 /**
  * Presenter injects itself as a dependency to all objects which
  * implement PresenterAware.
- * 呈现器将自己作为依赖注入到所有对象中
+ * 呈现器将自己作为依赖注入到所有对象中。
  */
 interface PresenterAware
 {

@@ -24,6 +24,7 @@ use Ramsey\Collection\ArrayInterface;
  * 将键映射到值的对象。
  *
  * A map cannot contain duplicate keys; each key can map to at most one value.
+ * map不能包含重复的键；每个键最多只能映射到一个值。
  *
  * @template K of array-key
  * @template T
@@ -41,6 +42,7 @@ interface MapInterface extends ArrayInterface
 
     /**
      * Returns `true` if this map maps one or more keys to the specified value.
+	 * 如果此映射将一个或多个键映射到指定值，则返回‘ true ’。
      *
      * This performs a strict type check on the value.
      *
@@ -69,6 +71,7 @@ interface MapInterface extends ArrayInterface
 
     /**
      * Associates the specified value with the specified key in this map.
+	 * 将指定值与此映射中的指定键关联。
      *
      * If the map previously contained a mapping for the key, the old value is
      * replaced by the specified value.
@@ -84,6 +87,7 @@ interface MapInterface extends ArrayInterface
     /**
      * Associates the specified value with the specified key in this map only if
      * it is not already set.
+	 * 仅当该值尚未设置时，才将指定值与指定键关联到本映射中。
      *
      * If there is already a value associated with `$key`, this returns that
      * value without replacing it.
@@ -110,6 +114,7 @@ interface MapInterface extends ArrayInterface
     /**
      * Removes the entry for the specified key only if it is currently mapped to
      * the specified value.
+	 * 删除该条目。
      *
      * This performs a strict type check on the value.
      *
@@ -123,6 +128,7 @@ interface MapInterface extends ArrayInterface
     /**
      * Replaces the entry for the specified key only if it is currently mapped
      * to some value.
+	 * 仅当指定键当前已映射到某个值时，才替换该键的条目。
      *
      * @param K $key The key to replace.
      * @param T $value The value to set at `$key`.
@@ -138,6 +144,7 @@ interface MapInterface extends ArrayInterface
 	 * 方法替换指定键的项指定值。
      *
      * This performs a strict type check on the value.
+	 * 这将对值执行严格的类型检查。
      *
      * @param K $key The key to remove from the map.
      * @param T $oldValue The value to match.

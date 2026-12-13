@@ -1,4 +1,7 @@
 <?php
+/**
+ * Laravel，Tinker，控制台，Tinker Command
+ */
 
 namespace Laravel\Tinker\Console;
 
@@ -15,6 +18,7 @@ class TinkerCommand extends Command
 {
     /**
      * Artisan commands to include in the tinker shell.
+	 * 在tinker shell中包含的Artisan命令
      *
      * @var array
      */
@@ -24,6 +28,7 @@ class TinkerCommand extends Command
 
     /**
      * The console command name.
+	 * 控制台命令名
      *
      * @var string
      */
@@ -31,6 +36,7 @@ class TinkerCommand extends Command
 
     /**
      * The console command description.
+	 * 控制台命令描述
      *
      * @var string
      */
@@ -38,6 +44,7 @@ class TinkerCommand extends Command
 
     /**
      * Execute the console command.
+	 * 执行控制台命令
      *
      * @return int
      */
@@ -90,6 +97,7 @@ class TinkerCommand extends Command
 
     /**
      * Get artisan commands to pass through to PsySH.
+	 * 获得artisan的命令通过到PsySH上
      *
      * @return array
      */
@@ -116,6 +124,7 @@ class TinkerCommand extends Command
 
     /**
      * Get an array of Laravel tailored casters.
+	 * 得到 Laravel tailored casters 数组
      *
      * @return array
      */
@@ -146,6 +155,7 @@ class TinkerCommand extends Command
 
     /**
      * Get the console command arguments.
+	 * 获取控制台命令参数
      *
      * @return array
      */
@@ -158,6 +168,7 @@ class TinkerCommand extends Command
 
     /**
      * Get the console command options.
+	 * 获取控制台命令选项
      *
      * @return array
      */

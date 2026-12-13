@@ -23,7 +23,7 @@ use RuntimeException;
  * Thrown when attempting to evaluate a property, method, or array key
  * that doesn't exist on an element or cannot otherwise be evaluated in the
  * current context.
- * 试图求值属性、方法。
+ * 在尝试求值时抛出，该元素上不存在该属性、方法或数组键，或者无法在当前上下文中求值。
  */
 class InvalidPropertyOrMethod extends RuntimeException implements CollectionException
 {

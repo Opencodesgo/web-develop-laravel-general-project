@@ -30,9 +30,10 @@ interface EventSubscriberInterface
 {
     /**
      * Returns an array of event names this subscriber wants to listen to.
-	 * 事件订阅者接口
+	 * 返回此订阅者想要收听的事件名称数组。
      *
      * The array keys are event names and the value can be:
+	 * 数组键是事件名称，其值可以是：
      *
      *  * The method name to call (priority defaults to 0)
      *  * An array composed of the method name to call and the priority

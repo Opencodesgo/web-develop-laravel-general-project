@@ -25,7 +25,7 @@ use function strlen;
 
 /**
  * Provides common serialization functionality to fields
- * 为字段提供通用的序列化功能
+ * 为字段提供通用的序列化功能。
  *
  * @immutable
  */

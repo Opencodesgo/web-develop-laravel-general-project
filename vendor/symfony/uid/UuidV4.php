@@ -1,4 +1,7 @@
 <?php
+/**
+ * Symfony，Component，Uid，UuidV4
+ */
 
 /*
  * This file is part of the Symfony package.
@@ -13,6 +16,7 @@ namespace Symfony\Component\Uid;
 
 /**
  * A v4 UUID contains a 122-bit random number.
+ * v4 UUID包含一个122位的随机数。
  *
  * @author Grégoire Pineau <lyrixx@lyrixx.info>
  */

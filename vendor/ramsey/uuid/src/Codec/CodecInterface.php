@@ -21,7 +21,7 @@ use Ramsey\Uuid\UuidInterface;
 
 /**
  * A codec encodes and decodes a UUID according to defined rules
- * 编解码器根据定义的规则对UUID进行编码和解码
+ * 编解码器根据定义的规则对UUID进行编码和解码。
  *
  * @immutable
  */

@@ -1,4 +1,7 @@
 <?php
+/**
+ * Laravel，可序列化闭包，Signers，Hmac
+ */
 
 namespace Laravel\SerializableClosure\Signers;
 
@@ -8,6 +11,7 @@ class Hmac implements Signer
 {
     /**
      * The secret key.
+	 * 密钥
      *
      * @var string
      */

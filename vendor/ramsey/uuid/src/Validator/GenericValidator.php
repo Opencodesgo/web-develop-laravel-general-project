@@ -24,7 +24,7 @@ use function str_replace;
 
 /**
  * GenericValidator validates strings as UUIDs of any variant
- * GenericValidator 将字符串作为任意变体的uuid进行验证
+ * GenericValidator 将字符串作为任意变体的uuid进行验证。
  *
  * @immutable
  */

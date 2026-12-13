@@ -20,6 +20,7 @@ namespace Psy;
  *
  * This interface is used to pass the Shell's context into commands and such
  * which require access to the current scope variables.
+ * 此接口用于将 Shell 的上下文传递给需要访问当前作用域变量的命令等。
  */
 interface ContextAware
 {

@@ -36,6 +36,7 @@ trait TypeTrait
 {
     /**
      * Returns `true` if value is of the specified type.
+	 * 如果value为指定类型，则返回‘ true ’。
      *
      * @param string $type The type to check the value against.
      * @param mixed $value The value to check.

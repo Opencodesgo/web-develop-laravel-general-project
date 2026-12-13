@@ -32,6 +32,7 @@ trait LockableTrait
 
     /**
      * Locks a command.
+	 * 锁定命令
      */
     private function lock(?string $name = null, bool $blocking = false): bool
     {

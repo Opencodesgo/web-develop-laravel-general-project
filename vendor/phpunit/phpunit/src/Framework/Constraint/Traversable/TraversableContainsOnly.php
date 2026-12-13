@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，约束，可否认的包含
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -47,6 +52,7 @@ final class TraversableContainsOnly extends Constraint
 
     /**
      * Evaluates the constraint for parameter $other.
+	 * 计算参数$ other的约束。
      *
      * If $returnResult is set to false (the default), an exception is thrown
      * in case of a failure. null is returned otherwise.
@@ -85,6 +91,7 @@ final class TraversableContainsOnly extends Constraint
 
     /**
      * Returns a string representation of the constraint.
+	 * 返回约束的字符串表示
      */
     public function toString(): string
     {

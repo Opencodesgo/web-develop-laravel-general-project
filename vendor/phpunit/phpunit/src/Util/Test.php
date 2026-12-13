@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，测试
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -132,6 +137,7 @@ final class Test
 
     /**
      * Returns lines of code specified with the @uses annotation.
+	 * 返回使用注释指定的代码行
      *
      * @psalm-param class-string $className
      *
@@ -189,6 +195,7 @@ final class Test
 
     /**
      * Returns the missing requirements for a test.
+	 * 返回测试的缺失需求
      *
      * @psalm-param class-string $className
      *
@@ -319,6 +326,7 @@ final class Test
 
     /**
      * Returns the provided data for a method.
+	 * 返回提供的方法的数据
      *
      * @psalm-param class-string $className
      *
@@ -744,6 +752,7 @@ final class Test
 
     /**
      * Merge two arrays together.
+	 * 将两个数组合并在一起。
      *
      * If an integer key exists in both arrays and preserveNumericKeys is false, the value
      * from the second array will be appended to the first array. If both values are arrays, they

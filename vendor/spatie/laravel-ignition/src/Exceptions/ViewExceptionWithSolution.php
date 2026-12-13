@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，LaravelIgnition，异常，查看异常并提供解决方案
+ * Spatie，LaravelIgnition，异常，视图异常提供解决方案
  */
 
 namespace Spatie\LaravelIgnition\Exceptions;

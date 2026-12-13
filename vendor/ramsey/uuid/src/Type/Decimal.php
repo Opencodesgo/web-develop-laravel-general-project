@@ -26,7 +26,7 @@ use function str_starts_with;
 
 /**
  * A value object representing a decimal
- * 表示小数的值对象
+ * 表示小数的值对象。
  *
  * This class exists for type-safety purposes, to ensure that decimals returned from ramsey/uuid methods as strings are
  * truly decimals and not some other kind of string.
@@ -52,6 +52,7 @@ final class Decimal implements NumberInterface
         }
 
         // Remove the leading +-symbol.
+		// 删除前面的+符号
         if (str_starts_with($value, '+')) {
             $value = substr($value, 1);
         }

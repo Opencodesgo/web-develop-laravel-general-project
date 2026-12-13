@@ -1,6 +1,6 @@
 <?php
 /**
- * Dotenv，加载器，Loader 
+ * Dotenv，加载器 ，加载器 
  */
 
 declare(strict_types=1);

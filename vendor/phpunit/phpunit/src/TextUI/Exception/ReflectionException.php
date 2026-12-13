@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，文本UI，反射异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *

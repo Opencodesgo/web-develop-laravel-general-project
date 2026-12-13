@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，LaravelIgnition，记录器，Dump 记录器，转储控制器
+ * Spatie，LaravelIgnition，记录器，Dump 记录器，转储处理器
  */
 
 namespace Spatie\LaravelIgnition\Recorders\DumpRecorder;

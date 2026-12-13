@@ -1,6 +1,6 @@
 <?php
 /**
- * Carbon，Doctrine，Carbon 教条类型
+ * Carbon，Doctrine，Carbon 主义类型
  */
 
 declare(strict_types=1);

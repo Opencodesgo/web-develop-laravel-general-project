@@ -40,6 +40,7 @@ function v1($node = null, ?int $clockSeq = null): string
 
 /**
  * Returns a version 2 (DCE Security) UUID from a local domain, local identifier, host ID, clock sequence, and the current time
+ * 返回来自本地域的版本2 (DCE Security) UUID、本地标识符、主机ID、时钟序列和当前时间。
  *
  * @param int $localDomain The local domain to use when generating bytes, according to DCE Security
  * @param IntegerObject | null $localIdentifier The local identifier for the given domain; this may be a UID or GID on
@@ -62,6 +63,7 @@ function v2(
 
 /**
  * Returns a version 3 (name-based) UUID based on the MD5 hash of a namespace ID and a name
+ * 根据名称空间ID和名称的MD5散列返回版本3（基于名称的）UUID
  *
  * @param UuidInterface | string $ns The namespace (must be a valid UUID)
  *
@@ -76,6 +78,7 @@ function v3($ns, string $name): string
 
 /**
  * Returns a version 4 (random) UUID
+ * 返回版本4（随机）UUID
  *
  * @return non-empty-string Version 4 UUID as a string
  */
@@ -86,6 +89,7 @@ function v4(): string
 
 /**
  * Returns a version 5 (name-based) UUID based on the SHA-1 hash of a namespace ID and a name
+ * 根据名称空间ID和名称的SHA-1散列返回版本5（基于名称的）UUID
  *
  * @param UuidInterface | string $ns The namespace (must be a valid UUID)
  *
@@ -100,6 +104,7 @@ function v5($ns, string $name): string
 
 /**
  * Returns a version 6 (reordered Gregorian time) UUID from a host ID, sequence number, and the current time
+ * 从主机ID、序列号和当前时间返回版本6（重新排序的公历时间）UUID。
  *
  * @param Hexadecimal | null $node A 48-bit number representing the hardware address
  * @param int | null $clockSeq A 14-bit number used to help avoid duplicates that could arise when the clock is set
@@ -114,6 +119,7 @@ function v6(?Hexadecimal $node = null, ?int $clockSeq = null): string
 
 /**
  * Returns a version 7 (Unix Epoch time) UUID
+ * 返回版本7 （Unix纪元时间）UUID
  *
  * @param DateTimeInterface|null $dateTime An optional date/time from which to create the version 7 UUID. If not
  *     provided, the UUID is generated using the current date/time.

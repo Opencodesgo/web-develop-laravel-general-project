@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，文本UI，命令
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -165,6 +170,7 @@ class Command
 
     /**
      * Create a TestRunner, override in subclasses.
+	 * 创建一个TestRunner，在子类中重写。
      */
     protected function createRunner(): TestRunner
     {
@@ -173,6 +179,7 @@ class Command
 
     /**
      * Handles the command-line arguments.
+	 * 处理命令行参数。
      *
      * A child class of PHPUnit\TextUI\Command can hook into the argument
      * parsing by adding the switch(es) to the $longOptions array and point to a
@@ -421,6 +428,7 @@ class Command
 
     /**
      * Handles the loading of the PHPUnit\Runner\TestSuiteLoader implementation.
+	 * 处理PHPUnit\Runner\TestSuiteLoader实现的加载
      *
      * @deprecated see https://github.com/sebastianbergmann/phpunit/issues/4039
      */
@@ -485,6 +493,7 @@ class Command
 
     /**
      * Handles the loading of the PHPUnit\Util\Printer implementation.
+	 * 处理PHPUnit \ Util \打印机实现的加载
      *
      * @return null|Printer|string
      */
@@ -560,6 +569,7 @@ class Command
 
     /**
      * Loads a bootstrap file.
+	 * 加载一个引导文件
      */
     protected function handleBootstrap(string $filename): void
     {
@@ -632,6 +642,7 @@ class Command
 
     /**
      * Show the help message.
+	 * 显示帮助信息
      */
     protected function showHelp(): void
     {
@@ -641,6 +652,7 @@ class Command
 
     /**
      * Custom callback for test suite discovery.
+	 * 测试套件发现的自定义回调
      */
     protected function handleCustomTestSuite(): void
     {

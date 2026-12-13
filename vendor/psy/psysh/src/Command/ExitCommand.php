@@ -20,7 +20,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 
 /**
  * Exit the Psy Shell.
- * 退出 Psy Shell
+ * 退出 Psy Shell。
  *
  * Just what it says on the tin.
  */

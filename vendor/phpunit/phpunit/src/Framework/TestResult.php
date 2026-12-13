@@ -1,7 +1,7 @@
 <?php declare(strict_types=1);
 
 /**
- * PHPUnit，框架，测试套件
+ * PHPUnit，框架，测试结果
  */
 
 /*
@@ -285,6 +285,7 @@ final class TestResult implements Countable
 
     /**
      * Adds an error to the list of errors.
+	 * 将错误添加到错误列表中
      */
     public function addError(Test $test, Throwable $t, float $time): void
     {
@@ -342,6 +343,7 @@ final class TestResult implements Countable
     /**
      * Adds a warning to the list of warnings.
      * The passed in exception caused the warning.
+	 * 向警告列表中添加一条警告。该警告由传入的异常引发。
      */
     public function addWarning(Test $test, Warning $e, float $time): void
     {
@@ -361,6 +363,7 @@ final class TestResult implements Countable
     /**
      * Adds a failure to the list of failures.
      * The passed in exception caused the failure.
+	 * 将失败添加到失败列表中。传入异常导致失败。
      */
     public function addFailure(Test $test, AssertionFailedError $e, float $time): void
     {
@@ -411,6 +414,7 @@ final class TestResult implements Countable
 
     /**
      * Informs the result that a test suite will be started.
+	 * 通知测试套件将被启动的结果
      */
     public function startTestSuite(TestSuite $suite): void
     {
@@ -423,6 +427,7 @@ final class TestResult implements Countable
 
     /**
      * Informs the result that a test suite was completed.
+	 * 通知测试套件已完成的结果
      */
     public function endTestSuite(TestSuite $suite): void
     {
@@ -437,6 +442,7 @@ final class TestResult implements Countable
 
     /**
      * Informs the result that a test will be started.
+	 * 通知将启动测试的结果
      */
     public function startTest(Test $test): void
     {
@@ -450,6 +456,7 @@ final class TestResult implements Countable
 
     /**
      * Informs the result that a test was completed.
+	 * 通知测试已完成的结果
      *
      * @throws InvalidArgumentException
      */
@@ -481,6 +488,7 @@ final class TestResult implements Countable
 
     /**
      * Returns true if no risky test occurred.
+	 * 如果没有发生风险测试，则返回true。
      */
     public function allHarmless(): bool
     {
@@ -489,6 +497,7 @@ final class TestResult implements Countable
 
     /**
      * Gets the number of risky tests.
+	 * 获取风险测试的数量
      */
     public function riskyCount(): int
     {
@@ -497,6 +506,7 @@ final class TestResult implements Countable
 
     /**
      * Returns true if no incomplete test occurred.
+	 * 如果没有发生不完整的测试，则返回true。
      */
     public function allCompletelyImplemented(): bool
     {
@@ -505,6 +515,7 @@ final class TestResult implements Countable
 
     /**
      * Gets the number of incomplete tests.
+	 * 获取未完成测试的数量
      */
     public function notImplementedCount(): int
     {
@@ -513,6 +524,7 @@ final class TestResult implements Countable
 
     /**
      * Returns an array of TestFailure objects for the risky tests.
+	 * 返回风险测试的TestFailure对象数组
      *
      * @return TestFailure[]
      */
@@ -523,6 +535,7 @@ final class TestResult implements Countable
 
     /**
      * Returns an array of TestFailure objects for the incomplete tests.
+	 * 返回未完成测试的TestFailure对象数组
      *
      * @return TestFailure[]
      */
@@ -533,6 +546,7 @@ final class TestResult implements Countable
 
     /**
      * Returns true if no test has been skipped.
+	 * 如果没有跳过测试，则返回true。
      */
     public function noneSkipped(): bool
     {
@@ -541,6 +555,7 @@ final class TestResult implements Countable
 
     /**
      * Gets the number of skipped tests.
+	 * 获取跳过测试的数量
      */
     public function skippedCount(): int
     {
@@ -549,6 +564,7 @@ final class TestResult implements Countable
 
     /**
      * Returns an array of TestFailure objects for the skipped tests.
+	 * 为跳过的测试返回TestFailure对象数组
      *
      * @return TestFailure[]
      */
@@ -559,6 +575,7 @@ final class TestResult implements Countable
 
     /**
      * Gets the number of detected errors.
+	 * 获取检测到的错误的数量
      */
     public function errorCount(): int
     {
@@ -567,6 +584,7 @@ final class TestResult implements Countable
 
     /**
      * Returns an array of TestFailure objects for the errors.
+	 * 返回错误的TestFailure对象数组
      *
      * @return TestFailure[]
      */
@@ -577,6 +595,7 @@ final class TestResult implements Countable
 
     /**
      * Gets the number of detected failures.
+	 * 获取检测到的故障数量
      */
     public function failureCount(): int
     {
@@ -585,6 +604,7 @@ final class TestResult implements Countable
 
     /**
      * Returns an array of TestFailure objects for the failures.
+	 * 返回失败的TestFailure对象数组
      *
      * @return TestFailure[]
      */
@@ -595,6 +615,7 @@ final class TestResult implements Countable
 
     /**
      * Gets the number of detected warnings.
+	 * 获取检测到的警告的数量
      */
     public function warningCount(): int
     {
@@ -603,6 +624,7 @@ final class TestResult implements Countable
 
     /**
      * Returns an array of TestFailure objects for the warnings.
+	 * 返回用于警告的测试失败对象数组
      *
      * @return TestFailure[]
      */
@@ -613,6 +635,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the names of the tests that have passed.
+	 * 返回已通过的测试的名称
      */
     public function passed(): array
     {
@@ -621,6 +644,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the names of the TestSuites that have passed.
+	 * 返回已通过的testsuite的名称。
      *
      * This enables @depends-annotations for TestClassName::class
      */
@@ -631,6 +655,7 @@ final class TestResult implements Countable
 
     /**
      * Returns whether code coverage information should be collected.
+	 * 返回是否应该收集代码覆盖率信息
      */
     public function getCollectCodeCoverageInformation(): bool
     {
@@ -639,6 +664,7 @@ final class TestResult implements Countable
 
     /**
      * Runs a TestCase.
+	 * 运行测试用例
      *
      * @throws \SebastianBergmann\CodeCoverage\InvalidArgumentException
      * @throws CodeCoverageException
@@ -989,6 +1015,7 @@ final class TestResult implements Countable
 
     /**
      * Gets the number of run tests.
+	 * 获取运行测试的数量
      */
     public function count(): int
     {
@@ -997,6 +1024,7 @@ final class TestResult implements Countable
 
     /**
      * Checks whether the test run should stop.
+	 * 检查测试运行是否应该停止
      */
     public function shouldStop(): bool
     {
@@ -1005,6 +1033,7 @@ final class TestResult implements Countable
 
     /**
      * Marks that the test run should stop.
+	 * 标志测试运行应该停止
      */
     public function stop(): void
     {
@@ -1013,6 +1042,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the code coverage object.
+	 * 返回代码覆盖率对象
      */
     public function getCodeCoverage(): ?CodeCoverage
     {
@@ -1021,6 +1051,7 @@ final class TestResult implements Countable
 
     /**
      * Sets the code coverage object.
+	 * 设置代码覆盖对象
      */
     public function setCodeCoverage(CodeCoverage $codeCoverage): void
     {
@@ -1029,6 +1060,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the deprecation-to-exception conversion.
+	 * 启用或禁用弃用对异常转换
      */
     public function convertDeprecationsToExceptions(bool $flag): void
     {
@@ -1037,6 +1069,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the deprecation-to-exception conversion setting.
+	 * 返回弃用到异常转换设置
      */
     public function getConvertDeprecationsToExceptions(): bool
     {
@@ -1045,6 +1078,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the error-to-exception conversion.
+	 * 启用或禁用错误到异常转换
      */
     public function convertErrorsToExceptions(bool $flag): void
     {
@@ -1053,6 +1087,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the error-to-exception conversion setting.
+	 * 返回错误到异常转换设置
      */
     public function getConvertErrorsToExceptions(): bool
     {
@@ -1061,6 +1096,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the notice-to-exception conversion.
+	 * 启用或禁用通知异常转换
      */
     public function convertNoticesToExceptions(bool $flag): void
     {
@@ -1069,6 +1105,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the notice-to-exception conversion setting.
+	 * 返回注意到异常转换设置
      */
     public function getConvertNoticesToExceptions(): bool
     {
@@ -1077,6 +1114,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the warning-to-exception conversion.
+	 * 启用或禁用转换到异常转换
      */
     public function convertWarningsToExceptions(bool $flag): void
     {
@@ -1085,6 +1123,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the warning-to-exception conversion setting.
+	 * 返回闹钟对异常转换设置
      */
     public function getConvertWarningsToExceptions(): bool
     {
@@ -1093,6 +1132,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the stopping when an error occurs.
+	 * 当发生错误时启用或禁用停止
      */
     public function stopOnError(bool $flag): void
     {
@@ -1101,6 +1141,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the stopping when a failure occurs.
+	 * 当故障发生时,启用或禁用停止。
      */
     public function stopOnFailure(bool $flag): void
     {
@@ -1109,6 +1150,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the stopping when a warning occurs.
+	 * 当警告发生时,启用或禁用停止。
      */
     public function stopOnWarning(bool $flag): void
     {
@@ -1177,6 +1219,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the stopping for risky tests.
+	 * 启用或禁用停止风险测试
      */
     public function stopOnRisky(bool $flag): void
     {
@@ -1185,6 +1228,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the stopping for incomplete tests.
+	 * 启用或禁用停止测试的停止
      */
     public function stopOnIncomplete(bool $flag): void
     {
@@ -1193,6 +1237,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the stopping for skipped tests.
+	 * 启用或禁用停止测试的停止
      */
     public function stopOnSkipped(bool $flag): void
     {
@@ -1201,6 +1246,7 @@ final class TestResult implements Countable
 
     /**
      * Enables or disables the stopping for defects: error, failure, warning.
+	 * 启用或禁用故障的停止:错误、失败、警告。
      */
     public function stopOnDefect(bool $flag): void
     {
@@ -1209,6 +1255,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the time spent running the tests.
+	 * 返回运行测试的时间
      */
     public function time(): float
     {
@@ -1217,6 +1264,7 @@ final class TestResult implements Countable
 
     /**
      * Returns whether the entire test was successful or not.
+	 * 返回整个测试是否成功
      */
     public function wasSuccessful(): bool
     {
@@ -1235,6 +1283,7 @@ final class TestResult implements Countable
 
     /**
      * Sets the default timeout for tests.
+	 * 设置测试的默认超时
      */
     public function setDefaultTimeLimit(int $timeout): void
     {
@@ -1243,6 +1292,7 @@ final class TestResult implements Countable
 
     /**
      * Sets the timeout for small tests.
+	 * 设置小测试的超时时间
      */
     public function setTimeoutForSmallTests(int $timeout): void
     {
@@ -1251,6 +1301,7 @@ final class TestResult implements Countable
 
     /**
      * Sets the timeout for medium tests.
+	 * 为中测试设置超时
      */
     public function setTimeoutForMediumTests(int $timeout): void
     {
@@ -1259,6 +1310,7 @@ final class TestResult implements Countable
 
     /**
      * Sets the timeout for large tests.
+	 * 设置大型测试的超时时间
      */
     public function setTimeoutForLargeTests(int $timeout): void
     {
@@ -1267,6 +1319,7 @@ final class TestResult implements Countable
 
     /**
      * Returns the set timeout for large tests.
+	 * 返回大型测试的设置超时
      */
     public function getTimeoutForLargeTests(): int
     {

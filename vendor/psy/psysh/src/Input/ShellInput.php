@@ -30,12 +30,14 @@ class ShellInput extends StringInput
     /**
      * Unlike the parent implementation's tokens, this contains an array of
      * token/rest pairs, so that code arguments can be handled while parsing.
+	 * 与父实现中的令牌不同，这里包含一个令牌/剩余代码对数组，以便在解析过程中处理代码参数。
      */
     private array $tokenPairs;
     private array $parsed = [];
 
     /**
      * Constructor.
+	 * 构造函数
      *
      * @param string $input An array of parameters from the CLI (in the argv format)
      */
@@ -134,6 +136,7 @@ class ShellInput extends StringInput
         while (null !== $tokenPair = \array_shift($this->parsed)) {
             // token is what you'd expect. rest is the remainder of the input
             // string, including token, and will be used if this is a code arg.
+			// token 就是你所预期的。rest 是输入字符串的剩余部分，包括 token，如果这是代码参数，则会被使用。
             list($token, $rest) = $tokenPair;
 
             if ($parseOptions && '' === $token) {
@@ -164,12 +167,14 @@ class ShellInput extends StringInput
         $c = \count($this->arguments);
 
         // if input is expecting another argument, add it
+		// 如果输入需要另一个参数，则添加它。
         if ($this->definition->hasArgument($c)) {
             $arg = $this->definition->getArgument($c);
 
             if ($arg instanceof CodeArgument) {
                 // When we find a code argument, we're done parsing. Add the
                 // remaining input to the current argument and call it a day.
+				// 当我们遇到代码参数时，解析就结束了。将剩余输入添加到当前参数中，然后结束。
                 $this->parsed = [];
                 $this->arguments[$arg->getName()] = $rest;
             } else {
@@ -202,6 +207,7 @@ class ShellInput extends StringInput
     }
 
     // Everything below this is copypasta from ArgvInput private methods
+	// 下面的一切都是来自ArgvInput私有方法的拷贝
     // @codeCoverageIgnoreStart
 
     /**
@@ -314,6 +320,7 @@ class ShellInput extends StringInput
         if (\in_array($value, ['', null], true) && $option->acceptValue() && \count($this->parsed)) {
             // if option accepts an optional or mandatory argument
             // let's see if there is one provided
+			// 如果选项接受可选或必需参数，我们来看看是否提供了该参数。
             $next = \array_shift($this->parsed);
             $nextToken = $next[0];
             if ((isset($nextToken[0]) && '-' !== $nextToken[0]) || \in_array($nextToken, ['', null], true)) {

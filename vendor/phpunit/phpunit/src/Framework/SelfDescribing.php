@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，自描述性
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -16,6 +21,7 @@ interface SelfDescribing
 {
     /**
      * Returns a string representation of the object.
+	 * 返回对象的字符串表示形式
      */
     public function toString(): string;
 }

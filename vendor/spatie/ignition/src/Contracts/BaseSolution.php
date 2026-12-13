@@ -18,6 +18,7 @@ class BaseSolution implements Solution
     {
         // It's important to keep the return type as static because
         // the old Facade Ignition contracts extend from this method.
+		// 保持返回类型是静态的很重要,因为旧的Facade点火合同从这个方法扩展。
 
         /** @phpstan-ignore-next-line */
         return new static($title);

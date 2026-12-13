@@ -22,7 +22,7 @@ use Symfony\Component\Console\Input\InputOption;
 
 /**
  * XML descriptor.
- * Xml 描述符
+ * Xml 描述符。
  *
  * @author Jean-François Simon <contact@jfsimon.fr>
  *

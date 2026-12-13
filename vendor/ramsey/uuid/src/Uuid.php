@@ -44,7 +44,7 @@ use function substr;
 
 /**
  * Uuid provides constants and static methods for working with and generating UUIDs
- * Uuid为处理和生成Uuid提供了常量和静态方法
+ * Uuid为处理和生成Uuid提供了常量和静态方法。
  *
  * @immutable
  */
@@ -62,6 +62,7 @@ class Uuid implements UuidInterface
 
     /**
      * When this namespace is specified, the name string is a URL
+	 * 当指定此命名空间时，名称字符串是URL。
      *
      * @link https://www.rfc-editor.org/rfc/rfc9562#section-6.6 RFC 9562, 6.6. Namespace ID Usage and Allocation
      */
@@ -69,6 +70,7 @@ class Uuid implements UuidInterface
 
     /**
      * When this namespace is specified, the name string is an ISO OID
+	 * 当指定此命名空间时，名称字符串是一个ISO OID。
      *
      * @link https://www.rfc-editor.org/rfc/rfc9562#section-6.6 RFC 9562, 6.6. Namespace ID Usage and Allocation
      */

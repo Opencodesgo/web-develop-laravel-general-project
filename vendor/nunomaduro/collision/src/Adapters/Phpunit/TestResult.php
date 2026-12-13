@@ -132,21 +132,27 @@ final class TestResult
         }
 
         // First, lets replace underscore by spaces.
+		// 首先，让我们用空格替换下划线。
         $name = str_replace('_', ' ', $name);
 
         // Then, replace upper cases by spaces.
+		// 然后,用空格代替大写字母。
         $name = (string) preg_replace('/([A-Z])/', ' $1', $name);
 
         // Finally, if it starts with `test`, we remove it.
+		// 最后，如果它以“test”开头，我们就删除它。
         $name = (string) preg_replace('/^test/', '', $name);
 
         // Removes spaces
+		// 删除空格
         $name = trim($name);
 
         // Lower case everything
+		// 全部小写
         $name = mb_strtolower($name);
 
         // Add the dataset name if it has one
+		// 如果有数据集名称，则添加数据集名称。
         if ($dataName = $testCase->dataName()) {
             if (is_int($dataName)) {
                 $name .= sprintf(' with data set #%d', $dataName);

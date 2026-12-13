@@ -216,6 +216,7 @@ abstract class Assert
 
     /**
      * Asserts that a haystack contains only values of a given type.
+	 * 断言haystack只包含给定类型的值
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -238,6 +239,7 @@ abstract class Assert
 
     /**
      * Asserts that a haystack contains only instances of a given class name.
+	 * 断言haystack只包含给定类名的实例
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -256,6 +258,7 @@ abstract class Assert
 
     /**
      * Asserts that a haystack does not contain only values of a given type.
+	 * 断言haystack不包含给定类型的值
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -280,6 +283,7 @@ abstract class Assert
 
     /**
      * Asserts the number of elements of an array, Countable or Traversable.
+	 * 断言数组的元素的数量,可数的或可穿越的。
      *
      * @param Countable|iterable $haystack
      *
@@ -306,6 +310,7 @@ abstract class Assert
 
     /**
      * Asserts the number of elements of an array, Countable or Traversable.
+	 * 断言数组的元素的数量,可数的或可穿越的。
      *
      * @param Countable|iterable $haystack
      *
@@ -332,6 +337,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are equal.
+	 * 断言两个变量是否相等
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -345,6 +351,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are equal (canonicalizing).
+	 * 断言两个变量相等（规范化）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -358,6 +365,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are equal (ignoring case).
+	 * 断言两个变量相等(忽略大小写)
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -371,6 +379,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are equal (with delta).
+	 * 断言两个变量相等（用delta）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -387,6 +396,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are not equal.
+	 * 断言两个变量不相等
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -402,6 +412,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are not equal (canonicalizing).
+	 * 断言两个变量不相等（规范化）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -417,6 +428,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are not equal (ignoring case).
+	 * 断言两个变量不相等（忽略大小写）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -432,6 +444,7 @@ abstract class Assert
 
     /**
      * Asserts that two variables are not equal (with delta).
+	 * 断言两个变量不相等（用delta）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -462,6 +475,7 @@ abstract class Assert
 
     /**
      * Asserts that a variable is empty.
+	 * 断言变量为空
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -479,6 +493,7 @@ abstract class Assert
 
     /**
      * Asserts that a variable is not empty.
+	 * 断言变量不是空的
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -496,6 +511,7 @@ abstract class Assert
 
     /**
      * Asserts that a value is greater than another value.
+	 * 断言一个值是否大于另一个值
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -507,6 +523,7 @@ abstract class Assert
 
     /**
      * Asserts that a value is greater than or equal to another value.
+	 * 断言一个值是否大于或等于另一个值
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -522,6 +539,7 @@ abstract class Assert
 
     /**
      * Asserts that a value is smaller than another value.
+	 * 断言一个值小于另一个值
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -533,6 +551,7 @@ abstract class Assert
 
     /**
      * Asserts that a value is smaller than or equal to another value.
+	 * 断言值小于或等于另一个值
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -545,6 +564,7 @@ abstract class Assert
     /**
      * Asserts that the contents of one file is equal to the contents of another
      * file.
+	 * 断言一个文件的内容与另一个文件的内容相等
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -562,6 +582,7 @@ abstract class Assert
     /**
      * Asserts that the contents of one file is equal to the contents of another
      * file (canonicalizing).
+	 * 断言一个文件的内容等于另一个文件的内容（进行规范化）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -581,6 +602,7 @@ abstract class Assert
     /**
      * Asserts that the contents of one file is equal to the contents of another
      * file (ignoring case).
+	 * 断言一个文件的内容与另一个文件的内容相等（忽略大小写）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -598,6 +620,7 @@ abstract class Assert
     /**
      * Asserts that the contents of one file is not equal to the contents of
      * another file.
+	 * 断言一个文件的内容与另一个文件的内容不相等
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -617,6 +640,7 @@ abstract class Assert
     /**
      * Asserts that the contents of one file is not equal to the contents of another
      * file (canonicalizing).
+	 * 断言一个文件的内容不等于另一个文件的内容（规范化）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -636,6 +660,7 @@ abstract class Assert
     /**
      * Asserts that the contents of one file is not equal to the contents of another
      * file (ignoring case).
+	 * 断言一个文件的内容不等于另一个文件的内容（忽略大小写）
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -655,6 +680,7 @@ abstract class Assert
     /**
      * Asserts that the contents of a string is equal
      * to the contents of a file.
+	 * 断言字符串的内容与文件的内容相等
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -671,6 +697,7 @@ abstract class Assert
     /**
      * Asserts that the contents of a string is equal
      * to the contents of a file (canonicalizing).
+	 * 断言字符串的内容与文件的内容（规范化后）相等
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -687,6 +714,7 @@ abstract class Assert
     /**
      * Asserts that the contents of a string is equal
      * to the contents of a file (ignoring case).
+	 * 断言字符串的内容与文件的内容(忽略用例)相等
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -703,6 +731,7 @@ abstract class Assert
     /**
      * Asserts that the contents of a string is not equal
      * to the contents of a file.
+	 * 断言字符串的内容不等于文件的内容
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -721,6 +750,7 @@ abstract class Assert
     /**
      * Asserts that the contents of a string is not equal
      * to the contents of a file (canonicalizing).
+	 * 断言字符串的内容不等于文件的内容(规范化)
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -739,6 +769,7 @@ abstract class Assert
     /**
      * Asserts that the contents of a string is not equal
      * to the contents of a file (ignoring case).
+	 * 断言字符串的内容不等于文件的内容(忽略案例)
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -756,6 +787,7 @@ abstract class Assert
 
     /**
      * Asserts that a file/dir is readable.
+	 * 断言文件/ dir可读
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -767,6 +799,7 @@ abstract class Assert
 
     /**
      * Asserts that a file/dir exists and is not readable.
+	 * 断言文件/ dir存在并不可读
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -778,6 +811,7 @@ abstract class Assert
 
     /**
      * Asserts that a file/dir exists and is not readable.
+	 * 断言文件/ dir存在并不可读
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -795,6 +829,7 @@ abstract class Assert
 
     /**
      * Asserts that a file/dir exists and is writable.
+	 * 断言文件/ dir存在并可写
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -806,6 +841,7 @@ abstract class Assert
 
     /**
      * Asserts that a file/dir exists and is not writable.
+	 * 断言文件/ dir存在并无法写
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -817,6 +853,7 @@ abstract class Assert
 
     /**
      * Asserts that a file/dir exists and is not writable.
+	 * 断言文件/ dir存在并无法写
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -834,6 +871,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory exists.
+	 * 断言存在一个目录
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -845,6 +883,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory does not exist.
+	 * 断言目录不存在
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -856,6 +895,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory does not exist.
+	 * 断言目录不存在
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -873,6 +913,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory exists and is readable.
+	 * 断言目录存在并可读
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -885,6 +926,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory exists and is not readable.
+	 * 断言目录存在,并不可读
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -897,6 +939,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory exists and is not readable.
+	 * 断言目录存在,并不可读。
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -915,6 +958,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory exists and is writable.
+	 * 断言目录存在并可写
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -927,6 +971,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory exists and is not writable.
+	 * 断言目录存在并无法写
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -939,6 +984,7 @@ abstract class Assert
 
     /**
      * Asserts that a directory exists and is not writable.
+	 * 断言目录存在并无法写
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -957,6 +1003,7 @@ abstract class Assert
 
     /**
      * Asserts that a file exists.
+	 * 断言存在一个文件
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -968,6 +1015,7 @@ abstract class Assert
 
     /**
      * Asserts that a file does not exist.
+	 * 断言一个文件不存在
      *
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
      * @throws ExpectationFailedException
@@ -979,1994 +1027,1996 @@ abstract class Assert
 
     /**
      * Asserts that a file does not exist.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @codeCoverageIgnore
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4077
-     */
-    public static function assertFileNotExists(string $filename, string $message = ''): void
-    {
-        self::createWarning('assertFileNotExists() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertFileDoesNotExist() instead.');
-
-        static::assertThat($filename, new LogicalNot(new FileExists), $message);
-    }
-
-    /**
-     * Asserts that a file exists and is readable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertFileIsReadable(string $file, string $message = ''): void
-    {
-        self::assertFileExists($file, $message);
-        self::assertIsReadable($file, $message);
-    }
-
-    /**
-     * Asserts that a file exists and is not readable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertFileIsNotReadable(string $file, string $message = ''): void
-    {
-        self::assertFileExists($file, $message);
-        self::assertIsNotReadable($file, $message);
-    }
-
-    /**
-     * Asserts that a file exists and is not readable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @codeCoverageIgnore
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4080
-     */
-    public static function assertFileNotIsReadable(string $file, string $message = ''): void
-    {
-        self::createWarning('assertFileNotIsReadable() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertFileIsNotReadable() instead.');
-
-        self::assertFileExists($file, $message);
-        self::assertIsNotReadable($file, $message);
-    }
-
-    /**
-     * Asserts that a file exists and is writable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertFileIsWritable(string $file, string $message = ''): void
-    {
-        self::assertFileExists($file, $message);
-        self::assertIsWritable($file, $message);
-    }
-
-    /**
-     * Asserts that a file exists and is not writable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertFileIsNotWritable(string $file, string $message = ''): void
-    {
-        self::assertFileExists($file, $message);
-        self::assertIsNotWritable($file, $message);
-    }
-
-    /**
-     * Asserts that a file exists and is not writable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @codeCoverageIgnore
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4083
-     */
-    public static function assertFileNotIsWritable(string $file, string $message = ''): void
-    {
-        self::createWarning('assertFileNotIsWritable() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertFileIsNotWritable() instead.');
-
-        self::assertFileExists($file, $message);
-        self::assertIsNotWritable($file, $message);
-    }
-
-    /**
-     * Asserts that a condition is true.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert true $condition
-     */
-    public static function assertTrue($condition, string $message = ''): void
-    {
-        static::assertThat($condition, static::isTrue(), $message);
-    }
-
-    /**
-     * Asserts that a condition is not true.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !true $condition
-     */
-    public static function assertNotTrue($condition, string $message = ''): void
-    {
-        static::assertThat($condition, static::logicalNot(static::isTrue()), $message);
-    }
-
-    /**
-     * Asserts that a condition is false.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert false $condition
-     */
-    public static function assertFalse($condition, string $message = ''): void
-    {
-        static::assertThat($condition, static::isFalse(), $message);
-    }
-
-    /**
-     * Asserts that a condition is not false.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !false $condition
-     */
-    public static function assertNotFalse($condition, string $message = ''): void
-    {
-        static::assertThat($condition, static::logicalNot(static::isFalse()), $message);
-    }
-
-    /**
-     * Asserts that a variable is null.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert null $actual
-     */
-    public static function assertNull($actual, string $message = ''): void
-    {
-        static::assertThat($actual, static::isNull(), $message);
-    }
-
-    /**
-     * Asserts that a variable is not null.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !null $actual
-     */
-    public static function assertNotNull($actual, string $message = ''): void
-    {
-        static::assertThat($actual, static::logicalNot(static::isNull()), $message);
-    }
-
-    /**
-     * Asserts that a variable is finite.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertFinite($actual, string $message = ''): void
-    {
-        static::assertThat($actual, static::isFinite(), $message);
-    }
-
-    /**
-     * Asserts that a variable is infinite.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertInfinite($actual, string $message = ''): void
-    {
-        static::assertThat($actual, static::isInfinite(), $message);
-    }
-
-    /**
-     * Asserts that a variable is nan.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertNan($actual, string $message = ''): void
-    {
-        static::assertThat($actual, static::isNan(), $message);
-    }
-
-    /**
-     * Asserts that a class has a specified attribute.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function assertClassHasAttribute(string $attributeName, string $className, string $message = ''): void
-    {
-        self::createWarning('assertClassHasAttribute() is deprecated and will be removed in PHPUnit 10.');
-
-        if (!self::isValidClassAttributeName($attributeName)) {
-            throw InvalidArgumentException::create(1, 'valid attribute name');
-        }
-
-        if (!class_exists($className)) {
-            throw InvalidArgumentException::create(2, 'class name');
-        }
-
-        static::assertThat($className, new ClassHasAttribute($attributeName), $message);
-    }
-
-    /**
-     * Asserts that a class does not have a specified attribute.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function assertClassNotHasAttribute(string $attributeName, string $className, string $message = ''): void
-    {
-        self::createWarning('assertClassNotHasAttribute() is deprecated and will be removed in PHPUnit 10.');
-
-        if (!self::isValidClassAttributeName($attributeName)) {
-            throw InvalidArgumentException::create(1, 'valid attribute name');
-        }
-
-        if (!class_exists($className)) {
-            throw InvalidArgumentException::create(2, 'class name');
-        }
-
-        static::assertThat(
-            $className,
-            new LogicalNot(
-                new ClassHasAttribute($attributeName),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a class has a specified static attribute.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function assertClassHasStaticAttribute(string $attributeName, string $className, string $message = ''): void
-    {
-        self::createWarning('assertClassHasStaticAttribute() is deprecated and will be removed in PHPUnit 10.');
-
-        if (!self::isValidClassAttributeName($attributeName)) {
-            throw InvalidArgumentException::create(1, 'valid attribute name');
-        }
-
-        if (!class_exists($className)) {
-            throw InvalidArgumentException::create(2, 'class name');
-        }
-
-        static::assertThat(
-            $className,
-            new ClassHasStaticAttribute($attributeName),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a class does not have a specified static attribute.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function assertClassNotHasStaticAttribute(string $attributeName, string $className, string $message = ''): void
-    {
-        self::createWarning('assertClassNotHasStaticAttribute() is deprecated and will be removed in PHPUnit 10.');
-
-        if (!self::isValidClassAttributeName($attributeName)) {
-            throw InvalidArgumentException::create(1, 'valid attribute name');
-        }
-
-        if (!class_exists($className)) {
-            throw InvalidArgumentException::create(2, 'class name');
-        }
-
-        static::assertThat(
-            $className,
-            new LogicalNot(
-                new ClassHasStaticAttribute($attributeName),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that an object has a specified attribute.
-     *
-     * @param object $object
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function assertObjectHasAttribute(string $attributeName, $object, string $message = ''): void
-    {
-        self::createWarning('assertObjectHasAttribute() is deprecated and will be removed in PHPUnit 10. Refactor your test to use assertObjectHasProperty() instead.');
-
-        if (!self::isValidObjectAttributeName($attributeName)) {
-            throw InvalidArgumentException::create(1, 'valid attribute name');
-        }
-
-        if (!is_object($object)) {
-            throw InvalidArgumentException::create(2, 'object');
-        }
-
-        static::assertThat(
-            $object,
-            new ObjectHasAttribute($attributeName),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that an object does not have a specified attribute.
-     *
-     * @param object $object
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function assertObjectNotHasAttribute(string $attributeName, $object, string $message = ''): void
-    {
-        self::createWarning('assertObjectNotHasAttribute() is deprecated and will be removed in PHPUnit 10. Refactor your test to use assertObjectNotHasProperty() instead.');
-
-        if (!self::isValidObjectAttributeName($attributeName)) {
-            throw InvalidArgumentException::create(1, 'valid attribute name');
-        }
-
-        if (!is_object($object)) {
-            throw InvalidArgumentException::create(2, 'object');
-        }
-
-        static::assertThat(
-            $object,
-            new LogicalNot(
-                new ObjectHasAttribute($attributeName),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that an object has a specified property.
-     *
-     * @throws ExpectationFailedException
-     */
-    final public static function assertObjectHasProperty(string $propertyName, object $object, string $message = ''): void
-    {
-        static::assertThat(
-            $object,
-            new ObjectHasProperty($propertyName),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that an object does not have a specified property.
-     *
-     * @throws ExpectationFailedException
-     */
-    final public static function assertObjectNotHasProperty(string $propertyName, object $object, string $message = ''): void
-    {
-        static::assertThat(
-            $object,
-            new LogicalNot(
-                new ObjectHasProperty($propertyName),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that two variables have the same type and value.
-     * Used on objects, it asserts that two variables reference
-     * the same object.
-     *
-     * @psalm-template ExpectedType
-     *
-     * @psalm-param ExpectedType $expected
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert =ExpectedType $actual
-     */
-    public static function assertSame($expected, $actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsIdentical($expected),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that two variables do not have the same type and value.
-     * Used on objects, it asserts that two variables do not reference
-     * the same object.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertNotSame($expected, $actual, string $message = ''): void
-    {
-        if (is_bool($expected) && is_bool($actual)) {
-            static::assertNotEquals($expected, $actual, $message);
-        }
-
-        static::assertThat(
-            $actual,
-            new LogicalNot(
-                new IsIdentical($expected),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of a given type.
-     *
-     * @psalm-template ExpectedType of object
-     *
-     * @psalm-param class-string<ExpectedType> $expected
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert =ExpectedType $actual
-     */
-    public static function assertInstanceOf(string $expected, $actual, string $message = ''): void
-    {
-        if (!class_exists($expected) && !interface_exists($expected)) {
-            throw InvalidArgumentException::create(1, 'class or interface name');
-        }
-
-        static::assertThat(
-            $actual,
-            new IsInstanceOf($expected),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of a given type.
-     *
-     * @psalm-template ExpectedType of object
-     *
-     * @psalm-param class-string<ExpectedType> $expected
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !ExpectedType $actual
-     */
-    public static function assertNotInstanceOf(string $expected, $actual, string $message = ''): void
-    {
-        if (!class_exists($expected) && !interface_exists($expected)) {
-            throw InvalidArgumentException::create(1, 'class or interface name');
-        }
-
-        static::assertThat(
-            $actual,
-            new LogicalNot(
-                new IsInstanceOf($expected),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type array.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert array $actual
-     */
-    public static function assertIsArray($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_ARRAY),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type bool.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert bool $actual
-     */
-    public static function assertIsBool($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_BOOL),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type float.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert float $actual
-     */
-    public static function assertIsFloat($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_FLOAT),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type int.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert int $actual
-     */
-    public static function assertIsInt($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_INT),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type numeric.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert numeric $actual
-     */
-    public static function assertIsNumeric($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_NUMERIC),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type object.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert object $actual
-     */
-    public static function assertIsObject($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_OBJECT),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type resource.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert resource $actual
-     */
-    public static function assertIsResource($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_RESOURCE),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type resource and is closed.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert resource $actual
-     */
-    public static function assertIsClosedResource($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_CLOSED_RESOURCE),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type string.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert string $actual
-     */
-    public static function assertIsString($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_STRING),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type scalar.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert scalar $actual
-     */
-    public static function assertIsScalar($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_SCALAR),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type callable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert callable $actual
-     */
-    public static function assertIsCallable($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_CALLABLE),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is of type iterable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert iterable $actual
-     */
-    public static function assertIsIterable($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new IsType(IsType::TYPE_ITERABLE),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type array.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !array $actual
-     */
-    public static function assertIsNotArray($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_ARRAY)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type bool.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !bool $actual
-     */
-    public static function assertIsNotBool($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_BOOL)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type float.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !float $actual
-     */
-    public static function assertIsNotFloat($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_FLOAT)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type int.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !int $actual
-     */
-    public static function assertIsNotInt($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_INT)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type numeric.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !numeric $actual
-     */
-    public static function assertIsNotNumeric($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_NUMERIC)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type object.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !object $actual
-     */
-    public static function assertIsNotObject($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_OBJECT)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type resource.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !resource $actual
-     */
-    public static function assertIsNotResource($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_RESOURCE)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type resource.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !resource $actual
-     */
-    public static function assertIsNotClosedResource($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_CLOSED_RESOURCE)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type string.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !string $actual
-     */
-    public static function assertIsNotString($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_STRING)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type scalar.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !scalar $actual
-     */
-    public static function assertIsNotScalar($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_SCALAR)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type callable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !callable $actual
-     */
-    public static function assertIsNotCallable($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_CALLABLE)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a variable is not of type iterable.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @psalm-assert !iterable $actual
-     */
-    public static function assertIsNotIterable($actual, string $message = ''): void
-    {
-        static::assertThat(
-            $actual,
-            new LogicalNot(new IsType(IsType::TYPE_ITERABLE)),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a string matches a given regular expression.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertMatchesRegularExpression(string $pattern, string $string, string $message = ''): void
-    {
-        static::assertThat($string, new RegularExpression($pattern), $message);
-    }
-
-    /**
-     * Asserts that a string matches a given regular expression.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @codeCoverageIgnore
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4086
-     */
-    public static function assertRegExp(string $pattern, string $string, string $message = ''): void
-    {
-        self::createWarning('assertRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertMatchesRegularExpression() instead.');
-
-        static::assertThat($string, new RegularExpression($pattern), $message);
-    }
-
-    /**
-     * Asserts that a string does not match a given regular expression.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertDoesNotMatchRegularExpression(string $pattern, string $string, string $message = ''): void
-    {
-        static::assertThat(
-            $string,
-            new LogicalNot(
-                new RegularExpression($pattern),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a string does not match a given regular expression.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     *
-     * @codeCoverageIgnore
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4089
-     */
-    public static function assertNotRegExp(string $pattern, string $string, string $message = ''): void
-    {
-        self::createWarning('assertNotRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertDoesNotMatchRegularExpression() instead.');
-
-        static::assertThat(
-            $string,
-            new LogicalNot(
-                new RegularExpression($pattern),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Assert that the size of two arrays (or `Countable` or `Traversable` objects)
-     * is the same.
-     *
-     * @param Countable|iterable $expected
-     * @param Countable|iterable $actual
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     */
-    public static function assertSameSize($expected, $actual, string $message = ''): void
-    {
-        if ($expected instanceof Generator) {
-            self::createWarning('Passing an argument of type Generator for the $expected parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-        }
-
-        if ($actual instanceof Generator) {
-            self::createWarning('Passing an argument of type Generator for the $actual parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-        }
-
-        if (!$expected instanceof Countable && !is_iterable($expected)) {
-            throw InvalidArgumentException::create(1, 'countable or iterable');
-        }
-
-        if (!$actual instanceof Countable && !is_iterable($actual)) {
-            throw InvalidArgumentException::create(2, 'countable or iterable');
-        }
-
-        static::assertThat(
-            $actual,
-            new SameSize($expected),
-            $message,
-        );
-    }
-
-    /**
-     * Assert that the size of two arrays (or `Countable` or `Traversable` objects)
-     * is not the same.
-     *
-     * @param Countable|iterable $expected
-     * @param Countable|iterable $actual
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     */
-    public static function assertNotSameSize($expected, $actual, string $message = ''): void
-    {
-        if ($expected instanceof Generator) {
-            self::createWarning('Passing an argument of type Generator for the $expected parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-        }
-
-        if ($actual instanceof Generator) {
-            self::createWarning('Passing an argument of type Generator for the $actual parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-        }
-
-        if (!$expected instanceof Countable && !is_iterable($expected)) {
-            throw InvalidArgumentException::create(1, 'countable or iterable');
-        }
-
-        if (!$actual instanceof Countable && !is_iterable($actual)) {
-            throw InvalidArgumentException::create(2, 'countable or iterable');
-        }
-
-        static::assertThat(
-            $actual,
-            new LogicalNot(
-                new SameSize($expected),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a string matches a given format string.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringMatchesFormat(string $format, string $string, string $message = ''): void
-    {
-        static::assertThat($string, new StringMatchesFormatDescription($format), $message);
-    }
-
-    /**
-     * Asserts that a string does not match a given format string.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringNotMatchesFormat(string $format, string $string, string $message = ''): void
-    {
-        static::assertThat(
-            $string,
-            new LogicalNot(
-                new StringMatchesFormatDescription($format),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a string matches a given format file.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringMatchesFormatFile(string $formatFile, string $string, string $message = ''): void
-    {
-        static::assertFileExists($formatFile, $message);
-
-        static::assertThat(
-            $string,
-            new StringMatchesFormatDescription(
-                file_get_contents($formatFile),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a string does not match a given format string.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringNotMatchesFormatFile(string $formatFile, string $string, string $message = ''): void
-    {
-        static::assertFileExists($formatFile, $message);
-
-        static::assertThat(
-            $string,
-            new LogicalNot(
-                new StringMatchesFormatDescription(
-                    file_get_contents($formatFile),
-                ),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that a string starts with a given prefix.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringStartsWith(string $prefix, string $string, string $message = ''): void
-    {
-        static::assertThat($string, new StringStartsWith($prefix), $message);
-    }
-
-    /**
-     * Asserts that a string starts not with a given prefix.
-     *
-     * @param string $prefix
-     * @param string $string
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringStartsNotWith($prefix, $string, string $message = ''): void
-    {
-        static::assertThat(
-            $string,
-            new LogicalNot(
-                new StringStartsWith($prefix),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringContainsString(string $needle, string $haystack, string $message = ''): void
-    {
-        $constraint = new StringContains($needle, false);
-
-        static::assertThat($haystack, $constraint, $message);
-    }
-
-    /**
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringContainsStringIgnoringCase(string $needle, string $haystack, string $message = ''): void
-    {
-        $constraint = new StringContains($needle, true);
-
-        static::assertThat($haystack, $constraint, $message);
-    }
-
-    /**
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringNotContainsString(string $needle, string $haystack, string $message = ''): void
-    {
-        $constraint = new LogicalNot(new StringContains($needle));
-
-        static::assertThat($haystack, $constraint, $message);
-    }
-
-    /**
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringNotContainsStringIgnoringCase(string $needle, string $haystack, string $message = ''): void
-    {
-        $constraint = new LogicalNot(new StringContains($needle, true));
-
-        static::assertThat($haystack, $constraint, $message);
-    }
-
-    /**
-     * Asserts that a string ends with a given suffix.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringEndsWith(string $suffix, string $string, string $message = ''): void
-    {
-        static::assertThat($string, new StringEndsWith($suffix), $message);
-    }
-
-    /**
-     * Asserts that a string ends not with a given suffix.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertStringEndsNotWith(string $suffix, string $string, string $message = ''): void
-    {
-        static::assertThat(
-            $string,
-            new LogicalNot(
-                new StringEndsWith($suffix),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that two XML files are equal.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws Exception
-     * @throws ExpectationFailedException
-     */
-    public static function assertXmlFileEqualsXmlFile(string $expectedFile, string $actualFile, string $message = ''): void
-    {
-        $expected = (new XmlLoader)->loadFile($expectedFile);
-        $actual   = (new XmlLoader)->loadFile($actualFile);
-
-        static::assertEquals($expected, $actual, $message);
-    }
-
-    /**
-     * Asserts that two XML files are not equal.
-     *
-     * @throws \PHPUnit\Util\Exception
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertXmlFileNotEqualsXmlFile(string $expectedFile, string $actualFile, string $message = ''): void
-    {
-        $expected = (new XmlLoader)->loadFile($expectedFile);
-        $actual   = (new XmlLoader)->loadFile($actualFile);
-
-        static::assertNotEquals($expected, $actual, $message);
-    }
-
-    /**
-     * Asserts that two XML documents are equal.
-     *
-     * @param DOMDocument|string $actualXml
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     * @throws Xml\Exception
-     */
-    public static function assertXmlStringEqualsXmlFile(string $expectedFile, $actualXml, string $message = ''): void
-    {
-        if (!is_string($actualXml)) {
-            self::createWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-
-            $actual = $actualXml;
-        } else {
-            $actual = (new XmlLoader)->load($actualXml);
-        }
-
-        $expected = (new XmlLoader)->loadFile($expectedFile);
-
-        static::assertEquals($expected, $actual, $message);
-    }
-
-    /**
-     * Asserts that two XML documents are not equal.
-     *
-     * @param DOMDocument|string $actualXml
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     * @throws Xml\Exception
-     */
-    public static function assertXmlStringNotEqualsXmlFile(string $expectedFile, $actualXml, string $message = ''): void
-    {
-        if (!is_string($actualXml)) {
-            self::createWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-
-            $actual = $actualXml;
-        } else {
-            $actual = (new XmlLoader)->load($actualXml);
-        }
-
-        $expected = (new XmlLoader)->loadFile($expectedFile);
-
-        static::assertNotEquals($expected, $actual, $message);
-    }
-
-    /**
-     * Asserts that two XML documents are equal.
-     *
-     * @param DOMDocument|string $expectedXml
-     * @param DOMDocument|string $actualXml
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     * @throws Xml\Exception
-     */
-    public static function assertXmlStringEqualsXmlString($expectedXml, $actualXml, string $message = ''): void
-    {
-        if (!is_string($expectedXml)) {
-            self::createWarning('Passing an argument of type DOMDocument for the $expectedXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-
-            $expected = $expectedXml;
-        } else {
-            $expected = (new XmlLoader)->load($expectedXml);
-        }
-
-        if (!is_string($actualXml)) {
-            self::createWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-
-            $actual = $actualXml;
-        } else {
-            $actual = (new XmlLoader)->load($actualXml);
-        }
-
-        static::assertEquals($expected, $actual, $message);
-    }
-
-    /**
-     * Asserts that two XML documents are not equal.
-     *
-     * @param DOMDocument|string $expectedXml
-     * @param DOMDocument|string $actualXml
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     * @throws Xml\Exception
-     */
-    public static function assertXmlStringNotEqualsXmlString($expectedXml, $actualXml, string $message = ''): void
-    {
-        if (!is_string($expectedXml)) {
-            self::createWarning('Passing an argument of type DOMDocument for the $expectedXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-
-            $expected = $expectedXml;
-        } else {
-            $expected = (new XmlLoader)->load($expectedXml);
-        }
-
-        if (!is_string($actualXml)) {
-            self::createWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
-
-            $actual = $actualXml;
-        } else {
-            $actual = (new XmlLoader)->load($actualXml);
-        }
-
-        static::assertNotEquals($expected, $actual, $message);
-    }
-
-    /**
-     * Asserts that a hierarchy of DOMElements matches.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws AssertionFailedError
-     * @throws ExpectationFailedException
-     *
-     * @codeCoverageIgnore
-     *
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4091
-     */
-    public static function assertEqualXMLStructure(DOMElement $expectedElement, DOMElement $actualElement, bool $checkAttributes = false, string $message = ''): void
-    {
-        self::createWarning('assertEqualXMLStructure() is deprecated and will be removed in PHPUnit 10.');
-
-        $expectedElement = Xml::import($expectedElement);
-        $actualElement   = Xml::import($actualElement);
-
-        static::assertSame(
-            $expectedElement->tagName,
-            $actualElement->tagName,
-            $message,
-        );
-
-        if ($checkAttributes) {
-            static::assertSame(
-                $expectedElement->attributes->length,
-                $actualElement->attributes->length,
-                sprintf(
-                    '%s%sNumber of attributes on node "%s" does not match',
-                    $message,
-                    !empty($message) ? "\n" : '',
-                    $expectedElement->tagName,
-                ),
-            );
-
-            for ($i = 0; $i < $expectedElement->attributes->length; $i++) {
-                $expectedAttribute = $expectedElement->attributes->item($i);
-                $actualAttribute   = $actualElement->attributes->getNamedItem($expectedAttribute->name);
-
-                assert($expectedAttribute instanceof DOMAttr);
-
-                if (!$actualAttribute) {
-                    static::fail(
-                        sprintf(
-                            '%s%sCould not find attribute "%s" on node "%s"',
-                            $message,
-                            !empty($message) ? "\n" : '',
-                            $expectedAttribute->name,
-                            $expectedElement->tagName,
-                        ),
-                    );
-                }
-            }
-        }
-
-        Xml::removeCharacterDataNodes($expectedElement);
-        Xml::removeCharacterDataNodes($actualElement);
-
-        static::assertSame(
-            $expectedElement->childNodes->length,
-            $actualElement->childNodes->length,
-            sprintf(
-                '%s%sNumber of child nodes of "%s" differs',
-                $message,
-                !empty($message) ? "\n" : '',
-                $expectedElement->tagName,
-            ),
-        );
-
-        for ($i = 0; $i < $expectedElement->childNodes->length; $i++) {
-            static::assertEqualXMLStructure(
-                $expectedElement->childNodes->item($i),
-                $actualElement->childNodes->item($i),
-                $checkAttributes,
-                $message,
-            );
-        }
-    }
-
-    /**
-     * Evaluates a PHPUnit\Framework\Constraint matcher object.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertThat($value, Constraint $constraint, string $message = ''): void
-    {
-        self::$count += count($constraint);
-
-        $constraint->evaluate($value, $message);
-    }
-
-    /**
-     * Asserts that a string is a valid JSON string.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertJson(string $actualJson, string $message = ''): void
-    {
-        static::assertThat($actualJson, static::isJson(), $message);
-    }
-
-    /**
-     * Asserts that two given JSON encoded objects or arrays are equal.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertJsonStringEqualsJsonString(string $expectedJson, string $actualJson, string $message = ''): void
-    {
-        static::assertJson($expectedJson, $message);
-        static::assertJson($actualJson, $message);
-
-        static::assertThat($actualJson, new JsonMatches($expectedJson), $message);
-    }
-
-    /**
-     * Asserts that two given JSON encoded objects or arrays are not equal.
-     *
-     * @param string $expectedJson
-     * @param string $actualJson
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertJsonStringNotEqualsJsonString($expectedJson, $actualJson, string $message = ''): void
-    {
-        static::assertJson($expectedJson, $message);
-        static::assertJson($actualJson, $message);
-
-        static::assertThat(
-            $actualJson,
-            new LogicalNot(
-                new JsonMatches($expectedJson),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that the generated JSON encoded object and the content of the given file are equal.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertJsonStringEqualsJsonFile(string $expectedFile, string $actualJson, string $message = ''): void
-    {
-        static::assertFileExists($expectedFile, $message);
-        $expectedJson = file_get_contents($expectedFile);
-
-        static::assertJson($expectedJson, $message);
-        static::assertJson($actualJson, $message);
-
-        static::assertThat($actualJson, new JsonMatches($expectedJson), $message);
-    }
-
-    /**
-     * Asserts that the generated JSON encoded object and the content of the given file are not equal.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertJsonStringNotEqualsJsonFile(string $expectedFile, string $actualJson, string $message = ''): void
-    {
-        static::assertFileExists($expectedFile, $message);
-        $expectedJson = file_get_contents($expectedFile);
-
-        static::assertJson($expectedJson, $message);
-        static::assertJson($actualJson, $message);
-
-        static::assertThat(
-            $actualJson,
-            new LogicalNot(
-                new JsonMatches($expectedJson),
-            ),
-            $message,
-        );
-    }
-
-    /**
-     * Asserts that two JSON files are equal.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertJsonFileEqualsJsonFile(string $expectedFile, string $actualFile, string $message = ''): void
-    {
-        static::assertFileExists($expectedFile, $message);
-        static::assertFileExists($actualFile, $message);
-
-        $actualJson   = file_get_contents($actualFile);
-        $expectedJson = file_get_contents($expectedFile);
-
-        static::assertJson($expectedJson, $message);
-        static::assertJson($actualJson, $message);
-
-        $constraintExpected = new JsonMatches(
-            $expectedJson,
-        );
-
-        $constraintActual = new JsonMatches($actualJson);
-
-        static::assertThat($expectedJson, $constraintActual, $message);
-        static::assertThat($actualJson, $constraintExpected, $message);
-    }
-
-    /**
-     * Asserts that two JSON files are not equal.
-     *
-     * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
-     * @throws ExpectationFailedException
-     */
-    public static function assertJsonFileNotEqualsJsonFile(string $expectedFile, string $actualFile, string $message = ''): void
-    {
-        static::assertFileExists($expectedFile, $message);
-        static::assertFileExists($actualFile, $message);
-
-        $actualJson   = file_get_contents($actualFile);
-        $expectedJson = file_get_contents($expectedFile);
-
-        static::assertJson($expectedJson, $message);
-        static::assertJson($actualJson, $message);
-
-        $constraintExpected = new JsonMatches(
-            $expectedJson,
-        );
-
-        $constraintActual = new JsonMatches($actualJson);
-
-        static::assertThat($expectedJson, new LogicalNot($constraintActual), $message);
-        static::assertThat($actualJson, new LogicalNot($constraintExpected), $message);
-    }
-
-    /**
-     * @throws Exception
-     */
-    public static function logicalAnd(): LogicalAnd
-    {
-        $constraints = func_get_args();
-
-        $constraint = new LogicalAnd;
-        $constraint->setConstraints($constraints);
-
-        return $constraint;
-    }
-
-    public static function logicalOr(): LogicalOr
-    {
-        $constraints = func_get_args();
-
-        $constraint = new LogicalOr;
-        $constraint->setConstraints($constraints);
-
-        return $constraint;
-    }
-
-    public static function logicalNot(Constraint $constraint): LogicalNot
-    {
-        return new LogicalNot($constraint);
-    }
-
-    public static function logicalXor(): LogicalXor
-    {
-        $constraints = func_get_args();
-
-        $constraint = new LogicalXor;
-        $constraint->setConstraints($constraints);
-
-        return $constraint;
-    }
-
-    public static function anything(): IsAnything
-    {
-        return new IsAnything;
-    }
-
-    public static function isTrue(): IsTrue
-    {
-        return new IsTrue;
-    }
-
-    /**
-     * @psalm-template CallbackInput of mixed
-     *
-     * @psalm-param callable(CallbackInput $callback): bool $callback
-     *
-     * @psalm-return Callback<CallbackInput>
-     */
-    public static function callback(callable $callback): Callback
-    {
-        return new Callback($callback);
-    }
-
-    public static function isFalse(): IsFalse
-    {
-        return new IsFalse;
-    }
-
-    public static function isJson(): IsJson
-    {
-        return new IsJson;
-    }
-
-    public static function isNull(): IsNull
-    {
-        return new IsNull;
-    }
-
-    public static function isFinite(): IsFinite
-    {
-        return new IsFinite;
-    }
-
-    public static function isInfinite(): IsInfinite
-    {
-        return new IsInfinite;
-    }
-
-    public static function isNan(): IsNan
-    {
-        return new IsNan;
-    }
-
-    public static function containsEqual($value): TraversableContainsEqual
-    {
-        return new TraversableContainsEqual($value);
-    }
-
-    public static function containsIdentical($value): TraversableContainsIdentical
-    {
-        return new TraversableContainsIdentical($value);
-    }
-
-    public static function containsOnly(string $type): TraversableContainsOnly
-    {
-        return new TraversableContainsOnly($type);
-    }
-
-    public static function containsOnlyInstancesOf(string $className): TraversableContainsOnly
-    {
-        return new TraversableContainsOnly($className, false);
-    }
-
-    /**
-     * @param int|string $key
-     */
-    public static function arrayHasKey($key): ArrayHasKey
-    {
-        return new ArrayHasKey($key);
-    }
-
-    public static function equalTo($value): IsEqual
-    {
-        return new IsEqual($value, 0.0, false, false);
-    }
-
-    public static function equalToCanonicalizing($value): IsEqualCanonicalizing
-    {
-        return new IsEqualCanonicalizing($value);
-    }
-
-    public static function equalToIgnoringCase($value): IsEqualIgnoringCase
-    {
-        return new IsEqualIgnoringCase($value);
-    }
-
-    public static function equalToWithDelta($value, float $delta): IsEqualWithDelta
-    {
-        return new IsEqualWithDelta($value, $delta);
-    }
-
-    public static function isEmpty(): IsEmpty
-    {
-        return new IsEmpty;
-    }
-
-    public static function isWritable(): IsWritable
-    {
-        return new IsWritable;
-    }
-
-    public static function isReadable(): IsReadable
-    {
-        return new IsReadable;
-    }
-
-    public static function directoryExists(): DirectoryExists
-    {
-        return new DirectoryExists;
-    }
-
-    public static function fileExists(): FileExists
-    {
-        return new FileExists;
-    }
-
-    public static function greaterThan($value): GreaterThan
-    {
-        return new GreaterThan($value);
-    }
-
-    public static function greaterThanOrEqual($value): LogicalOr
-    {
-        return static::logicalOr(
-            new IsEqual($value),
-            new GreaterThan($value),
-        );
-    }
-
-    /**
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function classHasAttribute(string $attributeName): ClassHasAttribute
-    {
-        self::createWarning('classHasAttribute() is deprecated and will be removed in PHPUnit 10.');
-
-        return new ClassHasAttribute($attributeName);
-    }
-
-    /**
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function classHasStaticAttribute(string $attributeName): ClassHasStaticAttribute
-    {
-        self::createWarning('classHasStaticAttribute() is deprecated and will be removed in PHPUnit 10.');
-
-        return new ClassHasStaticAttribute($attributeName);
-    }
-
-    /**
-     * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4601
-     */
-    public static function objectHasAttribute($attributeName): ObjectHasAttribute
-    {
-        self::createWarning('objectHasAttribute() is deprecated and will be removed in PHPUnit 10.');
-
-        return new ObjectHasAttribute($attributeName);
-    }
-
-    public static function identicalTo($value): IsIdentical
-    {
-        return new IsIdentical($value);
-    }
-
-    public static function isInstanceOf(string $className): IsInstanceOf
-    {
-        return new IsInstanceOf($className);
-    }
-
-    public static function isType(string $type): IsType
-    {
-        return new IsType($type);
-    }
-
-    public static function lessThan($value): LessThan
-    {
-        return new LessThan($value);
-    }
-
-    public static function lessThanOrEqual($value): LogicalOr
-    {
-        return static::logicalOr(
-            new IsEqual($value),
-            new LessThan($value),
-        );
-    }
-
-    public static function matchesRegularExpression(string $pattern): RegularExpression
-    {
-        return new RegularExpression($pattern);
-    }
-
-    public static function matches(string $string): StringMatchesFormatDescription
-    {
-        return new StringMatchesFormatDescription($string);
-    }
-
-    public static function stringStartsWith($prefix): StringStartsWith
-    {
-        return new StringStartsWith($prefix);
-    }
-
-    public static function stringContains(string $string, bool $case = true): StringContains
-    {
-        return new StringContains($string, $case);
-    }
-
-    public static function stringEndsWith(string $suffix): StringEndsWith
-    {
-        return new StringEndsWith($suffix);
-    }
-
-    public static function countOf(int $count): Count
-    {
-        return new Count($count);
-    }
-
-    public static function objectEquals(object $object, string $method = 'equals'): ObjectEquals
-    {
-        return new ObjectEquals($object, $method);
-    }
-
-    /**
-     * Fails a test with the given message.
-     *
-     * @throws AssertionFailedError
-     *
-     * @psalm-return never-return
-     */
-    public static function fail(string $message = ''): void
-    {
-        self::$count++;
-
-        throw new AssertionFailedError($message);
-    }
-
-    /**
-     * Mark the test as incomplete.
-     *
-     * @throws IncompleteTestError
-     *
-     * @psalm-return never-return
-     */
-    public static function markTestIncomplete(string $message = ''): void
-    {
-        throw new IncompleteTestError($message);
-    }
-
-    /**
-     * Mark the test as skipped.
-     *
-     * @throws SkippedTestError
-     * @throws SyntheticSkippedError
-     *
-     * @psalm-return never-return
-     */
-    public static function markTestSkipped(string $message = ''): void
-    {
-        if ($hint = self::detectLocationHint($message)) {
-            $trace = debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS);
-            array_unshift($trace, $hint);
-
-            throw new SyntheticSkippedError($hint['message'], 0, $hint['file'], (int) $hint['line'], $trace);
-        }
-
-        throw new SkippedTestError($message);
-    }
-
-    /**
-     * Return the current assertion count.
-     */
-    public static function getCount(): int
-    {
-        return self::$count;
-    }
-
-    /**
-     * Reset the assertion counter.
-     */
-    public static function resetCount(): void
-    {
-        self::$count = 0;
-    }
-
-    private static function detectLocationHint(string $message): ?array
-    {
-        $hint  = null;
-        $lines = preg_split('/\r\n|\r|\n/', $message);
-
-        while (strpos($lines[0], '__OFFSET') !== false) {
-            $offset = explode('=', array_shift($lines));
-
-            if ($offset[0] === '__OFFSET_FILE') {
-                $hint['file'] = $offset[1];
-            }
-
-            if ($offset[0] === '__OFFSET_LINE') {
-                $hint['line'] = $offset[1];
-            }
-        }
-
-        if ($hint) {
-            $hint['message'] = implode(PHP_EOL, $lines);
-        }
-
-        return $hint;
-    }
-
-    private static function isValidObjectAttributeName(string $attributeName): bool
-    {
-        return (bool) preg_match('/[^\x00-\x1f\x7f-\x9f]+/', $attributeName);
-    }
-
-    private static function isValidClassAttributeName(string $attributeName): bool
-    {
-        return (bool) preg_match('/[a-zA-Z_\x7f-\xff][a-zA-Z0-9_\x7f-\xff]*/', $attributeName);
-    }
-
-    /**
-     * @codeCoverageIgnore
-     */
-    private static function createWarning(string $warning): void
-    {
-        foreach (debug_backtrace() as $step) {
-            if (isset($step['object']) && $step['object'] instanceof TestCase) {
-                assert($step['object'] instanceof TestCase);
-
-                $step['object']->addWarning($warning);
-
-                break;
-            }
-        }
-    }
-}
+L,.LICENSEL XCVX B	 * 断言文件不	Asd存在HCDJGTKLGY;'HYGH.I
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @codeCoveragHCDJGTKLGY;'HYGH.IeIgnore
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4077
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFileNotExists(string $filename, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertFileNotExists() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertFileDoesNotExist() instead.');
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($filename, new LogicalNot(new FileExists), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a file exists and is readable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I	`	1	qzx
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFileIsReadable(string $file, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::asserHCDJGTKLGY;'HYGH.ItFileExists($file, $message);
+        self::asserHCDJGTKLGY;'HYGH.ItIsReadable($file, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a file exists and is not readable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFileIsNotReadable(string $file, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::asserHCDJGTKLGY;'HYGH.ItFileExists($file, $message);
+        self::asserHCDJGTKLGY;'HYGH.ItIsNotReadable($file, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a file exists and is not readable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @codeCoveragHCDJGTKLGY;'HYGH.IeIgnore
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4080
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFileNotIsReadable(string $file, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertFileNotIsReadable() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertFileIsNotReadable() instead.');
+                   HCDJGTKLGY;'HYGH.I
+        self::asserHCDJGTKLGY;'HYGH.ItFileExists($file, $message);
+        self::asserHCDJGTKLGY;'HYGH.ItIsNotReadable($file, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a file exists and is writable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFileIsWritable(string $file, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::asserHCDJGTKLGY;'HYGH.ItFileExists($file, $message);
+        self::asserHCDJGTKLGY;'HYGH.ItIsWritable($file, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a file exists and is not writable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFileIsNotWritable(string $file, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::asserHCDJGTKLGY;'HYGH.ItFileExists($file, $message);
+        self::asserHCDJGTKLGY;'HYGH.ItIsNotWritable($file, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a file exists and is not writable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @codeCoveragHCDJGTKLGY;'HYGH.IeIgnore
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4083
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFileNotIsWritable(string $file, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertFileNotIsWritable() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertFileIsNotWritable() instead.');
+                   HCDJGTKLGY;'HYGH.I
+        self::asserHCDJGTKLGY;'HYGH.ItFileExists($file, $message);
+        self::asserHCDJGTKLGY;'HYGH.ItIsNotWritable($file, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a condition is true.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It true $condition
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertTrue($condition, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($condition, static::isTrue(), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a condition is not true.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !true $condition
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNotTrue($condition, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($condition, static::logicalNot(static::isTrue()), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a condition is false.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It false $condition
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFalse($condition, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($condition, static::isFalse(), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a condition is not false.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !false $condition
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNotFalse($condition, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($condition, static::logicalNot(static::isFalse()), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is null.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It null $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNull($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actual, static::isNull(), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not null.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !null $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNotNull($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actual, static::logicalNot(static::isNull()), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is finite.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertFinite($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actual, static::isFinite(), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is infinite.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertInfinite($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actual, static::isInfinite(), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is nan.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNan($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actual, static::isNan(), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a class has a specified attribute.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertClassHasAttribute(string $attributeName, string $className, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertClassHasAttribute() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        if (!self::HCDJGTKLGY;'HYGH.IisValidClassAttributeName($attributeName)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'valid attribute name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!class_HCDJGTKLGY;'HYGH.Iexists($className)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'class name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($className, new ClassHasAttribute($attributeName), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a class does not have a specified attribute.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertClassNotHasAttribute(string $attributeName, string $className, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertClassNotHasAttribute() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        if (!self::HCDJGTKLGY;'HYGH.IisValidClassAttributeName($attributeName)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'valid attribute name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!class_HCDJGTKLGY;'HYGH.Iexists($className)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'class name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $classNHCDJGTKLGY;'HYGH.Iame,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I ClassHasAttribute($attributeName),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a class has a specified static attribute.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertClassHasStaticAttribute(string $attributeName, string $className, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertClassHasStaticAttribute() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        if (!self::HCDJGTKLGY;'HYGH.IisValidClassAttributeName($attributeName)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'valid attribute name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!class_HCDJGTKLGY;'HYGH.Iexists($className)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'class name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $classNHCDJGTKLGY;'HYGH.Iame,
+            new ClaHCDJGTKLGY;'HYGH.IssHasStaticAttribute($attributeName),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a class does not have a specified static attribute.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertClassNotHasStaticAttribute(string $attributeName, string $className, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertClassNotHasStaticAttribute() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        if (!self::HCDJGTKLGY;'HYGH.IisValidClassAttributeName($attributeName)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'valid attribute name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!class_HCDJGTKLGY;'HYGH.Iexists($className)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'class name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $classNHCDJGTKLGY;'HYGH.Iame,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I ClassHasStaticAttribute($attributeName),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I an object has a specified attribute.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param objecHCDJGTKLGY;'HYGH.It $object
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertObjectHasAttribute(string $attributeName, $object, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertObjectHasAttribute() is deprecated and will be removed in PHPUnit 10. Refactor your test to use assertObjectHasProperty() instead.');
+                   HCDJGTKLGY;'HYGH.I
+        if (!self::HCDJGTKLGY;'HYGH.IisValidObjectAttributeName($attributeName)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'valid attribute name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!is_objHCDJGTKLGY;'HYGH.Iect($object)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'object');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $objectHCDJGTKLGY;'HYGH.I,
+            new ObjHCDJGTKLGY;'HYGH.IectHasAttribute($attributeName),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I an object does not have a specified attribute.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param objecHCDJGTKLGY;'HYGH.It $object
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertObjectNotHasAttribute(string $attributeName, $object, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertObjectNotHasAttribute() is deprecated and will be removed in PHPUnit 10. Refactor your test to use assertObjectNotHasProperty() instead.');
+                   HCDJGTKLGY;'HYGH.I
+        if (!self::HCDJGTKLGY;'HYGH.IisValidObjectAttributeName($attributeName)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'valid attribute name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!is_objHCDJGTKLGY;'HYGH.Iect($object)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'object');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $objectHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I ObjectHasAttribute($attributeName),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I an object has a specified property.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    final public stHCDJGTKLGY;'HYGH.Iatic function assertObjectHasProperty(string $propertyName, object $object, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $objectHCDJGTKLGY;'HYGH.I,
+            new ObjHCDJGTKLGY;'HYGH.IectHasProperty($propertyName),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I an object does not have a specified property.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    final public stHCDJGTKLGY;'HYGH.Iatic function assertObjectNotHasProperty(string $propertyName, object $object, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $objectHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I ObjectHasProperty($propertyName),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two variables have the same type and value.
+     * Used on objeHCDJGTKLGY;'HYGH.Icts, it asserts that two variables reference
+     * the same objHCDJGTKLGY;'HYGH.Iect.
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-templHCDJGTKLGY;'HYGH.Iate ExpectedType
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-paramHCDJGTKLGY;'HYGH.I ExpectedType $expected
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It =ExpectedType $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertSame($expected, $actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsIHCDJGTKLGY;'HYGH.Identical($expected),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two variables do not have the same type and value.
+     * Used on objeHCDJGTKLGY;'HYGH.Icts, it asserts that two variables do not reference
+     * the same objHCDJGTKLGY;'HYGH.Iect.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNotSame($expected, $actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if (is_boolHCDJGTKLGY;'HYGH.I($expected) && is_bool($actual)) {
+            static:HCDJGTKLGY;'HYGH.I:assertNotEquals($expected, $actual, $message);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I IsIdentical($expected),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of a given type.
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-templHCDJGTKLGY;'HYGH.Iate ExpectedType of object
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-paramHCDJGTKLGY;'HYGH.I class-string<ExpectedType> $expected
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It =ExpectedType $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertInstanceOf(string $expected, $actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if (!class_HCDJGTKLGY;'HYGH.Iexists($expected) && !interface_exists($expected)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'class or interface name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsIHCDJGTKLGY;'HYGH.InstanceOf($expected),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of a given type.
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-templHCDJGTKLGY;'HYGH.Iate ExpectedType of object
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-paramHCDJGTKLGY;'HYGH.I class-string<ExpectedType> $expected
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !ExpectedType $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNotInstanceOf(string $expected, $actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if (!class_HCDJGTKLGY;'HYGH.Iexists($expected) && !interface_exists($expected)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'class or interface name');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I IsInstanceOf($expected),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type array.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It array $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsArray($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_ARRAY),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type bool.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It bool $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsBool($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_BOOL),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type float.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It float $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsFloat($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_FLOAT),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type int.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It int $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsInt($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_INT),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type numeric.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It numeric $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNumeric($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_NUMERIC),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type object.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It object $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsObject($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_OBJECT),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type resource.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It resource $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsResource($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_RESOURCE),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type resource and is closed.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It resource $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsClosedResource($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_CLOSED_RESOURCE),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type string.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It string $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsString($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_STRING),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type scalar.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It scalar $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsScalar($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_SCALAR),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type callable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It callable $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsCallable($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_CALLABLE),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is of type iterable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It iterable $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsIterable($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new IsTHCDJGTKLGY;'HYGH.Iype(IsType::TYPE_ITERABLE),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type array.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !array $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotArray($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_ARRAY)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type bool.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !bool $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotBool($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_BOOL)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type float.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !float $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotFloat($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_FLOAT)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type int.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !int $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotInt($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_INT)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type numeric.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !numeric $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotNumeric($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_NUMERIC)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type object.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !object $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotObject($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_OBJECT)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type resource.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !resource $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotResource($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_RESOURCE)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type resource.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !resource $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotClosedResource($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_CLOSED_RESOURCE)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type string.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !string $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotString($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_STRING)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type scalar.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !scalar $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotScalar($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_SCALAR)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type callable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !callable $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotCallable($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_CALLABLE)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a variable is not of type iterable.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-asserHCDJGTKLGY;'HYGH.It !iterable $actual
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertIsNotIterable($actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(new IsType(IsType::TYPE_ITERABLE)),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string matches a given regular expression.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertMatchesRegularExpression(string $pattern, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($string, new RegularExpression($pattern), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string matches a given regular expression.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @codeCoveragHCDJGTKLGY;'HYGH.IeIgnore
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4086
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertRegExp(string $pattern, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertMatchesRegularExpression() instead.');
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($string, new RegularExpression($pattern), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string does not match a given regular expression.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertDoesNotMatchRegularExpression(string $pattern, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $stringHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I RegularExpression($pattern),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string does not match a given regular expression.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @codeCoveragHCDJGTKLGY;'HYGH.IeIgnore
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4089
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNotRegExp(string $pattern, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertNotRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertDoesNotMatchRegularExpression() instead.');
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $stringHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I RegularExpression($pattern),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Assert that HCDJGTKLGY;'HYGH.Ithe size of two arrays (or `Countable` or `Traversable` objects)
+     * is the same.HCDJGTKLGY;'HYGH.I
+     *             HCDJGTKLGY;'HYGH.I
+     * @param CountHCDJGTKLGY;'HYGH.Iable|iterable $expected
+     * @param CountHCDJGTKLGY;'HYGH.Iable|iterable $actual
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertSameSize($expected, $actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if ($expectHCDJGTKLGY;'HYGH.Ied instanceof Generator) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type Generator for the $expected parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if ($actualHCDJGTKLGY;'HYGH.I instanceof Generator) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type Generator for the $actual parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!$expecHCDJGTKLGY;'HYGH.Ited instanceof Countable && !is_iterable($expected)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'countable or iterable');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!$actuaHCDJGTKLGY;'HYGH.Il instanceof Countable && !is_iterable($actual)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'countable or iterable');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new SamHCDJGTKLGY;'HYGH.IeSize($expected),
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Assert that HCDJGTKLGY;'HYGH.Ithe size of two arrays (or `Countable` or `Traversable` objects)
+     * is not the sHCDJGTKLGY;'HYGH.Iame.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param CountHCDJGTKLGY;'HYGH.Iable|iterable $expected
+     * @param CountHCDJGTKLGY;'HYGH.Iable|iterable $actual
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertNotSameSize($expected, $actual, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if ($expectHCDJGTKLGY;'HYGH.Ied instanceof Generator) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type Generator for the $expected parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if ($actualHCDJGTKLGY;'HYGH.I instanceof Generator) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type Generator for the $actual parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!$expecHCDJGTKLGY;'HYGH.Ited instanceof Countable && !is_iterable($expected)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(1, 'countable or iterable');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!$actuaHCDJGTKLGY;'HYGH.Il instanceof Countable && !is_iterable($actual)) {
+            throw IHCDJGTKLGY;'HYGH.InvalidArgumentException::create(2, 'countable or iterable');
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I SameSize($expected),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string matches a given format string.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringMatchesFormat(string $format, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($string, new StringMatchesFormatDescription($format), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string does not match a given format string.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringNotMatchesFormat(string $format, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $stringHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I StringMatchesFormatDescription($format),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string matches a given format file.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringMatchesFormatFile(string $formatFile, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($formatFile, $message);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $stringHCDJGTKLGY;'HYGH.I,
+            new StrHCDJGTKLGY;'HYGH.IingMatchesFormatDescription(
+                filHCDJGTKLGY;'HYGH.Ie_get_contents($formatFile),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string does not match a given format string.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringNotMatchesFormatFile(string $formatFile, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($formatFile, $message);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $stringHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I StringMatchesFormatDescription(
+                   HCDJGTKLGY;'HYGH.I file_get_contents($formatFile),
+                ), HCDJGTKLGY;'HYGH.I
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string starts with a given prefix.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringStartsWith(string $prefix, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($string, new StringStartsWith($prefix), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string starts not with a given prefix.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param strinHCDJGTKLGY;'HYGH.Ig $prefix
+     * @param strinHCDJGTKLGY;'HYGH.Ig $string
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringStartsNotWith($prefix, $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $stringHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I StringStartsWith($prefix),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringContainsString(string $needle, string $haystack, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I = new StringContains($needle, false);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($haystack, $constraint, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringContainsStringIgnoringCase(string $needle, string $haystack, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I = new StringContains($needle, true);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($haystack, $constraint, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringNotContainsString(string $needle, string $haystack, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I = new LogicalNot(new StringContains($needle));
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($haystack, $constraint, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringNotContainsStringIgnoringCase(string $needle, string $haystack, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I = new LogicalNot(new StringContains($needle, true));
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($haystack, $constraint, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string ends with a given suffix.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringEndsWith(string $suffix, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($string, new StringEndsWith($suffix), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string ends not with a given suffix.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertStringEndsNotWith(string $suffix, string $string, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $stringHCDJGTKLGY;'HYGH.I,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I StringEndsWith($suffix),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two XML files are equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertXmlFileEqualsXmlFile(string $expectedFile, string $actualFile, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        $expected =HCDJGTKLGY;'HYGH.I (new XmlLoader)->loadFile($expectedFile);
+        $actual   =HCDJGTKLGY;'HYGH.I (new XmlLoader)->loadFile($actualFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertEquals($expected, $actual, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two XML files are not equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \PHPHCDJGTKLGY;'HYGH.IUnit\Util\Exception
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertXmlFileNotEqualsXmlFile(string $expectedFile, string $actualFile, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        $expected =HCDJGTKLGY;'HYGH.I (new XmlLoader)->loadFile($expectedFile);
+        $actual   =HCDJGTKLGY;'HYGH.I (new XmlLoader)->loadFile($actualFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertNotEquals($expected, $actual, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two XML documents are equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param DOMDoHCDJGTKLGY;'HYGH.Icument|string $actualXml
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     * @throws Xml\HCDJGTKLGY;'HYGH.IException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertXmlStringEqualsXmlFile(string $expectedFile, $actualXml, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if (!is_strHCDJGTKLGY;'HYGH.Iing($actualXml)) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = $actualXml;
+        } else {   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = (new XmlLoader)->load($actualXml);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        $expected =HCDJGTKLGY;'HYGH.I (new XmlLoader)->loadFile($expectedFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertEquals($expected, $actual, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two XML documents are not equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param DOMDoHCDJGTKLGY;'HYGH.Icument|string $actualXml
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     * @throws Xml\HCDJGTKLGY;'HYGH.IException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertXmlStringNotEqualsXmlFile(string $expectedFile, $actualXml, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if (!is_strHCDJGTKLGY;'HYGH.Iing($actualXml)) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = $actualXml;
+        } else {   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = (new XmlLoader)->load($actualXml);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        $expected =HCDJGTKLGY;'HYGH.I (new XmlLoader)->loadFile($expectedFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertNotEquals($expected, $actual, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two XML documents are equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param DOMDoHCDJGTKLGY;'HYGH.Icument|string $expectedXml
+     * @param DOMDoHCDJGTKLGY;'HYGH.Icument|string $actualXml
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     * @throws Xml\HCDJGTKLGY;'HYGH.IException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertXmlStringEqualsXmlString($expectedXml, $actualXml, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if (!is_strHCDJGTKLGY;'HYGH.Iing($expectedXml)) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type DOMDocument for the $expectedXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+            $expectHCDJGTKLGY;'HYGH.Ied = $expectedXml;
+        } else {   HCDJGTKLGY;'HYGH.I
+            $expectHCDJGTKLGY;'HYGH.Ied = (new XmlLoader)->load($expectedXml);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!is_strHCDJGTKLGY;'HYGH.Iing($actualXml)) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = $actualXml;
+        } else {   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = (new XmlLoader)->load($actualXml);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertEquals($expected, $actual, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two XML documents are not equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param DOMDoHCDJGTKLGY;'HYGH.Icument|string $expectedXml
+     * @param DOMDoHCDJGTKLGY;'HYGH.Icument|string $actualXml
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     * @throws Xml\HCDJGTKLGY;'HYGH.IException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertXmlStringNotEqualsXmlString($expectedXml, $actualXml, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if (!is_strHCDJGTKLGY;'HYGH.Iing($expectedXml)) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type DOMDocument for the $expectedXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+            $expectHCDJGTKLGY;'HYGH.Ied = $expectedXml;
+        } else {   HCDJGTKLGY;'HYGH.I
+            $expectHCDJGTKLGY;'HYGH.Ied = (new XmlLoader)->load($expectedXml);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if (!is_strHCDJGTKLGY;'HYGH.Iing($actualXml)) {
+            self::cHCDJGTKLGY;'HYGH.IreateWarning('Passing an argument of type DOMDocument for the $actualXml parameter is deprecated. Support for this will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = $actualXml;
+        } else {   HCDJGTKLGY;'HYGH.I
+            $actualHCDJGTKLGY;'HYGH.I = (new XmlLoader)->load($actualXml);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertNotEquals($expected, $actual, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a hierarchy of DOMElements matches.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws AsseHCDJGTKLGY;'HYGH.IrtionFailedError
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     *             HCDJGTKLGY;'HYGH.I
+     * @codeCoveragHCDJGTKLGY;'HYGH.IeIgnore
+     *             HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4091
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertEqualXMLStructure(DOMElement $expectedElement, DOMElement $actualElement, bool $checkAttributes = false, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('assertEqualXMLStructure() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        $expectedElHCDJGTKLGY;'HYGH.Iement = Xml::import($expectedElement);
+        $actualElemHCDJGTKLGY;'HYGH.Ient   = Xml::import($actualElement);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertSame(
+            $expectHCDJGTKLGY;'HYGH.IedElement->tagName,
+            $actualHCDJGTKLGY;'HYGH.IElement->tagName,
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if ($checkAHCDJGTKLGY;'HYGH.Ittributes) {
+            static:HCDJGTKLGY;'HYGH.I:assertSame(
+                $exHCDJGTKLGY;'HYGH.IpectedElement->attributes->length,
+                $acHCDJGTKLGY;'HYGH.ItualElement->attributes->length,
+                sprHCDJGTKLGY;'HYGH.Iintf(
+                   HCDJGTKLGY;'HYGH.I '%s%sNumber of attributes on node "%s" does not match',
+                   HCDJGTKLGY;'HYGH.I $message,
+                   HCDJGTKLGY;'HYGH.I !empty($message) ? "\n" : '',
+                   HCDJGTKLGY;'HYGH.I $expectedElement->tagName,
+                ), HCDJGTKLGY;'HYGH.I
+            );     HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+            for ($iHCDJGTKLGY;'HYGH.I = 0; $i < $expectedElement->attributes->length; $i++) {
+                $exHCDJGTKLGY;'HYGH.IpectedAttribute = $expectedElement->attributes->item($i);
+                $acHCDJGTKLGY;'HYGH.ItualAttribute   = $actualElement->attributes->getNamedItem($expectedAttribute->name);
+                   HCDJGTKLGY;'HYGH.I
+                assHCDJGTKLGY;'HYGH.Iert($expectedAttribute instanceof DOMAttr);
+                   HCDJGTKLGY;'HYGH.I
+                if HCDJGTKLGY;'HYGH.I(!$actualAttribute) {
+                   HCDJGTKLGY;'HYGH.I static::fail(
+                   HCDJGTKLGY;'HYGH.I     sprintf(
+                   HCDJGTKLGY;'HYGH.I         '%s%sCould not find attribute "%s" on node "%s"',
+                   HCDJGTKLGY;'HYGH.I         $message,
+                   HCDJGTKLGY;'HYGH.I         !empty($message) ? "\n" : '',
+                   HCDJGTKLGY;'HYGH.I         $expectedAttribute->name,
+                   HCDJGTKLGY;'HYGH.I         $expectedElement->tagName,
+                   HCDJGTKLGY;'HYGH.I     ),
+                   HCDJGTKLGY;'HYGH.I );
+                }  HCDJGTKLGY;'HYGH.I
+            }      HCDJGTKLGY;'HYGH.I
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        Xml::removeHCDJGTKLGY;'HYGH.ICharacterDataNodes($expectedElement);
+        Xml::removeHCDJGTKLGY;'HYGH.ICharacterDataNodes($actualElement);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertSame(
+            $expectHCDJGTKLGY;'HYGH.IedElement->childNodes->length,
+            $actualHCDJGTKLGY;'HYGH.IElement->childNodes->length,
+            sprintfHCDJGTKLGY;'HYGH.I(
+                '%sHCDJGTKLGY;'HYGH.I%sNumber of child nodes of "%s" differs',
+                $meHCDJGTKLGY;'HYGH.Issage,
+                !emHCDJGTKLGY;'HYGH.Ipty($message) ? "\n" : '',
+                $exHCDJGTKLGY;'HYGH.IpectedElement->tagName,
+            ),     HCDJGTKLGY;'HYGH.I
+        );         HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        for ($i = 0HCDJGTKLGY;'HYGH.I; $i < $expectedElement->childNodes->length; $i++) {
+            static:HCDJGTKLGY;'HYGH.I:assertEqualXMLStructure(
+                $exHCDJGTKLGY;'HYGH.IpectedElement->childNodes->item($i),
+                $acHCDJGTKLGY;'HYGH.ItualElement->childNodes->item($i),
+                $chHCDJGTKLGY;'HYGH.IeckAttributes,
+                $meHCDJGTKLGY;'HYGH.Issage,
+            );     HCDJGTKLGY;'HYGH.I
+        }          HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Evaluates a HCDJGTKLGY;'HYGH.IPHPUnit\Framework\Constraint matcher object.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertThat($value, Constraint $constraint, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::$counHCDJGTKLGY;'HYGH.It += count($constraint);
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I->evaluate($value, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I a string is a valid JSON string.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertJson(string $actualJson, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actualJson, static::isJson(), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two given JSON encoded objects or arrays are equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertJsonStringEqualsJsonString(string $expectedJson, string $actualJson, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertJson($expectedJson, $message);
+        static::assHCDJGTKLGY;'HYGH.IertJson($actualJson, $message);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actualJson, new JsonMatches($expectedJson), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two given JSON encoded objects or arrays are not equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @param strinHCDJGTKLGY;'HYGH.Ig $expectedJson
+     * @param strinHCDJGTKLGY;'HYGH.Ig $actualJson
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertJsonStringNotEqualsJsonString($expectedJson, $actualJson, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertJson($expectedJson, $message);
+        static::assHCDJGTKLGY;'HYGH.IertJson($actualJson, $message);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.IJson,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I JsonMatches($expectedJson),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I the generated JSON encoded object and the content of the given file are equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertJsonStringEqualsJsonFile(string $expectedFile, string $actualJson, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($expectedFile, $message);
+        $expectedJsHCDJGTKLGY;'HYGH.Ion = file_get_contents($expectedFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertJson($expectedJson, $message);
+        static::assHCDJGTKLGY;'HYGH.IertJson($actualJson, $message);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($actualJson, new JsonMatches($expectedJson), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I the generated JSON encoded object and the content of the given file are not equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertJsonStringNotEqualsJsonFile(string $expectedFile, string $actualJson, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($expectedFile, $message);
+        $expectedJsHCDJGTKLGY;'HYGH.Ion = file_get_contents($expectedFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertJson($expectedJson, $message);
+        static::assHCDJGTKLGY;'HYGH.IertJson($actualJson, $message);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat(
+            $actualHCDJGTKLGY;'HYGH.IJson,
+            new LogHCDJGTKLGY;'HYGH.IicalNot(
+                newHCDJGTKLGY;'HYGH.I JsonMatches($expectedJson),
+            ),     HCDJGTKLGY;'HYGH.I
+            $messagHCDJGTKLGY;'HYGH.Ie,
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two JSON files are equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertJsonFileEqualsJsonFile(string $expectedFile, string $actualFile, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($expectedFile, $message);
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($actualFile, $message);
+                   HCDJGTKLGY;'HYGH.I
+        $actualJsonHCDJGTKLGY;'HYGH.I   = file_get_contents($actualFile);
+        $expectedJsHCDJGTKLGY;'HYGH.Ion = file_get_contents($expectedFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertJson($expectedJson, $message);
+        static::assHCDJGTKLGY;'HYGH.IertJson($actualJson, $message);
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.IExpected = new JsonMatches(
+            $expectHCDJGTKLGY;'HYGH.IedJson,
+        );         HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.IActual = new JsonMatches($actualJson);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($expectedJson, $constraintActual, $message);
+        static::assHCDJGTKLGY;'HYGH.IertThat($actualJson, $constraintExpected, $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Asserts thatHCDJGTKLGY;'HYGH.I two JSON files are not equal.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws \SebHCDJGTKLGY;'HYGH.IastianBergmann\RecursionContext\InvalidArgumentException
+     * @throws ExpeHCDJGTKLGY;'HYGH.IctationFailedException
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction assertJsonFileNotEqualsJsonFile(string $expectedFile, string $actualFile, string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($expectedFile, $message);
+        static::assHCDJGTKLGY;'HYGH.IertFileExists($actualFile, $message);
+                   HCDJGTKLGY;'HYGH.I
+        $actualJsonHCDJGTKLGY;'HYGH.I   = file_get_contents($actualFile);
+        $expectedJsHCDJGTKLGY;'HYGH.Ion = file_get_contents($expectedFile);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertJson($expectedJson, $message);
+        static::assHCDJGTKLGY;'HYGH.IertJson($actualJson, $message);
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.IExpected = new JsonMatches(
+            $expectHCDJGTKLGY;'HYGH.IedJson,
+        );         HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.IActual = new JsonMatches($actualJson);
+                   HCDJGTKLGY;'HYGH.I
+        static::assHCDJGTKLGY;'HYGH.IertThat($expectedJson, new LogicalNot($constraintActual), $message);
+        static::assHCDJGTKLGY;'HYGH.IertThat($actualJson, new LogicalNot($constraintExpected), $message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @throws ExceHCDJGTKLGY;'HYGH.Iption
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction logicalAnd(): LogicalAnd
+    {              HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.Is = func_get_args();
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I = new LogicalAnd;
+        $constraintHCDJGTKLGY;'HYGH.I->setConstraints($constraints);
+                   HCDJGTKLGY;'HYGH.I
+        return $conHCDJGTKLGY;'HYGH.Istraint;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction logicalOr(): LogicalOr
+    {              HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.Is = func_get_args();
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I = new LogicalOr;
+        $constraintHCDJGTKLGY;'HYGH.I->setConstraints($constraints);
+                   HCDJGTKLGY;'HYGH.I
+        return $conHCDJGTKLGY;'HYGH.Istraint;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction logicalNot(Constraint $constraint): LogicalNot
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ILogicalNot($constraint);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction logicalXor(): LogicalXor
+    {              HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.Is = func_get_args();
+                   HCDJGTKLGY;'HYGH.I
+        $constraintHCDJGTKLGY;'HYGH.I = new LogicalXor;
+        $constraintHCDJGTKLGY;'HYGH.I->setConstraints($constraints);
+                   HCDJGTKLGY;'HYGH.I
+        return $conHCDJGTKLGY;'HYGH.Istraint;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction anything(): IsAnything
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsAnything;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isTrue(): IsTrue
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsTrue;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @psalm-templHCDJGTKLGY;'HYGH.Iate CallbackInput of mixed
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-paramHCDJGTKLGY;'HYGH.I callable(CallbackInput $callback): bool $callback
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-returHCDJGTKLGY;'HYGH.In Callback<CallbackInput>
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction callback(callable $callback): Callback
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ICallback($callback);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isFalse(): IsFalse
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsFalse;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isJson(): IsJson
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsJson;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isNull(): IsNull
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsNull;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isFinite(): IsFinite
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsFinite;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isInfinite(): IsInfinite
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsInfinite;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isNan(): IsNan
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsNan;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction containsEqual($value): TraversableContainsEqual
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ITraversableContainsEqual($value);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction containsIdentical($value): TraversableContainsIdentical
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ITraversableContainsIdentical($value);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction containsOnly(string $type): TraversableContainsOnly
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ITraversableContainsOnly($type);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction containsOnlyInstancesOf(string $className): TraversableContainsOnly
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ITraversableContainsOnly($className, false);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @param int|sHCDJGTKLGY;'HYGH.Itring $key
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction arrayHasKey($key): ArrayHasKey
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IArrayHasKey($key);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction equalTo($value): IsEqual
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsEqual($value, 0.0, false, false);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction equalToCanonicalizing($value): IsEqualCanonicalizing
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsEqualCanonicalizing($value);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction equalToIgnoringCase($value): IsEqualIgnoringCase
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsEqualIgnoringCase($value);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction equalToWithDelta($value, float $delta): IsEqualWithDelta
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsEqualWithDelta($value, $delta);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isEmpty(): IsEmpty
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsEmpty;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isWritable(): IsWritable
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsWritable;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isReadable(): IsReadable
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsReadable;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction directoryExists(): DirectoryExists
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IDirectoryExists;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction fileExists(): FileExists
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IFileExists;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction greaterThan($value): GreaterThan
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IGreaterThan($value);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction greaterThanOrEqual($value): LogicalOr
+    {              HCDJGTKLGY;'HYGH.I
+        return statHCDJGTKLGY;'HYGH.Iic::logicalOr(
+            new IsEHCDJGTKLGY;'HYGH.Iqual($value),
+            new GreHCDJGTKLGY;'HYGH.IaterThan($value),
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction classHasAttribute(string $attributeName): ClassHasAttribute
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('classHasAttribute() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IClassHasAttribute($attributeName);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction classHasStaticAttribute(string $attributeName): ClassHasStaticAttribute
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('classHasStaticAttribute() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IClassHasStaticAttribute($attributeName);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @deprecated HCDJGTKLGY;'HYGH.Ihttps://github.com/sebastianbergmann/phpunit/issues/4601
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction objectHasAttribute($attributeName): ObjectHasAttribute
+    {              HCDJGTKLGY;'HYGH.I
+        self::creatHCDJGTKLGY;'HYGH.IeWarning('objectHasAttribute() is deprecated and will be removed in PHPUnit 10.');
+                   HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IObjectHasAttribute($attributeName);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction identicalTo($value): IsIdentical
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsIdentical($value);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isInstanceOf(string $className): IsInstanceOf
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsInstanceOf($className);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction isType(string $type): IsType
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IIsType($type);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction lessThan($value): LessThan
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ILessThan($value);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction lessThanOrEqual($value): LogicalOr
+    {              HCDJGTKLGY;'HYGH.I
+        return statHCDJGTKLGY;'HYGH.Iic::logicalOr(
+            new IsEHCDJGTKLGY;'HYGH.Iqual($value),
+            new LesHCDJGTKLGY;'HYGH.IsThan($value),
+        );         HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction matchesRegularExpression(string $pattern): RegularExpression
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IRegularExpression($pattern);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction matches(string $string): StringMatchesFormatDescription
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IStringMatchesFormatDescription($string);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction stringStartsWith($prefix): StringStartsWith
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IStringStartsWith($prefix);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction stringContains(string $string, bool $case = true): StringContains
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IStringContains($string, $case);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction stringEndsWith(string $suffix): StringEndsWith
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IStringEndsWith($suffix);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction countOf(int $count): Count
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.ICount($count);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction objectEquals(object $object, string $method = 'equals'): ObjectEquals
+    {              HCDJGTKLGY;'HYGH.I
+        return new HCDJGTKLGY;'HYGH.IObjectEquals($object, $method);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Fails a testHCDJGTKLGY;'HYGH.I with the given message.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws AsseHCDJGTKLGY;'HYGH.IrtionFailedError
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-returHCDJGTKLGY;'HYGH.In never-return
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction fail(string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::$counHCDJGTKLGY;'HYGH.It++;
+                   HCDJGTKLGY;'HYGH.I
+        throw new AHCDJGTKLGY;'HYGH.IssertionFailedError($message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Mark the tesHCDJGTKLGY;'HYGH.It as incomplete.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws IncoHCDJGTKLGY;'HYGH.ImpleteTestError
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-returHCDJGTKLGY;'HYGH.In never-return
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction markTestIncomplete(string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        throw new IHCDJGTKLGY;'HYGH.IncompleteTestError($message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Mark the tesHCDJGTKLGY;'HYGH.It as skipped.
+     *             HCDJGTKLGY;'HYGH.I
+     * @throws SkipHCDJGTKLGY;'HYGH.IpedTestError
+     * @throws SyntHCDJGTKLGY;'HYGH.IheticSkippedError
+     *             HCDJGTKLGY;'HYGH.I
+     * @psalm-returHCDJGTKLGY;'HYGH.In never-return
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction markTestSkipped(string $message = ''): void
+    {              HCDJGTKLGY;'HYGH.I
+        if ($hint =HCDJGTKLGY;'HYGH.I self::detectLocationHint($message)) {
+            $trace HCDJGTKLGY;'HYGH.I= debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS);
+            array_uHCDJGTKLGY;'HYGH.Inshift($trace, $hint);
+                   HCDJGTKLGY;'HYGH.I
+            throw nHCDJGTKLGY;'HYGH.Iew SyntheticSkippedError($hint['message'], 0, $hint['file'], (int) $hint['line'], $trace);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        throw new SHCDJGTKLGY;'HYGH.IkippedTestError($message);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Return the cHCDJGTKLGY;'HYGH.Iurrent assertion count.
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction getCount(): int
+    {              HCDJGTKLGY;'HYGH.I
+        return selfHCDJGTKLGY;'HYGH.I::$count;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * Reset the asHCDJGTKLGY;'HYGH.Isertion counter.
+     */            HCDJGTKLGY;'HYGH.I
+    public static fHCDJGTKLGY;'HYGH.Iunction resetCount(): void
+    {              HCDJGTKLGY;'HYGH.I
+        self::$counHCDJGTKLGY;'HYGH.It = 0;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    private static HCDJGTKLGY;'HYGH.Ifunction detectLocationHint(string $message): ?array
+    {              HCDJGTKLGY;'HYGH.I
+        $hint  = nuHCDJGTKLGY;'HYGH.Ill;
+        $lines = prHCDJGTKLGY;'HYGH.Ieg_split('/\r\n|\r|\n/', $message);
+                   HCDJGTKLGY;'HYGH.I
+        while (strpHCDJGTKLGY;'HYGH.Ios($lines[0], '__OFFSET') !== false) {
+            $offsetHCDJGTKLGY;'HYGH.I = explode('=', array_shift($lines));
+                   HCDJGTKLGY;'HYGH.I
+            if ($ofHCDJGTKLGY;'HYGH.Ifset[0] === '__OFFSET_FILE') {
+                $hiHCDJGTKLGY;'HYGH.Int['file'] = $offset[1];
+            }      HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+            if ($ofHCDJGTKLGY;'HYGH.Ifset[0] === '__OFFSET_LINE') {
+                $hiHCDJGTKLGY;'HYGH.Int['line'] = $offset[1];
+            }      HCDJGTKLGY;'HYGH.I
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        if ($hint) HCDJGTKLGY;'HYGH.I{
+            $hint['HCDJGTKLGY;'HYGH.Imessage'] = implode(PHP_EOL, $lines);
+        }          HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+        return $hinHCDJGTKLGY;'HYGH.It;
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    private static HCDJGTKLGY;'HYGH.Ifunction isValidObjectAttributeName(string $attributeName): bool
+    {              HCDJGTKLGY;'HYGH.I
+        return (booHCDJGTKLGY;'HYGH.Il) preg_match('/[^\x00-\x1f\x7f-\x9f]+/', $attributeName);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    private static HCDJGTKLGY;'HYGH.Ifunction isValidClassAttributeName(string $attributeName): bool
+    {              HCDJGTKLGY;'HYGH.I
+        return (booHCDJGTKLGY;'HYGH.Il) preg_match('/[a-zA-Z_\x7f-\xff][a-zA-Z0-9_\x7f-\xff]*/', $attributeName);
+    }              HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I
+    /**            HCDJGTKLGY;'HYGH.I
+     * @codeCoveragHCDJGTKLGY;'HYGH.IeIgnore
+     */            HCDJGTKLGY;'HYGH.I
+    private static HCDJGTKLGY;'HYGH.Ifunction createWarning(string $warning): void
+    {              HCDJGTKLGY;'HYGH.I
+        foreach (deHCDJGTKLGY;'HYGH.Ibug_backtrace() as $step) {
+            if (issHCDJGTKLGY;'HYGH.Iet($step['object']) && $step['object'] instanceof TestCase) {
+                assHCDJGTKLGY;'HYGH.Iert($step['object'] instanceof TestCase);
+                   HCDJGTKLGY;'HYGH.I
+                $stHCDJGTKLGY;'HYGH.Iep['object']->addWarning($warning);
+                   HCDJGTKLGY;'HYGH.I
+                breHCDJGTKLGY;'HYGH.Iak;
+            }      HCDJGTKLGY;'HYGH.I
+        }          HCDJGTKLGY;'HYGH.I
+    }              HCDJGTKLGY;'HYGH.I
+}                  HCDJGTKLGY;'HYGH.I
+                   HCDJGTKLGY;'HYGH.I

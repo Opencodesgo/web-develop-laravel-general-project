@@ -87,12 +87,14 @@ class PassableByReferencePass extends CodeCleanerPass
     private function isPassableByReference(Node $arg): bool
     {
         // Unpacked arrays can be passed by reference
+		// 未填充的数组可以通过引用传递
         if ($arg->value instanceof Array_) {
             return $arg->unpack;
         }
 
         // FuncCall, MethodCall and StaticCall are all PHP _warnings_ not fatal errors, so we'll let
         // PHP handle those ones :)
+		// 功能调用,MethodCall和StaticCall都是PHP _warnings_不是致命错误,所以我们让PHP处理这些错误:)
         return $arg->value instanceof ClassConstFetch ||
             $arg->value instanceof PropertyFetch ||
             $arg->value instanceof Variable ||
@@ -110,6 +112,7 @@ class PassableByReferencePass extends CodeCleanerPass
      * by reference or not depends on the values of the two arguments before it.
      * We'll do a good faith attempt at validating this, but err on the side of
      * permissive.
+	 * 参数顺序是各种各样的wonky,以及是否通过引用传递的取决于在它之前的两个参数的值。我们会做一个善意的尝试,以证明这一点,但却犯了错误。
      *
      * This is why you don't design languages where core code and extensions can
      * implement APIs that wouldn't be possible in userland code.

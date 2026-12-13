@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Diff，MemoryEfficientLongestCommonSubsequenceCalculator
+ */
+
 /*
  * This file is part of sebastian/diff.
  *
@@ -79,6 +84,7 @@ final class MemoryEfficientLongestCommonSubsequenceCalculator implements Longest
                     $current[$j + 1] = $prev[$j] + 1;
                 } else {
                     // don't use max() to avoid function call overhead
+					// 不要使用max()来避免函数调用
                     if ($current[$j] > $prev[$j + 1]) {
                         $current[$j + 1] = $current[$j];
                     } else {

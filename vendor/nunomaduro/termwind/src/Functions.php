@@ -40,6 +40,7 @@ if (! function_exists('Termwind\style')) {
 if (! function_exists('Termwind\render')) {
     /**
      * Render HTML to a string.
+	 * 将HTML呈现为字符串
      */
     function render(string $html, int $options = OutputInterface::OUTPUT_NORMAL): void
     {

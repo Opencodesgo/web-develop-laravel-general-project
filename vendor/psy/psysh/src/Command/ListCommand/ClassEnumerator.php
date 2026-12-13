@@ -29,6 +29,7 @@ class ClassEnumerator extends Enumerator
     protected function listItems(InputInterface $input, ?\Reflector $reflector = null, $target = null): array
     {
         // if we have a reflector, ensure that it's a namespace reflector
+		// 如果我们有一个反射器，确保它是一个命名空间反射器。
         if (($target !== null || $reflector !== null) && !$reflector instanceof ReflectionNamespace) {
             return [];
         }
@@ -40,6 +41,7 @@ class ClassEnumerator extends Enumerator
         $ret = [];
 
         // only list classes, interfaces and traits if we are specifically asked
+		// 如果被特别要求，只列出类、接口和特性。
 
         if ($input->getOption('classes')) {
             $ret = \array_merge($ret, $this->filterClasses('Classes', \get_declared_classes(), $internal, $user, $prefix));
@@ -62,6 +64,7 @@ class ClassEnumerator extends Enumerator
      *
      * If $internal or $user is defined, results will be limited to internal or
      * user-defined classes as appropriate.
+	 * 如果定义了 $internal 或 $user，结果将相应地限制为内部类或用户自定义类。
      *
      * @param string $key
      * @param array  $classes

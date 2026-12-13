@@ -58,6 +58,7 @@ class ConstExprEvaluator {
      *
      * Thrown Errors, warnings or notices will be converted into a ConstExprEvaluationException.
      * The original source of the exception is available through getPrevious().
+	 * 抛出的错误、警告或通知将被转换为 ConstExprEvaluationException。异常的原始来源可通过 getPrevious() 获取。
      *
      * If some part of the expression cannot be evaluated, the fallback evaluator passed to the
      * constructor will be invoked. By default, if no fallback is provided, an exception of type
@@ -94,6 +95,7 @@ class ConstExprEvaluator {
      *
      * May generate Error exceptions, warnings or notices. Use evaluateSilently() to convert these
      * into a ConstExprEvaluationException.
+	 * 可能会生成错误异常、警告或通知。使用 evaluateSilently() 将这些转换为 ConstExprEvaluationException。
      *
      * If some part of the expression cannot be evaluated, the fallback evaluator passed to the
      * constructor will be invoked. By default, if no fallback is provided, an exception of type
@@ -187,6 +189,7 @@ class ConstExprEvaluator {
             && $expr->left instanceof Expr\ArrayDimFetch
         ) {
             // This needs to be special cased to respect BP_VAR_IS fetch semantics
+			// 为了尊重BP_VAR_IS获取语义，这需要特殊的大小写。
             return $this->evaluate($expr->left->var)[$this->evaluate($expr->left->dim)]
                 ?? $this->evaluate($expr->right);
         }

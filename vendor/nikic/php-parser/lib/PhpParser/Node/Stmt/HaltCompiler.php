@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，HaltCompiler
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\Stmt;
@@ -10,6 +14,7 @@ class HaltCompiler extends Stmt {
 
     /**
      * Constructs a __halt_compiler node.
+	 * 构造一个__halt_compiler节点
      *
      * @param string $remaining Remaining text after halt compiler statement.
      * @param array<string, mixed> $attributes Additional attributes

@@ -38,6 +38,7 @@ class ResourceComparator extends Comparator
 
     /**
      * Asserts that two values are equal.
+	 * 断言两个值是否相等
      *
      * @param mixed $expected     First value to compare
      * @param mixed $actual       Second value to compare

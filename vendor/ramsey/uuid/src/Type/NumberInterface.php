@@ -19,7 +19,7 @@ namespace Ramsey\Uuid\Type;
 
 /**
  * NumberInterface ensures consistency in numeric values returned by ramsey/uuid
- * NumberInterface保证了ramsey/uuid返回的数值的一致性
+ * NumberInterface保证了ramsey/uuid返回的数值的一致性。
  *
  * @immutable
  */

@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Runner，基础试验台
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -70,6 +75,7 @@ abstract class BaseTestRunner
 
     /**
      * Returns the loader to be used.
+	 * 基础试验台
      */
     public function getLoader(): TestSuiteLoader
     {
@@ -80,6 +86,8 @@ abstract class BaseTestRunner
      * Returns the Test corresponding to the given suite.
      * This is a template method, subclasses override
      * the runFailed() and clearStatus() methods.
+	 * 返回与给定测试套件对应的测试。
+	 * 这是一个模板方法，子类需重写 runFailed() 和 clearStatus() 方法。
      *
      * @param string|string[] $suffixes
      *
@@ -140,6 +148,7 @@ abstract class BaseTestRunner
 
     /**
      * Returns the loaded ReflectionClass for a suite name.
+	 * 返回为套件名称加载的ReflectionClass
      */
     protected function loadSuiteClass(string $suiteClassFile): ReflectionClass
     {
@@ -148,6 +157,7 @@ abstract class BaseTestRunner
 
     /**
      * Clears the status message.
+	 * 清除状态信息
      */
     protected function clearStatus(): void
     {
@@ -156,6 +166,7 @@ abstract class BaseTestRunner
     /**
      * Override to define how to handle a failed loading of
      * a test suite.
+	 * 覆盖以定义如何处理测试套件加载失败的情况
      */
     abstract protected function runFailed(string $message): void;
 }

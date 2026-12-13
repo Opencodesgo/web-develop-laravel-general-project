@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，Backtrace，代码片段，代码片段
+ * Spatie，Backtrace，代码片段，Code Snippet
  */
 
 namespace Spatie\Backtrace\CodeSnippets;

@@ -90,6 +90,7 @@ HELP
      *
      * Optionally limit the number of rows to include with $count, and exclude
      * Psy from the trace.
+	 * 可选地限制行数,包括$ count,并将Psy排除在跟踪中。
      *
      * @param \Throwable $e          The exception or error with a backtrace
      * @param int        $count      (default: PHP_INT_MAX)

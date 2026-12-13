@@ -36,6 +36,7 @@ use const STR_PAD_LEFT;
 /**
  * DceSecurityGenerator generates strings of binary data based on a local domain, local identifier, node ID, clock
  * sequence, and the current time
+ * DceSecurityGenerator 根据本地域、本地标识符、节点 ID、时钟序列和当前时间生成二进制数据字符串。
  */
 class DceSecurityGenerator implements DceSecurityGeneratorInterface
 {
@@ -124,6 +125,7 @@ class DceSecurityGenerator implements DceSecurityGeneratorInterface
         }
 
         // Shift the clock sequence 8 bits to the left, so it matches 0x3f00.
+		// 将时钟序列向左移动8位，使其与0x3f00匹配。
         if ($clockSeq !== null) {
             $clockSeq = $clockSeq << 8;
         }

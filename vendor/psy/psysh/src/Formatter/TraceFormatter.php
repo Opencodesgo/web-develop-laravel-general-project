@@ -72,6 +72,7 @@ class TraceFormatter
             $line = isset($trace[$i]['line']) ? $trace[$i]['line'] : 'n/a';
 
             // Make file paths relative to cwd
+			// 使文件路径相对于cwd
             if ($cwd !== false) {
                 $file = \preg_replace('/^'.\preg_quote($cwd, '/').'/', '', $file);
             }
@@ -82,6 +83,7 @@ class TraceFormatter
             }
 
             // Skip any lines that don't match our filter options
+			// 跳过任何与过滤器选项不匹配的行
             if ($filter !== null && !$filter->match(\sprintf('%s%s%s() at %s:%s', $class, $type, $function, $file, $line))) {
                 continue;
             }

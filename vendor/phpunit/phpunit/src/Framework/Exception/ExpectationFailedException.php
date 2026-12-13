@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，预期失败异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -14,6 +19,7 @@ use SebastianBergmann\Comparator\ComparisonFailure;
 
 /**
  * Exception for expectations which failed their check.
+ * 对未通过检查的期望的异常。
  *
  * The exception contains the error message and optionally a
  * SebastianBergmann\Comparator\ComparisonFailure which is used to

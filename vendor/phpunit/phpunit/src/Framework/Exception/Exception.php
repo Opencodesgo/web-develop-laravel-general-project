@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -17,6 +22,7 @@ use Throwable;
 
 /**
  * Base class for all PHPUnit Framework exceptions.
+ * 所有PHPUnit框架异常的基类。
  *
  * Ensures that exceptions thrown during a test run do not leave stray
  * references behind.
@@ -73,6 +79,7 @@ class Exception extends RuntimeException implements \PHPUnit\Exception
 
     /**
      * Returns the serializable trace (without 'args').
+	 * 返回可序列化的跟踪（不带‘args’）
      */
     public function getSerializableTrace(): array
     {

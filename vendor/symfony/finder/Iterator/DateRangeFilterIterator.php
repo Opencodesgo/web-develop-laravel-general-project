@@ -18,7 +18,7 @@ use Symfony\Component\Finder\Comparator\DateComparator;
 
 /**
  * DateRangeFilterIterator filters out files that are not in the given date range (last modified dates).
- * DateRangeFilterIterator过滤掉不在给定日期范围（最后修改日期）的文件
+ * DateRangeFilterIterator过滤掉不在给定日期范围（最后修改日期）的文件。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  *
@@ -41,6 +41,7 @@ class DateRangeFilterIterator extends \FilterIterator
 
     /**
      * Filters the iterator values.
+	 * 过滤迭代器值
      */
     public function accept(): bool
     {

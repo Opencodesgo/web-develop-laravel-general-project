@@ -31,6 +31,7 @@ use Ramsey\Uuid\Uuid as BaseUuid;
 /**
  * Reordered time, or version 6, UUIDs include timestamp, clock sequence, and node values that are combined into a
  * 128-bit unsigned integer
+ * 重新排序的时间，即版本 6 UUID，包含时间戳、时钟序列和节点值，这些值被组合成一个 128 位无符号整数。
  *
  * @deprecated Use {@see \Ramsey\Uuid\Rfc4122\UuidV6} instead.
  *

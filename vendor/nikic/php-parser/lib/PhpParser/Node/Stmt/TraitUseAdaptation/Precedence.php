@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，TraitUseAdaptation，Precedence
+ */
+
 namespace PhpParser\Node\Stmt\TraitUseAdaptation;
 
 use PhpParser\Node;
@@ -10,6 +14,7 @@ class Precedence extends Node\Stmt\TraitUseAdaptation {
 
     /**
      * Constructs a trait use precedence adaptation node.
+	 * 构造一个特征使用优先自适应节点
      *
      * @param Node\Name $trait Trait name
      * @param string|Node\Identifier $method Method name

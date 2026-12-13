@@ -41,6 +41,7 @@ namespace Ramsey\Uuid\Math;
  * fewer digits are returned than the digits needed to represent the exact numerical result, the discarded digits will
  * be referred to as the discarded fraction regardless of the digits' contribution to the value of the number. In other
  * words, considered as a numerical value, the discarded fraction could have an absolute value greater than one.
+ * 每种舍入模式都指示如何计算舍入结果中最低的有效数字。如果返回的位数少于表示精确数值结果所需的位数，则被舍弃的位数无论其对数值有何影响，都称为舍弃部分。换言之，若将其视为数值，被丢弃的分数部分的绝对值可能大于 1。
  */
 final class RoundingMode
 {
@@ -56,11 +57,13 @@ final class RoundingMode
      *
      * Always increments the digit prior to a nonzero discarded fraction. Note that this rounding mode never decreases
      * the magnitude of the calculated value.
+	 * 始终递增前一位数字。
      */
     public const UP = 1;
 
     /**
      * Rounds towards zero.
+	 * 向零四舍五入。
      *
      * Never increments the digit prior to a discarded fraction (i.e., truncates). Note that this rounding mode never
      * increases the magnitude of the calculated value.
@@ -69,14 +72,17 @@ final class RoundingMode
 
     /**
      * Rounds towards positive infinity.
+	 * 趋于正无穷。
      *
      * If the result is positive, behaves as for UP; if negative, behaves as for DOWN. Note that this rounding mode
      * never decreases the calculated value.
+	 * 如果结果为正，则按 UP 模式处理；如果为负，则按 DOWN 模式处理。请注意，此舍入模式绝不会使计算结果减小。
      */
     public const CEILING = 3;
 
     /**
      * Rounds towards negative infinity.
+	 * 趋于负无穷。
      *
      * If the result is positive, behave as for DOWN; if negative, behave as for UP. Note that this rounding mode never
      * increases the calculated value.
@@ -85,6 +91,7 @@ final class RoundingMode
 
     /**
      * Rounds towards "nearest neighbor" unless both neighbors are equidistant, in which case round up.
+	 * 向“最近邻居”舍入，除非两个邻居距离相等，在这种情况下，舍入。
      *
      * Behaves as for UP if the discarded fraction is >= 0.5; otherwise, behaves as for DOWN. Note that this is the
      * rounding mode commonly taught at school.
@@ -93,6 +100,7 @@ final class RoundingMode
 
     /**
      * Rounds towards "nearest neighbor" unless both neighbors are equidistant, in which case round down.
+	 * 向“最近邻”舍入，除非两个近邻的距离相等，在这种情况下，舍入向下。
      *
      * Behaves as for UP if the discarded fraction is > 0.5; otherwise, behaves as for DOWN.
      */
@@ -100,6 +108,7 @@ final class RoundingMode
 
     /**
      * Rounds towards "nearest neighbor" unless both neighbors are equidistant, in which case round towards positive infinity.
+	 * 向“最近邻”四舍五入，除非两个近邻的距离相等，在这种情况下，四舍五入到正无穷。
      *
      * If the result is positive, behaves as for HALF_UP; if negative, behaves as for HALF_DOWN.
      */
@@ -107,6 +116,7 @@ final class RoundingMode
 
     /**
      * Rounds towards "nearest neighbor" unless both neighbors are equidistant, in which case round towards negative infinity.
+	 * 向“最近邻”四舍五入，除非两个近邻的距离相等，在这种情况下，向负无穷四舍五入。
      *
      * If the result is positive, behaves as for HALF_DOWN; if negative, behaves as for HALF_UP.
      */
@@ -114,6 +124,7 @@ final class RoundingMode
 
     /**
      * Rounds towards the "nearest neighbor" unless both neighbors are equidistant, in which case rounds towards the even neighbor.
+	 * 向“最近邻居”舍入，除非两个邻居是等距的，在这种情况下，向偶数邻居舍入。
      *
      * Behaves as for HALF_UP if the digit to the left of the discarded fraction is odd; behaves as for HALF_DOWN if it's even.
      *

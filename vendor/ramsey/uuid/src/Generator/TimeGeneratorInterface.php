@@ -21,7 +21,7 @@ use Ramsey\Uuid\Type\Hexadecimal;
 
 /**
  * A time generator generates strings of binary data based on a node ID, clock sequence, and the current time
- * 时间生成器根据节点ID、时钟序列和当前时间生成二进制数据字符串
+ * 时间生成器根据节点ID、时钟序列和当前时间生成二进制数据字符串。
  */
 interface TimeGeneratorInterface
 {

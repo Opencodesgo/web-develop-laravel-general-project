@@ -19,7 +19,7 @@ namespace Ramsey\Uuid\Generator;
 
 /**
  * A random generator generates strings of random binary data
- * 随机生成器生成随机二进制数据字符串
+ * 随机生成器生成随机二进制数据字符串。
  */
 interface RandomGeneratorInterface
 {

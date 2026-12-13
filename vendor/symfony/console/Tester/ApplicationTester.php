@@ -72,6 +72,7 @@ class ApplicationTester
         } finally {
             // SHELL_VERBOSITY is set by Application::configureIO so we need to unset/reset it
             // to its previous value to avoid one test's verbosity to spread to the following tests
+			// SHELL_VERBOSITY 由 Application::configureIO 设置，因此我们需要将其取消设置/重置为之前的值，以避免某个测试的详细输出影响到后续测试。
             if (false === $prevShellVerbosity) {
                 if (\function_exists('putenv')) {
                     @putenv('SHELL_VERBOSITY');

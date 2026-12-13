@@ -31,6 +31,7 @@ class Enumerator
     /**
      * Returns an array of all objects referenced either
      * directly or indirectly by a variable.
+	 * 返回由变量直接或间接引用的所有对象的数组
      *
      * @param array|object $variable
      *

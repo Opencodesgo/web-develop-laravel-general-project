@@ -172,6 +172,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Inserts the specified element at the front of this queue if it is
      * possible to do so immediately without violating capacity restrictions.
+	 * 如果立即插入不会违反容量限制，则将该指定元素插入此队列的前端。
      *
      * When using a capacity-restricted double-ended queue, it is generally
      * preferable to use the `offerFirst()` method.
@@ -190,6 +191,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Inserts the specified element at the end of this queue if it is possible
      * to do so immediately without violating capacity restrictions.
+	 * 如果可以立即插入且不违反容量限制，则将该指定元素插入此队列的末尾。
      *
      * When using a capacity-restricted double-ended queue, it is generally
      * preferable to use the `offerLast()` method.
@@ -210,6 +212,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Inserts the specified element at the front of this queue if it is
      * possible to do so immediately without violating capacity restrictions.
+	 * 如果立即插入不会违反容量限制，则将该指定元素插入此队列的前端。
      *
      * When using a capacity-restricted queue, this method is generally
      * preferable to `addFirst()`, which can fail to insert an element only by
@@ -224,6 +227,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Inserts the specified element at the end of this queue if it is possible
      * to do so immediately without violating capacity restrictions.
+	 * 如果可以立即插入且不违反容量限制，则将该指定元素插入此队列的末尾。
      *
      * When using a capacity-restricted queue, this method is generally
      * preferable to `addLast()` which can fail to insert an element only by
@@ -250,6 +254,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
 
     /**
      * Retrieves and removes the tail of this queue.
+	 * 检索并删除此队列的尾部。
      *
      * This method differs from `pollLast()` only in that it throws an exception
      * if this queue is empty.
@@ -263,6 +268,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Retrieves and removes the head of this queue, or returns `null` if this
      * queue is empty.
+	 * 获取并移除此队列的队头元素；如果此队列为空，则返回 `null`。
      *
      * @return T | null the head of this queue, or `null` if this queue is empty.
      */
@@ -271,6 +277,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Retrieves and removes the tail of this queue, or returns `null` if this
      * queue is empty.
+	 * 获取并移除此队列的尾部元素；如果此队列为空，则返回 `null`。
      *
      * @return T | null the tail of this queue, or `null` if this queue is empty.
      */
@@ -305,6 +312,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Retrieves, but does not remove, the head of this queue, or returns `null`
      * if this queue is empty.
+	 * 获取但不移除此队列的队头元素；如果此队列为空，则返回 `null`。
      *
      * @return T | null the head of this queue, or `null` if this queue is empty.
      */
@@ -313,6 +321,7 @@ interface DoubleEndedQueueInterface extends QueueInterface
     /**
      * Retrieves, but does not remove, the tail of this queue, or returns `null`
      * if this queue is empty.
+	 * 获取但不移除此队列的尾部元素；如果此队列为空，则返回 `null`。
      *
      * @return T | null the tail of this queue, or `null` if this queue is empty.
      */

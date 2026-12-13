@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，文本测试列表渲染器
+ */
+
 /*
  * This file is part of PHPUnit.
  *

@@ -24,7 +24,7 @@ use Ramsey\Uuid\Validator\ValidatorInterface;
 
 /**
  * UuidFactoryInterface defines the common functionality all `UuidFactory` instances must implement
- * UuidFactoryInterface定义了所有‘ UuidFactory ’实例必须实现的通用功能
+ * UuidFactoryInterface定义了所有‘ UuidFactory ’实例必须实现的通用功能。
  */
 interface UuidFactoryInterface
 {
@@ -89,6 +89,7 @@ interface UuidFactoryInterface
 
     /**
      * Returns a version 1 (Gregorian time) UUID from a host ID, sequence number, and the current time
+	 * 从主机ID、序列号和当前时间返回版本1（公历时间）UUID。
      *
      * @param Hexadecimal | int | string | null $node A 48-bit number representing the hardware address; this number may
      *     be represented as an integer or a hexadecimal string
@@ -102,6 +103,7 @@ interface UuidFactoryInterface
     /**
      * Returns a version 2 (DCE Security) UUID from a local domain, local identifier, host ID, clock sequence, and the
      * current time
+	 * 根据本地域、本地标识符、主机 ID、时钟序列和当前时间，返回一个版本 2（DCE 安全）UUID。
      *
      * @param int $localDomain The local domain to use when generating bytes, according to DCE Security
      * @param IntegerObject | null $localIdentifier The local identifier for the given domain; this may be a UID or GID
@@ -122,6 +124,7 @@ interface UuidFactoryInterface
 
     /**
      * Returns a version 3 (name-based) UUID based on the MD5 hash of a namespace ID and a name
+	 * 根据名称空间ID和名称的MD5散列返回版本3（基于名称的）UUID
      *
      * @param UuidInterface | string $ns The namespace (must be a valid UUID)
      * @param string $name The name to use for creating a UUID
@@ -134,6 +137,7 @@ interface UuidFactoryInterface
 
     /**
      * Returns a version 4 (random) UUID
+	 * 返回版本4（随机）UUID
      *
      * @return UuidInterface A UuidInterface instance that represents a version 4 UUID
      */
@@ -141,6 +145,7 @@ interface UuidFactoryInterface
 
     /**
      * Returns a version 5 (name-based) UUID based on the SHA-1 hash of a namespace ID and a name
+	 * 根据名称空间ID和名称的SHA-1散列返回版本5（基于名称的）UUID
      *
      * @param UuidInterface | string $ns The namespace (must be a valid UUID)
      * @param string $name The name to use for creating a UUID
@@ -153,6 +158,7 @@ interface UuidFactoryInterface
 
     /**
      * Returns a version 6 (reordered Gregorian time) UUID from a host ID, sequence number, and the current time
+	 * 从主机ID、序列号和当前时间返回版本6（重新排序的公历时间）UUID。
      *
      * @param Hexadecimal | null $node A 48-bit number representing the hardware address
      * @param int | null $clockSeq A 14-bit number used to help avoid duplicates that could arise when the clock is set

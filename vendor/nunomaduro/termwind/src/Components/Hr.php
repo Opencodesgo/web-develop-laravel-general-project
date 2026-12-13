@@ -1,4 +1,7 @@
 <?php
+/**
+ * Termwind，组件，Hr
+ */
 
 declare(strict_types=1);
 

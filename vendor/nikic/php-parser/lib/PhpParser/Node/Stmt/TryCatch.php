@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，TryCatch
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -14,6 +18,7 @@ class TryCatch extends Node\Stmt {
 
     /**
      * Constructs a try catch node.
+	 * 构造一个try - catch节点
      *
      * @param Node\Stmt[] $stmts Statements
      * @param Catch_[] $catches Catches

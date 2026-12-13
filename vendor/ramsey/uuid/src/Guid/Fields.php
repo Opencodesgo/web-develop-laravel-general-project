@@ -41,7 +41,7 @@ use const STR_PAD_LEFT;
 
 /**
  * GUIDs consist of a set of named fields, according to RFC 9562 (formerly RFC 4122)
- * 根据RFC 9562， guid由一组命名字段组成
+ * 根据RFC 9562， guid由一组命名字段组成。
  *
  * @see Guid
  *
@@ -90,7 +90,7 @@ final class Fields implements FieldsInterface
     public function getTimeLow(): Hexadecimal
     {
         // Swap the bytes from little endian to network byte order.
-		// 将字节从小endian交换到网络字节顺序
+		// 将字节从小端序交换到网络字节顺序
         /** @var string[] $hex */
         $hex = unpack(
             'H*',
@@ -107,6 +107,7 @@ final class Fields implements FieldsInterface
     public function getTimeMid(): Hexadecimal
     {
         // Swap the bytes from little endian to network byte order.
+		// 将字节从小端序交换到网络字节顺序
         /** @var string[] $hex */
         $hex = unpack('H*', pack('v', hexdec(bin2hex(substr($this->bytes, 4, 2)))));
 
@@ -116,6 +117,7 @@ final class Fields implements FieldsInterface
     public function getTimeHiAndVersion(): Hexadecimal
     {
         // Swap the bytes from little endian to network byte order.
+		// 将字节从小端序交换到网络字节顺序
         /** @var string[] $hex */
         $hex = unpack('H*', pack('v', hexdec(bin2hex(substr($this->bytes, 6, 2)))));
 

@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，版本特征
+ */
 
 /**
  * This file is part of the ramsey/uuid library
@@ -18,6 +21,7 @@ use Ramsey\Uuid\Uuid;
 
 /**
  * Provides common functionality for handling the version, as defined by RFC 9562 (formerly RFC 4122)
+ * 提供处理版本的常用功能，由RFC 9562（以前的RFC 4122）定义。
  *
  * @immutable
  */
@@ -25,8 +29,10 @@ trait VersionTrait
 {
     /**
      * Returns the UUID version
+	 * 返回UUID版本。
      *
      * The version number describes how the UUID was generated and has the following meaning:
+	 * 版本号描述了UUID的生成方式，含义如下：
      *
      * 1. Gregorian time UUID
      * 2. DCE security UUID
@@ -48,16 +54,19 @@ trait VersionTrait
 
     /**
      * Returns true if these fields represent a max UUID
+	 * 如果这些字段表示最大UUID，则返回true。
      */
     abstract public function isMax(): bool;
 
     /**
      * Returns true if these fields represent a nil UUID
+	 * 如果这些字段表示nil UUID，则返回true。
      */
     abstract public function isNil(): bool;
 
     /**
      * Returns true if the version matches one of those defined by RFC 9562 (formerly RFC 4122)
+	 * 如果版本匹配RFC 9562（以前的RFC 4122）定义的版本之一，则返回true。
      *
      * @return bool True if the UUID version is valid, false otherwise
      */

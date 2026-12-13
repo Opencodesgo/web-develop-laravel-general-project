@@ -1,4 +1,7 @@
 <?php
+/**
+ * Psy，Readline，Hoa，协议异常
+ */
 
 /**
  * Hoa

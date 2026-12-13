@@ -1,4 +1,7 @@
 <?php
+/**
+ * Spatie，LaravelIgnition，ignition
+ */
 
 use Spatie\Ignition\Solutions\SolutionProviders\BadMethodCallSolutionProvider;
 use Spatie\Ignition\Solutions\SolutionProviders\MergeConflictSolutionProvider;
@@ -27,10 +30,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Editor
+    | Editor	编辑
     |--------------------------------------------------------------------------
     |
     | Choose your preferred editor to use when clicking any edit button.
+	| 在点击任何编辑按钮时,选择你喜欢的编辑器。
     |
     | Supported: "phpstorm", "vscode", "vscode-insiders", "textmate", "emacs",
     |            "sublime", "atom", "nova", "macvim", "idea", "netbeans",
@@ -42,10 +46,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Theme
+    | Theme	主题
     |--------------------------------------------------------------------------
     |
     | Here you may specify which theme Ignition should use.
+	| 在这里,你可以指定主题点火应该使用。
     |
     | Supported: "light", "dark", "auto"
     |
@@ -55,13 +60,15 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Sharing
+    | Sharing	共享
     |--------------------------------------------------------------------------
     |
     | You can share local errors with colleagues or others around the world.
     | Sharing is completely free and doesn't require an account on Flare.
+	| 你可以在世界各地与同事或其他人分享当地的错误。共享完全是免费的,不需要关于Flare的账户。
     |
     | If necessary, you can completely disable sharing below.
+	* 如果有必要,您可以完全禁用以下共享。
     |
     */
 
@@ -69,12 +76,13 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Register Ignition commands
+    | Register Ignition commands	注册Ignition指令
     |--------------------------------------------------------------------------
     |
     | Ignition comes with an additional make command that lets you create
     | new solution classes more easily. To keep your default Laravel
     | installation clean, this command is not registered by default.
+	| 点火附带一个额外的命令,允许您更容易地创建新的解决方案类。为了保持您默认的Laravel安装干净,这个命令没有默认注册。
     |
     | You can enable the command registration below.
     |
@@ -84,7 +92,7 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Solution Providers
+    | Solution Providers	解决方案提供者
     |--------------------------------------------------------------------------
     |
     | You may specify a list of solution providers (as fully qualified class
@@ -119,7 +127,7 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Ignored Solution Providers
+    | Ignored Solution Providers	被忽略的解决方案提供商
     |--------------------------------------------------------------------------
     |
     | You may specify a list of solution providers (as fully qualified class
@@ -134,7 +142,7 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Runnable Solutions
+    | Runnable Solutions	可运行解决方案
     |--------------------------------------------------------------------------
     |
     | Some solutions that Ignition displays are runnable and can perform
@@ -154,7 +162,7 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Remote Path Mapping
+    | Remote Path Mapping	远端路径映射
     |--------------------------------------------------------------------------
     |
     | If you are using a remote dev server, like Laravel Homestead, Docker, or
@@ -180,7 +188,7 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Housekeeping Endpoint Prefix
+    | Housekeeping Endpoint Prefix	Housekeeping端点前缀
     |--------------------------------------------------------------------------
     |
     | Ignition registers a couple of routes when it is enabled. Below you may

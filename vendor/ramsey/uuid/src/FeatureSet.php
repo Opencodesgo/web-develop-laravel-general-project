@@ -59,9 +59,10 @@ use const PHP_INT_SIZE;
 
 /**
  * FeatureSet detects and exposes available features in the current environment
- * FeatureSet检测并公开当前环境中的可用特性
+ * FeatureSet检测并公开当前环境中的可用特性。
  *
  * A feature set is used by UuidFactory to determine the available features and capabilities of the environment.
+ * UuidFactory使用功能集来确定环境的可用特性和功能。
  */
 class FeatureSet
 {
@@ -147,6 +148,7 @@ class FeatureSet
 
     /**
      * Returns the name generator configured for this environment
+	 * 返回为此环境配置的名称生成器
      */
     public function getNameGenerator(): NameGeneratorInterface
     {
@@ -155,6 +157,7 @@ class FeatureSet
 
     /**
      * Returns the node provider configured for this environment
+	 * 返回为此环境配置的节点提供程序
      */
     public function getNodeProvider(): NodeProviderInterface
     {
@@ -163,6 +166,7 @@ class FeatureSet
 
     /**
      * Returns the number converter configured for this environment
+	 * 返回为此环境配置的数字转换器
      */
     public function getNumberConverter(): NumberConverterInterface
     {
@@ -171,6 +175,7 @@ class FeatureSet
 
     /**
      * Returns the random generator configured for this environment
+	 * 返回为此环境配置的随机生成器
      */
     public function getRandomGenerator(): RandomGeneratorInterface
     {

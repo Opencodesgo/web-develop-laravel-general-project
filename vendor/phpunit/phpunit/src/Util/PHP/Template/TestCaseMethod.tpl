@@ -1,4 +1,8 @@
 <?php
+/**
+ * PHPUnit，模板，TestCaseMethod
+ */
+
 use PHPUnit\Framework\TestCase;
 use SebastianBergmann\CodeCoverage\CodeCoverage;
 use SebastianBergmann\CodeCoverage\Driver\Selector;

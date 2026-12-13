@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，模拟对象，模拟生成器
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -112,6 +117,7 @@ final class MockBuilder
 
     /**
      * Creates a mock object using a fluent interface.
+	 * 使用流畅接口创建模拟对象
      *
      * @throws ClassAlreadyExistsException
      * @throws ClassIsFinalException
@@ -150,6 +156,7 @@ final class MockBuilder
 
     /**
      * Creates a mock object for an abstract class using a fluent interface.
+	 * 使用连贯接口为抽象类创建模拟对象
      *
      * @throws Exception
      * @throws ReflectionException
@@ -177,6 +184,7 @@ final class MockBuilder
 
     /**
      * Creates a mock object for a trait using a fluent interface.
+	 * 使用流畅接口为特性创建模拟对象
      *
      * @throws Exception
      * @throws ReflectionException
@@ -204,6 +212,7 @@ final class MockBuilder
 
     /**
      * Specifies the subset of methods to mock. Default is to mock none of them.
+	 * 指定模拟方法的子集。默认情况下,不要嘲笑它们。
      *
      * @deprecated https://github.com/sebastianbergmann/phpunit/pull/3687
      *
@@ -222,6 +231,7 @@ final class MockBuilder
 
     /**
      * Specifies the subset of methods to mock, requiring each to exist in the class.
+	 * 指定模拟方法的子集,要求每个在类中存在。
      *
      * @param string[] $methods
      *
@@ -263,6 +273,7 @@ final class MockBuilder
 
     /**
      * Specifies methods that don't exist in the class which you want to mock.
+	 * 指定要模拟的类中不存在的方法
      *
      * @param string[] $methods
      *
@@ -305,6 +316,7 @@ final class MockBuilder
 
     /**
      * Specifies the subset of methods to not mock. Default is to mock all of them.
+	 * 指定不模拟的方法子集。默认是模拟所有这些。
      *
      * @deprecated https://github.com/sebastianbergmann/phpunit/pull/3687
      *
@@ -322,6 +334,7 @@ final class MockBuilder
 
     /**
      * Specifies the arguments for the constructor.
+	 * 指定构造函数的参数
      *
      * @return $this
      */
@@ -334,6 +347,7 @@ final class MockBuilder
 
     /**
      * Specifies the name for the mock class.
+	 * 指定模拟类的名称
      *
      * @return $this
      */
@@ -346,6 +360,7 @@ final class MockBuilder
 
     /**
      * Disables the invocation of the original constructor.
+	 * 禁用对原始构造函数的调用
      *
      * @return $this
      */
@@ -358,6 +373,7 @@ final class MockBuilder
 
     /**
      * Enables the invocation of the original constructor.
+	 * 启用原始构造函数的调用
      *
      * @return $this
      */
@@ -370,6 +386,7 @@ final class MockBuilder
 
     /**
      * Disables the invocation of the original clone constructor.
+	 * 禁用原始克隆构造函数的调用
      *
      * @return $this
      */
@@ -382,6 +399,7 @@ final class MockBuilder
 
     /**
      * Enables the invocation of the original clone constructor.
+	 * 启用原始克隆构造函数的调用
      *
      * @return $this
      */
@@ -394,6 +412,7 @@ final class MockBuilder
 
     /**
      * Disables the use of class autoloading while creating the mock object.
+	 * 返回一个匹配器，当方法在指定索引处执行时会匹配。
      *
      * @return $this
      */
@@ -406,6 +425,7 @@ final class MockBuilder
 
     /**
      * Enables the use of class autoloading while creating the mock object.
+	 * 在创建模拟对象时启用类自动加载
      *
      * @return $this
      */
@@ -418,6 +438,7 @@ final class MockBuilder
 
     /**
      * Disables the cloning of arguments passed to mocked methods.
+	 * 禁用克隆传递给模拟方法的参数
      *
      * @return $this
      */
@@ -430,6 +451,7 @@ final class MockBuilder
 
     /**
      * Enables the cloning of arguments passed to mocked methods.
+	 * 允许克隆传递给模拟方法的参数
      *
      * @return $this
      */
@@ -442,6 +464,7 @@ final class MockBuilder
 
     /**
      * Enables the invocation of the original methods.
+	 * 启用原始方法的调用
      *
      * @return $this
      */
@@ -454,6 +477,7 @@ final class MockBuilder
 
     /**
      * Disables the invocation of the original methods.
+	 * 禁用原始方法的调用
      *
      * @return $this
      */
@@ -467,6 +491,7 @@ final class MockBuilder
 
     /**
      * Sets the proxy target.
+	 * 设置代理目标
      *
      * @return $this
      */

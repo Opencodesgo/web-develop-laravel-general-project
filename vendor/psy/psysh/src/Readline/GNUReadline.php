@@ -19,6 +19,7 @@ namespace Psy\Readline;
  * GNU Readline 接口实现。
  *
  * This is by far the coolest way to do it, if you can.
+ * 如果可以的话,这是迄今为止最酷的方法。
  *
  * Oh well.
  */
@@ -34,6 +35,8 @@ class GNUReadline implements Readline
      * GNU Readline is supported iff `readline_list_history` is defined. PHP
      * decided it would be awesome to swap out GNU Readline for Libedit, but
      * they ended up shipping an incomplete implementation. So we've got this.
+	 * 只有定义了 `readline_list_history`，才支持 GNU Readline。
+	 * PHP 曾认为用 Libedit 替换 GNU Readline 会非常棒，但最终交付的却是一个不完整的实现。于是我们就有了这个。
      *
      * NOTE: As of PHP 7.4, PHP sometimes has history support in the Libedit
      * wrapper, so that will use the GNUReadline implementation as well!
@@ -48,6 +51,7 @@ class GNUReadline implements Readline
 	 * 检查此readline实现是否支持带括号的粘贴。
      *
      * Currently, the GNU readline implementation does, but the libedit wrapper does not.
+	 * 目前，GNU readline实现是这样做的，但libedit包装器没有。
      */
     public static function supportsBracketedPaste(): bool
     {
@@ -129,6 +133,7 @@ class GNUReadline implements Readline
     {
         // We have to write history first, since it is used
         // by Libedit to list history
+		// 我们必须先编写历史，因为 Libedit 会用它来列出历史。
         if ($this->historyFile !== false) {
             $res = \readline_write_history($this->historyFile);
         } else {
@@ -146,6 +151,7 @@ class GNUReadline implements Readline
 
         if ($this->eraseDups) {
             // flip-flip technique: removes duplicates, latest entries win.
+			// 翻转技术：删除重复，最新的条目获胜。
             $hist = \array_flip(\array_flip($hist));
             // sort on keys to get the order back
             \ksort($hist);

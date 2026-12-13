@@ -19,7 +19,7 @@ namespace Ramsey\Uuid\Validator;
 
 /**
  * A validator validates a string as a proper UUID
- * 验证器将字符串作为正确的UUID进行验证
+ * 验证器将字符串作为正确的UUID进行验证。
  *
  * @immutable
  */

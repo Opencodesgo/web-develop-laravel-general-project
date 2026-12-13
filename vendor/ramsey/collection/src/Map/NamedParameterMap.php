@@ -28,6 +28,7 @@ use function is_int;
 /**
  * `NamedParameterMap` represents a mapping of values to a set of named keys
  * that may optionally be typed
+ * `NamedParameterMap` 表示将值映射到一组命名键，这些命名键可选地具有类型。
  *
  * @extends AbstractMap<string, mixed>
  */
@@ -46,6 +47,7 @@ class NamedParameterMap extends AbstractMap
 
     /**
      * Constructs a new `NamedParameterMap`.
+	 * 构造一个新的‘ NamedParameterMap ’
      *
      * @param array<array-key, string> $namedParameters The named parameters defined for this map.
      * @param array<string, mixed> $data An initial set of data to set on this map.
@@ -90,6 +92,7 @@ class NamedParameterMap extends AbstractMap
     /**
      * Given an array of named parameters, constructs a proper mapping of
      * named parameters to types.
+	 * 根据给定的命名参数数组，构建命名参数到类型的正确映射。
      *
      * @param array<array-key, string> $namedParameters The named parameters to filter.
      *

@@ -24,6 +24,7 @@ use Ramsey\Uuid\Type\Integer as IntegerObject;
 /**
  * A DCE Security generator generates strings of binary data based on a local domain, local identifier, node ID, clock
  * sequence, and the current time
+ * DCE 安全生成器根据本地域、本地标识符、节点 ID、时钟序列和当前时间生成二进制数据字符串。
  *
  * @see UuidV2
  */

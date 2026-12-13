@@ -1,6 +1,6 @@
 <?php
 /**
- * Ralouphie，getallheaders
+ * ralouphie，getallheaders
  */
 
 if (!function_exists('getallheaders')) {

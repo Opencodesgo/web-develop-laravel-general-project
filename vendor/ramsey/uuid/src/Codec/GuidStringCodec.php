@@ -26,7 +26,7 @@ use function substr;
 
 /**
  * GuidStringCodec encodes and decodes globally unique identifiers (GUID)
- * GuidStringCodec编码和解码全局唯一标识符（GUID）
+ * GuidStringCodec编码和解码全局唯一标识符（GUID）。
  *
  * @see Guid
  *

@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Runner，风险测试Hook后
+ */
+
 /*
  * This file is part of PHPUnit.
  *

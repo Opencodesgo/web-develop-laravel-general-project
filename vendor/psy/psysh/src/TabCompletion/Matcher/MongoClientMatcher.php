@@ -19,6 +19,7 @@ namespace Psy\TabCompletion\Matcher;
  * MongoDB Client选项卡完成匹配器。
  *
  * This matcher provides completion for MongoClient database names.
+ * 这个匹配器为MongoClient数据库名称提供补全功能。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */
@@ -34,6 +35,7 @@ class MongoClientMatcher extends AbstractContextAwareMatcher
         $firstToken = \array_pop($tokens);
         if (self::tokenIs($firstToken, self::T_STRING)) {
             // second token is the object operator
+			// 第二个令牌是对象操作符
             \array_pop($tokens);
         }
         $objectToken = \array_pop($tokens);

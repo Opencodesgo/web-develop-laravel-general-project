@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Trait_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -7,6 +11,7 @@ use PhpParser\Node;
 class Trait_ extends ClassLike {
     /**
      * Constructs a trait node.
+	 * 构造一个特征节点
      *
      * @param string|Node\Identifier $name Name
      * @param array{

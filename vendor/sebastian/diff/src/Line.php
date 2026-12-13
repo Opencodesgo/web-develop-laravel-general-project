@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Diff，Line
+ */
+
 /*
  * This file is part of sebastian/diff.
  *

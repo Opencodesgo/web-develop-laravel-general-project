@@ -1,6 +1,6 @@
 <?php
 /**
- * Ramsey，集合，异常，无此元素例外
+ * Ramsey，集合，异常，无此元素异常
  */
 
 /**
@@ -21,7 +21,7 @@ use RuntimeException;
 
 /**
  * Thrown when attempting to access an element that does not exist.
- * 试图访问不存在的元素时抛出
+ * 试图访问不存在的元素时抛出。
  */
 class NoSuchElementException extends RuntimeException implements CollectionException
 {

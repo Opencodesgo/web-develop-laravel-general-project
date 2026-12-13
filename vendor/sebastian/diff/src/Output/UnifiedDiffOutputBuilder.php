@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Diff，输出，UnifiedDiffOutputBuilder
+ */
+
 /*
  * This file is part of sebastian/diff.
  *
@@ -23,6 +28,7 @@ use SebastianBergmann\Diff\Differ;
 
 /**
  * Builds a diff string representation in unified diff format in chunks.
+ * 在统一的diff格式中构建一个diff字符串表示。
  */
 final class UnifiedDiffOutputBuilder extends AbstractChunkOutputBuilder
 {
@@ -79,6 +85,7 @@ final class UnifiedDiffOutputBuilder extends AbstractChunkOutputBuilder
 
         // If the diff is non-empty and last char is not a linebreak: add it.
         // This might happen when both the `from` and `to` do not have a trailing linebreak
+		// 如果diff是非空的,最后一个char不是一个linebreak:添加它。这可能发生在“从”和“到”没有一个尾随线断的情况下。
         $last = substr($diff, -1);
 
         return 0 !== strlen($diff) && "\n" !== $last && "\r" !== $last
@@ -120,6 +127,7 @@ final class UnifiedDiffOutputBuilder extends AbstractChunkOutputBuilder
         }
 
         // write hunks to output buffer
+		// 将hunks写入输出缓冲区
 
         $cutOff      = max($this->commonLineThreshold, $this->contextLines);
         $hunkCapture = false;

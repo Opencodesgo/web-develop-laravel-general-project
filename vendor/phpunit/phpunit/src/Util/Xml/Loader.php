@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Xml，载入程序
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -56,6 +61,7 @@ final class Loader
         }
 
         // Required for XInclude on Windows.
+		// 在Windows上需要XInclude
         if ($xinclude) {
             $cwd = getcwd();
             @chdir(dirname($filename));

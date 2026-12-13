@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，选项卡完成，匹配程序，上下文感知匹配器
+ * Psy，选项卡完成，匹配程序，抽象的上下文感知匹配器
  */
 
 /*
@@ -23,6 +23,7 @@ use Psy\ContextAware;
  *
  * The AutoCompleter service will inject a Context instance into all
  * ContextAware Matchers.
+ * AutoCompleter 服务会将一个 Context 实例注入到所有 ContextAware Matcher 中。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */

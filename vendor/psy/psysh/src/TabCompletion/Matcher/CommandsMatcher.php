@@ -22,6 +22,7 @@ use Psy\Command\Command;
  *
  * This matcher provides completion for all registered Psy Command names and
  * aliases.
+ * 该匹配器可为所有已注册的 Psy Command 名称和别名提供补全。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */

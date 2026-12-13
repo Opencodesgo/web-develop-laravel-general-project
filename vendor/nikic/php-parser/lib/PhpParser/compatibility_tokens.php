@@ -34,6 +34,7 @@ if (!\function_exists('PhpParser\defineCompatibilityTokens')) {
         // PHP-Parser might be used together with another library that also emulates some or all
         // of these tokens. Perform a sanity-check that all already defined tokens have been
         // assigned a unique ID.
+		// PHP-Parser 可能会与其他库一起使用，而该库也会模拟部分或全部这些令牌。请进行合理性检查，确保所有已定义的令牌都已被分配了唯一的 ID。
         $usedTokenIds = [];
         foreach ($compatTokens as $token) {
             if (\defined($token)) {
@@ -59,6 +60,7 @@ if (!\function_exists('PhpParser\defineCompatibilityTokens')) {
 
         // Now define any tokens that have not yet been emulated. Try to assign IDs from -1
         // downwards, but skip any IDs that may already be in use.
+		// 现在定义尚未被模拟的任何令牌。尽量从 -1 开始向下分配 ID，但跳过可能已被使用的任何 ID。
         $newTokenId = -1;
         foreach ($compatTokens as $token) {
             if (!\defined($token)) {

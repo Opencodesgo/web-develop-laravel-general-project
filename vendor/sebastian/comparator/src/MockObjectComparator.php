@@ -38,6 +38,7 @@ class MockObjectComparator extends ObjectComparator
     /**
      * Converts an object to an array containing all of its private, protected
      * and public properties.
+	 * 将对象转换为包含其私有、受保护和公共属性的数组。
      *
      * @param object $object
      *

@@ -46,6 +46,7 @@ class ReflectionNamespace implements \Reflector
 
     /**
      * This can't (and shouldn't) do anything :).
+	 * 这不能（也不应该）做任何事情：)。
      *
      * @throws \RuntimeException
      */

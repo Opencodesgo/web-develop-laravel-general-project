@@ -52,6 +52,7 @@ final class MultiWriter implements WriterInterface
 
     /**
      * Delete an environment variable, if possible.
+	 * 如果可能的话,删除一个环境变量。
      *
      * @param non-empty-string $name
      *

@@ -23,7 +23,7 @@ use Ramsey\Uuid\Math\BrickMathCalculator;
 /**
  * Previously used to integrate moontoast/math as a bignum arithmetic library, BigNumberConverter is deprecated in favor
  * of GenericNumberConverter
- * 以前用于集成moontoast/math作为bigum算术库，
+ * 以前用于集成moontoast/math作为bigum算术库。
  *
  * @deprecated Please transition to {@see GenericNumberConverter}.
  *

@@ -30,6 +30,7 @@ class SignatureFormatter implements ReflectorFormatter
 	 * 为给定的反射器格式化签名。
      *
      * Defers to subclasses to do the actual formatting.
+	 * 由子类来执行实际的格式化。
      *
      * @param \Reflector $reflector
      *
@@ -295,6 +296,7 @@ class SignatureFormatter implements ReflectorFormatter
                 // sometimes we just don't know...
                 // bad class names, or autoloaded classes that haven't been loaded yet, or whathaveyou.
                 // come to think of it, the only time I've seen this is with the intl extension.
+				// 有时我们只是不知道……
 
                 // Hax: we'll try to extract it :P
 

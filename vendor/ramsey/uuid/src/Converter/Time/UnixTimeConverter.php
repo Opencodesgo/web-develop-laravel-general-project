@@ -32,6 +32,7 @@ use const STR_PAD_LEFT;
 /**
  * UnixTimeConverter converts Unix Epoch timestamps to/from hexadecimal values consisting of milliseconds elapsed since
  * the Unix Epoch
+ * UnixTimeConverter 可在 Unix 纪元时间戳与以毫秒表示的自 Unix 纪元以来经过时间的十六进制值之间进行转换。
  *
  * @immutable
  */
@@ -49,12 +50,14 @@ class UnixTimeConverter implements TimeConverterInterface
         $timestamp = new Time($seconds, $microseconds);
 
         // Convert the seconds into milliseconds.
+		// 将秒转换为毫秒
         $sec = $this->calculator->multiply(
             $timestamp->getSeconds(),
             new IntegerObject(self::MILLISECONDS) /** @phpstan-ignore possiblyImpure.new */
         );
 
         // Convert the microseconds into milliseconds; the scale is zero because we need to discard the fractional part.
+		// 将微秒转换为毫秒；这个比例是零，因为我们要丢掉小数部分。
         $usec = $this->calculator->divide(
             RoundingMode::DOWN, // Always round down to stay in the previous millisecond.
             0,

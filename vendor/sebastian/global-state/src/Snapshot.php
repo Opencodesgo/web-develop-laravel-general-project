@@ -212,6 +212,7 @@ class Snapshot
 
     /**
      * Creates a snapshot user-defined constants.
+	 * 创建一个快照用户定义的常量
      */
     private function snapshotConstants(): void
     {
@@ -224,6 +225,7 @@ class Snapshot
 
     /**
      * Creates a snapshot user-defined functions.
+	 * 创建一个快照用户定义函数
      */
     private function snapshotFunctions(): void
     {
@@ -234,6 +236,7 @@ class Snapshot
 
     /**
      * Creates a snapshot user-defined classes.
+	 * 创建一个快照用户定义的类
      */
     private function snapshotClasses(): void
     {
@@ -252,6 +255,7 @@ class Snapshot
 
     /**
      * Creates a snapshot user-defined interfaces.
+	 * 创建一个快照用户定义的接口
      */
     private function snapshotInterfaces(): void
     {
@@ -270,6 +274,7 @@ class Snapshot
 
     /**
      * Creates a snapshot of all global and super-global variables.
+	 * 创建全局和超全局变量的快照
      */
     private function snapshotGlobals(): void
     {
@@ -292,6 +297,7 @@ class Snapshot
 
     /**
      * Creates a snapshot a super-global variable array.
+	 * 创建一个超级全局变量数组的快照
      */
     private function snapshotSuperGlobalArray(string $superGlobalArray): void
     {
@@ -307,6 +313,7 @@ class Snapshot
 
     /**
      * Creates a snapshot of all static attributes in user-defined classes.
+	 * 在用户定义的类中创建所有静态属性的快照
      */
     private function snapshotStaticAttributes(): void
     {
@@ -347,6 +354,7 @@ class Snapshot
 
     /**
      * Returns a list of all super-global variable arrays.
+	 * 返回所有超级全局变量数组的列表
      */
     private function setupSuperGlobalArrays(): void
     {

@@ -35,6 +35,7 @@ use Symfony\Component\VarExporter\LazyObjectInterface;
  * The ClassLoader will wrap all registered autoloaders
  * and will throw an exception if a file is found but does
  * not declare the class.
+ * ClassLoader 将包装所有已注册的自动加载器，并在找到文件但该文件未声明该类时抛出异常。
  *
  * It can also patch classes to turn docblocks into actual return types.
  * This behavior is controlled by the SYMFONY_PATCH_TYPE_DECLARATIONS env var,
@@ -182,6 +183,7 @@ class DebugClassLoader
 
     /**
      * Wraps all autoloaders.
+	 * 包装所有自动加载器
      */
     public static function enable(): void
     {
@@ -208,6 +210,7 @@ class DebugClassLoader
 
     /**
      * Disables the wrapping.
+	 * 禁用包装
      */
     public static function disable(): void
     {
@@ -285,6 +288,7 @@ class DebugClassLoader
 
     /**
      * Loads the given class or interface.
+	 * 加载给定的类或接口
      *
      * @throws \RuntimeException
      */
@@ -376,6 +380,7 @@ class DebugClassLoader
         $className = str_contains($class, "@anonymous\0") ? (get_parent_class($class) ?: key(class_implements($class)) ?: 'class').'@anonymous' : $class;
 
         // Don't trigger deprecations for classes in the same vendor
+		// 不要触发对同一供应商的类的弃用
         if ($class !== $className) {
             $vendor = preg_match('/^namespace ([^;\\\\\s]++)[;\\\\]/m', @file_get_contents($refl->getFileName()), $vendor) ? $vendor[1].'\\' : '';
             $vendorLen = \strlen($vendor);
@@ -391,6 +396,7 @@ class DebugClassLoader
         $classIsTemplate = false;
 
         // Detect annotations on the class
+		// 在类中检测注释
         if ($doc = $this->parsePhpDoc($refl)) {
             $classIsTemplate = isset($doc['template']) || isset($doc['template-covariant']);
 
@@ -425,6 +431,7 @@ class DebugClassLoader
         }
 
         // Detect if the parent is annotated
+		// 检测父节点是否被注释
         foreach ($parentAndOwnInterfaces + class_uses($class, false) as $use) {
             if (!isset(self::$checkedClasses[$use])) {
                 $this->checkClass($use);
@@ -537,6 +544,7 @@ class DebugClassLoader
             }
 
             // To read method annotations
+			// 阅读方法注释
             $doc = $this->parsePhpDoc($method);
 
             if (($classIsTemplate || isset($doc['template']) || isset($doc['template-covariant'])) && $method->hasReturnType()) {
@@ -919,7 +927,7 @@ class DebugClassLoader
 
         // We could resolve "use" statements to return the FQDN
         // but this would be too expensive for a runtime checker
-
+		// 我们可以解析“use”语句以返回完全限定域名（FQDN），但这对运行时检查器来说开销太大。
         if (!str_ends_with($type, '[]')) {
             return $type;
         }

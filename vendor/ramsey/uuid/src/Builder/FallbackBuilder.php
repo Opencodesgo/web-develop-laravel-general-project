@@ -24,7 +24,7 @@ use Ramsey\Uuid\UuidInterface;
 
 /**
  * FallbackBuilder builds a UUID by stepping through a list of UUID builders until a UUID can be constructed without exceptions
- * FallbackBuilder 通过逐步遍历UUID构建器列表来构建UUID，直到可以无异常地构建UUID为止
+ * FallbackBuilder 通过逐步遍历UUID构建器列表来构建UUID，直到可以无异常地构建UUID为止。
  *
  * @immutable
  */

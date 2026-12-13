@@ -64,6 +64,7 @@ class ComparisonFailure extends RuntimeException
     /**
      * Optional message which is placed in front of the first line
      * returned by toString().
+	 * 可选的消息,它被放置在第一行的前面,由toString()返回。
      *
      * @var string
      */
@@ -71,6 +72,7 @@ class ComparisonFailure extends RuntimeException
 
     /**
      * Initialises with the expected value and the actual value.
+	 * 初始化预期值和实际值
      *
      * @param mixed  $expected         expected value retrieved
      * @param mixed  $actual           actual value retrieved

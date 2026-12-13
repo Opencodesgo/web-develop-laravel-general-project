@@ -19,6 +19,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 /**
  * An output pager is much the same as a regular OutputInterface, but allows
  * the stream to be flushed to a pager periodically.
+ * 输出分页器与普通 OutputInterface 基本相同，但会定期将数据流刷新到分页器中。
  */
 interface OutputPager extends OutputInterface
 {

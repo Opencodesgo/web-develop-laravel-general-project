@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，标量，Int_
+ */
+
 namespace PhpParser\Node\Scalar;
 
 use PhpParser\Error;

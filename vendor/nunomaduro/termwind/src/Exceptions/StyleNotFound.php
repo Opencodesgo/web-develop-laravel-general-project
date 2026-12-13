@@ -1,6 +1,6 @@
 <?php
 /**
- * Termwind，异常，风格未找到
+ * Termwind，异常，样式未找到
  */
 
 declare(strict_types=1);

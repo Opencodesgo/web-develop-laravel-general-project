@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Unset_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -10,6 +14,7 @@ class Unset_ extends Node\Stmt {
 
     /**
      * Constructs an unset node.
+	 * 构造未设置节点
      *
      * @param Node\Expr[] $vars Variables to unset
      * @param array<string, mixed> $attributes Additional attributes

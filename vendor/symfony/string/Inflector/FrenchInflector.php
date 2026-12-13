@@ -16,7 +16,7 @@ namespace Symfony\Component\String\Inflector;
 
 /**
  * French inflector.
- * French 偏转器
+ * French 偏转器。
  *
  * This class does only inflect nouns; not adjectives nor composed words like "soixante-dix".
  */
@@ -24,6 +24,7 @@ final class FrenchInflector implements InflectorInterface
 {
     /**
      * A list of all rules for pluralise.
+	 * 所有复数规则的列表
      *
      * @see https://la-conjugaison.nouvelobs.com/regles/grammaire/le-pluriel-des-noms-121.php
      */
@@ -70,6 +71,7 @@ final class FrenchInflector implements InflectorInterface
 
     /**
      * A list of all rules for singularize.
+	 * 所有奇异规则的列表
      */
     private const SINGULARIZE_REGEXP = [
         // First entry: regexp
@@ -111,6 +113,7 @@ final class FrenchInflector implements InflectorInterface
     /**
      * A list of words which should not be inflected.
      * This list is only used by singularize.
+	 * 不应进行屈折变化的单词列表。此列表仅由 singularize 使用。
      */
     private const UNINFLECTED = '/^(abcès|accès|abus|albatros|anchois|anglais|autobus|bois|brebis|carquois|cas|chas|colis|concours|corps|cours|cyprès|décès|devis|discours|dos|embarras|engrais|entrelacs|excès|fils|fois|gâchis|gars|glas|héros|intrus|jars|jus|kermès|lacis|legs|lilas|marais|mars|matelas|mépris|mets|mois|mors|obus|os|palais|paradis|parcours|pardessus|pays|plusieurs|poids|pois|pouls|printemps|processus|progrès|puits|pus|rabais|radis|recors|recours|refus|relais|remords|remous|rictus|rhinocéros|repas|rubis|sans|sas|secours|sens|souris|succès|talus|tapis|tas|taudis|temps|tiers|univers|velours|verglas|vernis|virus)$/i';
 

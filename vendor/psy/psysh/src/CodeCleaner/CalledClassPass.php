@@ -26,7 +26,7 @@ use Psy\Exception\ErrorException;
 /**
  * The called class pass throws warnings for get_class() and get_called_class()
  * outside a class context.
- * 被调用的类传递会抛出get_class（）和get_called_class（）的警告
+ * 被调用的类传递会抛出get_class（）和get_called_class（）的警告。
  */
 class CalledClassPass extends CodeCleanerPass
 {
@@ -57,6 +57,7 @@ class CalledClassPass extends CodeCleanerPass
         } elseif ($node instanceof FuncCall && !$this->inClass) {
             // We'll give any args at all (besides null) a pass.
             // Technically we should be checking whether the args are objects, but this will do for now.
+			// 我们将给任何args(除了空)通行证。从技术上讲,我们应该检查args是否是对象,但这将会为现在所做。
             //
             // @todo switch this to actually validate args when we get context-aware code cleaner passes.
             if (!empty($node->args) && !$this->isNull($node->args[0])) {

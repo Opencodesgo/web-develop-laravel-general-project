@@ -118,6 +118,7 @@ class Name extends NodeAbstract {
     /**
      * Returns a string representation of the name itself, without taking the name type into
      * account (e.g., not including a leading backslash for fully qualified names).
+	 * 返回名称本身的字符串表示形式，不考虑名称类型（例如，对于完全限定名称，不包含前导反斜杠）。
      *
      * @psalm-return non-empty-string
      * @return string String representation
@@ -129,6 +130,7 @@ class Name extends NodeAbstract {
     /**
      * Returns a string representation of the name as it would occur in code (e.g., including
      * leading backslash for fully qualified names.
+	 * 返回名称的字符串表示形式，该表示形式与代码中出现的方式一致（例如，完全限定名包含前导反斜杠）。
      *
      * @psalm-return non-empty-string
      * @return string String representation
@@ -140,6 +142,7 @@ class Name extends NodeAbstract {
     /**
      * Returns lowercased string representation of the name, without taking the name type into
      * account (e.g., no leading backslash for fully qualified names).
+	 * 返回名称的字符串表示形式，不考虑名称类型（例如，完全限定名称中不包含前导反斜杠）。
      *
      * @psalm-return non-empty-string&lowercase-string
      * @return string Lowercased string representation
@@ -150,7 +153,7 @@ class Name extends NodeAbstract {
 
     /**
      * Checks whether the identifier is a special class name (self, parent or static).
-	 * 检查标识符是否是一个特殊的类名（self、parent或static）
+	 * 检查标识符是否是一个特殊的类名（self、parent或static）。
      *
      * @return bool Whether identifier is a special class name
      */
@@ -161,6 +164,7 @@ class Name extends NodeAbstract {
     /**
      * Returns a string representation of the name by imploding the namespace parts with the
      * namespace separator.
+	 * 通过使用命名空间分隔符将命名空间部分连接起来，返回名称的字符串表示形式。
      *
      * @psalm-return non-empty-string
      * @return string String representation
@@ -171,13 +175,15 @@ class Name extends NodeAbstract {
 
     /**
      * Gets a slice of a name (similar to array_slice).
-	 * 获取名称的切片（类似于array_slice）
+	 * 获取名称的切片（类似于array_slice）。
      *
      * This method returns a new instance of the same type as the original and with the same
      * attributes.
+	 * 此方法返回一个与原始对象类型相同且属性相同的全新实例。
      *
      * If the slice is empty, null is returned. The null value will be correctly handled in
      * concatenations using concat().
+	 * 如果切片为空，则返回 null。在使用 concat() 进行拼接时，null 值将被正确处理。
      *
      * Offset and length have the same meaning as in array_slice().
      *
@@ -226,6 +232,7 @@ class Name extends NodeAbstract {
      *
      * The type of the generated instance depends on which class this method is called on, for
      * example Name\FullyQualified::concat() will yield a Name\FullyQualified instance.
+	 * 生成的实例类型取决于该方法被调用时所作用的类，例如 Name\FullyQualified::concat() 将返回一个 Name\FullyQualified 实例。
      *
      * If one of the arguments is null, a new instance of the other name will be returned. If both
      * arguments are null, null will be returned. As such, writing
@@ -257,6 +264,7 @@ class Name extends NodeAbstract {
     /**
      * Prepares a (string, array or Name node) name for use in name changing methods by converting
      * it to a string.
+	 * 将（字符串、数组或名称节点）转换为字符串，以便在重命名方法中使用。
      *
      * @param string|string[]|self $name Name to prepare
      *

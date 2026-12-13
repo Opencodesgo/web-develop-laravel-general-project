@@ -31,6 +31,7 @@ class ProcessHelper extends Helper
 {
     /**
      * Runs an external process.
+	 * 运行外部进程
      *
      * @param array|Process $cmd      An instance of Process or an array of the command and arguments
      * @param callable|null $callback A PHP callback to run whenever there is some

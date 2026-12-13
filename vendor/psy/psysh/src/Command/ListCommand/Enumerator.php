@@ -72,6 +72,7 @@ abstract class Enumerator
 	 * 列举具有给定输入选项和目标的特定项。
      *
      * Implementing classes should return an array of arrays:
+	 * 实现类应该返回一个数组的数组：
      *
      *     [
      *         'Constants' => [
@@ -104,6 +105,7 @@ abstract class Enumerator
     protected function presentSignature($target)
     {
         // This might get weird if the signature is actually for a reflector. Hrm.
+		// 如果信号实际上是反射器的，这可能会很奇怪。
         if (!$target instanceof \Reflector) {
             $target = Mirror::get($target);
         }

@@ -19,6 +19,7 @@ namespace Psy\TabCompletion\Matcher;
  * 一个变量名选项卡完成匹配器。
  *
  * This matcher provides completion for variable names in the current Context.
+ * 这个匹配器为当前上下文中的变量名提供补全功能。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */

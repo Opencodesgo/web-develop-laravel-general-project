@@ -1,6 +1,6 @@
 <?php
 /**
- * Egulias，EmailValidator，电子邮件解析器
+ * Egulias，EmailValidator，警告，电子邮件解析器
  */
 
 namespace Egulias\EmailValidator;

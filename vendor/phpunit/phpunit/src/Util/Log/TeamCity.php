@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，日志，TeamCity
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -68,6 +73,7 @@ final class TeamCity extends DefaultResultPrinter
 
     /**
      * An error occurred.
+	 * 发生错误
      */
     public function addError(Test $test, Throwable $t, float $time): void
     {
@@ -84,6 +90,7 @@ final class TeamCity extends DefaultResultPrinter
 
     /**
      * A warning occurred.
+	 * 发生了警告
      */
     public function addWarning(Test $test, Warning $e, float $time): void
     {
@@ -131,6 +138,7 @@ final class TeamCity extends DefaultResultPrinter
 
     /**
      * Incomplete test.
+	 * 不完整的测试
      */
     public function addIncompleteTest(Test $test, Throwable $t, float $time): void
     {
@@ -139,6 +147,7 @@ final class TeamCity extends DefaultResultPrinter
 
     /**
      * Risky test.
+	 * 风险测试
      */
     public function addRiskyTest(Test $test, Throwable $t, float $time): void
     {
@@ -147,6 +156,7 @@ final class TeamCity extends DefaultResultPrinter
 
     /**
      * Skipped test.
+	 * 跳过测试
      */
     public function addSkippedTest(Test $test, Throwable $t, float $time): void
     {
@@ -176,6 +186,7 @@ final class TeamCity extends DefaultResultPrinter
 
     /**
      * A testsuite started.
+	 * testsuite开始
      */
     public function startTestSuite(TestSuite $suite): void
     {
@@ -220,6 +231,7 @@ final class TeamCity extends DefaultResultPrinter
 
     /**
      * A testsuite ended.
+	 * 测试套件结束
      */
     public function endTestSuite(TestSuite $suite): void
     {

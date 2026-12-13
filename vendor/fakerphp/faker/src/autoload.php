@@ -1,7 +1,4 @@
 <?php
-/**
- * Faker，自动加载
- */
 
 /**
  * Simple autoloader that follow the PHP Standards Recommendation #0 (PSR-0)

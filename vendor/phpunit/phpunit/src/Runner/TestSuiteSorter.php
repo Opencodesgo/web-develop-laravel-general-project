@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Runner，测试套件分类器
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -58,6 +63,7 @@ final class TestSuiteSorter
 
     /**
      * Order tests by @size annotation 'small', 'medium', 'large'.
+	 * 按@size注释“小”、“中”、“big”排序测试。
      *
      * @var int
      */
@@ -65,6 +71,7 @@ final class TestSuiteSorter
 
     /**
      * List of sorting weights for all test result codes. A higher number gives higher priority.
+	 * 所有测试结果代码的排序权重列表。号码越高优先级越高。
      */
     private const DEFECT_SORT_WEIGHT = [
         BaseTestRunner::STATUS_ERROR      => 6,
@@ -281,6 +288,7 @@ final class TestSuiteSorter
 
     /**
      * Comparator callback function to sort tests for "reach failure as fast as possible".
+	 * 比较器回调函数用于对“尽可能快地到达故障”的测试进行排序。
      *
      * 1. sort tests by defect weight defined in self::DEFECT_SORT_WEIGHT
      * 2. when tests are equally defective, sort the fastest to the front
@@ -312,6 +320,7 @@ final class TestSuiteSorter
 
     /**
      * Compares test duration for sorting tests by duration ascending.
+	 * 比较器回调函数用于对“尽可能快地到达故障”的测试进行排序。
      *
      * @throws InvalidArgumentException
      */
@@ -326,6 +335,7 @@ final class TestSuiteSorter
 
     /**
      * Compares test size for sorting tests small->medium->large->unknown.
+	 * 比较测试大小测试小- >中- >大- >未知。
      */
     private function cmpSize(Test $a, Test $b): int
     {
@@ -343,6 +353,7 @@ final class TestSuiteSorter
      * Reorder Tests within a TestCase in such a way as to resolve as many dependencies as possible.
      * The algorithm will leave the tests in original running order when it can.
      * For more details see the documentation for test dependencies.
+	 * 按尽可能多的依赖关系重新排列测试用例中的测试。算法会在可能的情况下保持测试的原始执行顺序。更多详细信息请参见测试依赖关系的文档。
      *
      * Short description of algorithm:
      * 1. Pick the next Test from remaining tests to be checked for dependencies.

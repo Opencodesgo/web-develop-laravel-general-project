@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，测试用例
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -360,6 +365,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
     /**
      * Returns a matcher that matches when the method is executed
      * zero or more times.
+	 * 返回一个匹配器，当方法被执行零次或多次时会匹配。
      */
     public static function any(): AnyInvokedCountMatcher
     {
@@ -368,6 +374,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a matcher that matches when the method is never executed.
+	 * 返回一个匹配器，该匹配器在该方法从未执行时匹配。
      */
     public static function never(): InvokedCountMatcher
     {
@@ -377,6 +384,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
     /**
      * Returns a matcher that matches when the method is executed
      * at least N times.
+	 * 返回一个匹配器，当方法被执行至少 N 次时会匹配。
      */
     public static function atLeast(int $requiredInvocations): InvokedAtLeastCountMatcher
     {
@@ -387,6 +395,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a matcher that matches when the method is executed at least once.
+	 * 返回一个matcher,当该方法至少执行一次时匹配。
      */
     public static function atLeastOnce(): InvokedAtLeastOnceMatcher
     {
@@ -395,6 +404,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a matcher that matches when the method is executed exactly once.
+	 * 返回一个匹配方法只执行一次的匹配器
      */
     public static function once(): InvokedCountMatcher
     {
@@ -404,6 +414,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
     /**
      * Returns a matcher that matches when the method is executed
      * exactly $count times.
+	 * 返回一个匹配器，当方法被执行恰好 $count 次时会匹配。
      */
     public static function exactly(int $count): InvokedCountMatcher
     {
@@ -413,6 +424,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
     /**
      * Returns a matcher that matches when the method is executed
      * at most N times.
+	 * 返回一个匹配器，当方法被执行最多 N 次时会匹配。
      */
     public static function atMost(int $allowedInvocations): InvokedAtMostCountMatcher
     {
@@ -422,6 +434,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
     /**
      * Returns a matcher that matches when the method is executed
      * at the given index.
+	 * 返回一个匹配器，当方法在指定索引处执行时会匹配。
      *
      * @deprecated https://github.com/sebastianbergmann/phpunit/issues/4297
      *
@@ -468,6 +481,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns the current object.
+	 * 返回当前对象。
      *
      * This method is useful when mocking a fluent interface.
      */
@@ -503,6 +517,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * This method is called before the first test of this test class is run.
+	 * 在运行此测试类的第一个测试之前调用此方法
      */
     public static function setUpBeforeClass(): void
     {
@@ -510,6 +525,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * This method is called after the last test of this test class is run.
+	 * 此方法在运行此测试类的最后一个测试后调用
      */
     public static function tearDownAfterClass(): void
     {
@@ -517,6 +533,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * This method is called before each test.
+	 * 在每次测试之前调用该方法
      */
     protected function setUp(): void
     {
@@ -524,6 +541,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Performs assertions shared by all tests of a test case.
+	 * 执行由测试用例的所有测试共享的断言。
      *
      * This method is called between setUp() and test.
      */
@@ -533,6 +551,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Performs assertions shared by all tests of a test case.
+	 * 执行由测试用例的所有测试共享的断言
      *
      * This method is called between test and tearDown().
      */
@@ -542,6 +561,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * This method is called after each test.
+	 * 此方法在每次测试后调用
      */
     protected function tearDown(): void
     {
@@ -549,6 +569,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a string representation of the test case.
+	 * 返回测试用例的字符串表示
      *
      * @throws Exception
      * @throws InvalidArgumentException
@@ -652,6 +673,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
      * Sets up an expectation for an exception to be raised by the code under test.
      * Information for expected exception class, expected exception message, and
      * expected exception code are retrieved from a given Exception object.
+	 * 为被测试代码设置一个异常抛出的预期。从给定的 Exception 对象中获取预期异常类、预期异常消息和预期异常代码的信息。
      */
     public function expectExceptionObject(\Exception $exception): void
     {
@@ -810,6 +832,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
     /**
      * Runs the test case and collects the results in a TestResult object.
      * If no TestResult object is passed a new one will be created.
+	 * 运行测试用例并将结果收集到一个 TestResult 对象中。如果未传入 TestResult 对象，则会创建一个新的对象。
      *
      * @throws \SebastianBergmann\CodeCoverage\InvalidArgumentException
      * @throws CodeCoverageException
@@ -980,6 +1003,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a builder object to create mock objects using a fluent interface.
+	 * 返回一个生成器对象，以使用流畅接口创建模拟对象。
      *
      * @psalm-template RealInstanceType of object
      *
@@ -1043,6 +1067,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns the size of the test.
+	 * 返回测试的大小
      *
      * @throws InvalidArgumentException
      *
@@ -1263,6 +1288,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
         // Tear down the fixture. An exception raised in tearDown() will be
         // caught and passed on when no exception was raised before.
+		// 拆卸设备。在 tearDown() 中抛出的异常将在之前未抛出异常的情况下被捕获并传递。
         try {
             if ($hasMetRequirements) {
                 foreach ($hookMethods['after'] as $method) {
@@ -1303,6 +1329,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
         libxml_clear_errors();
 
         // Perform assertion on output.
+		// 对输出执行断言
         if (!isset($e)) {
             try {
                 if ($this->outputExpectedRegex !== null) {
@@ -1537,6 +1564,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Gets the data set of a TestCase.
+	 * 获取TestCase的数据集
      *
      * @internal This method is not covered by the backward compatibility promise for PHPUnit
      */
@@ -1570,6 +1598,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns the normalized test name as class::method.
+	 * 将规范化测试名称返回为类::方法。
      *
      * @return list<ExecutionOrderDependency>
      */
@@ -1580,6 +1609,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a list of normalized dependency names, class::method.
+	 * 返回一列规范化依赖项名称,类::方法。
      *
      * This list can differ from the raw dependencies as the resolver has
      * no need for the [!][shallow]clone prefix that is filtered out
@@ -1594,6 +1624,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Override to run the test and assert its state.
+	 * 重写运行测试并维护它的状态
      *
      * @throws \SebastianBergmann\ObjectEnumerator\InvalidArgumentException
      * @throws AssertionFailedError
@@ -1712,6 +1743,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
      * This method is a wrapper for the ini_set() function that automatically
      * resets the modified php.ini setting to its original value after the
      * test is run.
+	 * 该方法是用于自动重新设置修改后的php的ini_set()函数的包装器。在测试运行后,ini设置为其原始值。
      *
      * @throws Exception
      */
@@ -1735,6 +1767,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
     /**
      * This method is a wrapper for the setlocale() function that automatically
      * resets the locale to its original value after the test is run.
+	 * 该方法是setlocale()函数的包装器,该函数在测试运行后自动重新设置locale以其原始值。
      *
      * @throws Exception
      */
@@ -1769,6 +1802,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Makes configurable stub for the specified class.
+	 * 为指定类创建可配置存根
      *
      * @psalm-template RealInstanceType of object
      *
@@ -1783,6 +1817,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a mock object for the specified class.
+	 * 返回指定类的模拟对象
      *
      * @psalm-template RealInstanceType of object
      *
@@ -1797,6 +1832,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a configured mock object for the specified class.
+	 * 返回指定类的配置模拟对象
      *
      * @psalm-template RealInstanceType of object
      *
@@ -1817,6 +1853,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a partial mock object for the specified class.
+	 * 返回指定类的部分模拟对象
      *
      * @param string[] $methods
      *
@@ -1869,6 +1906,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a test proxy for the specified class.
+	 * 返回指定类的测试代理
      *
      * @psalm-template RealInstanceType of object
      *
@@ -1886,6 +1924,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Mocks the specified class and returns the name of the mocked class.
+	 * 嘲笑指定的类并返回受嘲笑类的名称
      *
      * @param null|array $methods $methods
      *
@@ -1921,6 +1960,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
      * Returns a mock object for the specified abstract class with all abstract
      * methods of the class mocked. Concrete methods are not mocked by default.
      * To mock concrete methods, use the 7th parameter ($mockedMethods).
+	 * 用类的所有抽象方法将一个模拟对象返回指定的抽象类。具体的方法在默认情况下不会被嘲笑。为了模拟混凝土方法,使用第7参数($ mockedmethod)。
      *
      * @psalm-template RealInstanceType of object
      *
@@ -1950,6 +1990,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns a mock object based on the given WSDL file.
+	 * 根据给定的WSDL文件返回模拟对象
      *
      * @psalm-template RealInstanceType of object
      *
@@ -1996,6 +2037,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
      * Returns a mock object for the specified trait with all abstract methods
      * of the trait mocked. Concrete methods to mock can be specified with the
      * `$mockedMethods` parameter.
+	 * 用所有抽象的方法来返回一个模拟对象。可以用“$ mockedmethod”参数来指定模拟的具体方法。
      *
      * @psalm-param trait-string $traitName
      */
@@ -2021,6 +2063,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Returns an object for the specified trait.
+	 * 返回指定特性的对象
      *
      * @psalm-param trait-string $traitName
      */
@@ -2063,6 +2106,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Creates a default TestResult object.
+	 * 创建一个默认的TestResult对象
      *
      * @internal This method is not covered by the backward compatibility promise for PHPUnit
      */
@@ -2073,6 +2117,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * This method is called when a test method did not execute successfully.
+	 * 当测试方法没有成功执行时,调用该方法。
      *
      * @throws Throwable
      */
@@ -2281,6 +2326,7 @@ abstract class TestCase extends Assert implements Reorderable, SelfDescribing, T
 
     /**
      * Get the mock object generator, creating it if it doesn't exist.
+	 * 获取模拟对象生成器,如果它不存在,就创建它。
      */
     private function getMockObjectGenerator(): MockGenerator
     {

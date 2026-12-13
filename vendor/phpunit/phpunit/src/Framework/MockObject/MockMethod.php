@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，模拟对象，模拟方法
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -265,6 +270,7 @@ final class MockMethod
 
     /**
      * Returns the parameters of a function or method.
+	 * 返回函数或方法的参数
      *
      * @throws RuntimeException
      */
@@ -311,6 +317,7 @@ final class MockMethod
 
     /**
      * Returns the parameters of a function or method.
+	 * 返回函数或方法的参数
      *
      * @throws ReflectionException
      */

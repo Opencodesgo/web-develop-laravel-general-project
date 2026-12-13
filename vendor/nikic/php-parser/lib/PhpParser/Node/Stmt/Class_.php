@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Class_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Modifiers;
@@ -33,6 +37,7 @@ class Class_ extends ClassLike {
 
     /**
      * Constructs a class node.
+	 * 构造一个类节点
      *
      * @param string|Node\Identifier|null $name Name
      * @param array{
@@ -65,6 +70,7 @@ class Class_ extends ClassLike {
 
     /**
      * Whether the class is explicitly abstract.
+	 * 这个类是否显式抽象
      */
     public function isAbstract(): bool {
         return (bool) ($this->flags & Modifiers::ABSTRACT);
@@ -72,6 +78,7 @@ class Class_ extends ClassLike {
 
     /**
      * Whether the class is final.
+	 * 这门课是否结束
      */
     public function isFinal(): bool {
         return (bool) ($this->flags & Modifiers::FINAL);
@@ -83,6 +90,7 @@ class Class_ extends ClassLike {
 
     /**
      * Whether the class is anonymous.
+	 * 类是否是匿名的
      */
     public function isAnonymous(): bool {
         return null === $this->name;

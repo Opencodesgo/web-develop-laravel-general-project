@@ -53,6 +53,7 @@ class StrictTypesPass extends CodeCleanerPass
      *
      * Otherwise, apply remembered strict types declaration to to the code until
      * a new declaration is encountered.
+	 * 否则,在遇到新的声明之前,将记住的严格类型声明应用于代码。
      *
      * @throws FatalErrorException if an invalid `strict_types` declaration is found
      *

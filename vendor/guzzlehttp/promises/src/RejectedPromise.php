@@ -13,7 +13,7 @@ namespace GuzzleHttp\Promise;
  *
  * Thenning off of this promise will invoke the onRejected callback
  * immediately and ignore other callbacks.
- * 这个承诺的打开将立即调用on排斥回调,忽略其他回调。
+ * 取消此承诺将立即调用 onRejected 回调，并忽略其他回调。
  *
  * @final
  */
@@ -40,7 +40,7 @@ class RejectedPromise implements PromiseInterface
         ?callable $onRejected = null
     ): PromiseInterface {
         // If there's no onRejected callback then just return self.
-		// 如果没有一个被拒绝的回调,那就返回self。
+		// 如果没有onRejected回调那么就返回self
         if (!$onRejected) {
             return $this;
         }
@@ -52,10 +52,11 @@ class RejectedPromise implements PromiseInterface
             if (Is::pending($p)) {
                 try {
                     // Return a resolved promise if onRejected does not throw.
-					// 如果拒绝,就归还一个被解决的承诺
+					// 如果拒绝,就归还一个被解决的承诺。
                     $p->resolve($onRejected($reason));
                 } catch (\Throwable $e) {
                     // onRejected threw, so return a rejected promise.
+					// 被拒绝的投掷,所以返回一个被拒绝的承诺。
                     $p->reject($e);
                 }
             }

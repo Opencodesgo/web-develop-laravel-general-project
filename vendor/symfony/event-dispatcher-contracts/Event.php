@@ -49,6 +49,7 @@ class Event implements StoppableEventInterface
      * If multiple event listeners are connected to the same event, no
      * further event listener will be triggered once any trigger calls
      * stopPropagation().
+	 * 如果多个事件监听器都关联到同一个事件，那么一旦任意触发器调用 stopPropagation()，后续的事件监听器将不再被触发。
      */
     public function stopPropagation(): void
     {

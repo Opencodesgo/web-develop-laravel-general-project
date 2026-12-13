@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，代码清理，标签上下文信息
+ * Psy，代码清理，标签上下文通过
  */
 
 /*
@@ -63,6 +63,7 @@ class LabelContextPass extends CodeCleanerPass
         }
 
         // node is inside function context
+		// 节点是内部函数上下文
         if ($this->functionDepth !== 0) {
             return;
         }

@@ -22,7 +22,7 @@ use RandomLib\Generator;
 
 /**
  * RandomLibAdapter generates strings of random binary data using the paragonie/random-lib library
- * RandomLibAdapter 使用paragonie/random-lib库生成随机二进制数据字符串
+ * RandomLibAdapter 使用paragonie/random-lib库生成随机二进制数据字符串。
  *
  * @deprecated This class will be removed in 5.0.0. Use the default RandomBytesGenerator or implement your own generator
  *     that implements RandomGeneratorInterface.
@@ -35,10 +35,11 @@ class RandomLibAdapter implements RandomGeneratorInterface
 
     /**
      * Constructs a RandomLibAdapter
-	 * 构造一个RandomLibAdapter
+	 * 构造一个RandomLibAdapter。
      *
      * By default, if no Generator is passed in, this creates a high-strength generator to use when generating random
      * binary data.
+	 * 默认情况下，如果未传入 Generator，则会创建一个高强度生成器，用于生成随机二进制数据。
      *
      * @param Generator | null $generator The generator to use when generating binary data
      */

@@ -36,9 +36,11 @@ use const STR_PAD_LEFT;
 
 /**
  * UnixTimeGenerator generates bytes, combining a 48-bit timestamp in milliseconds since the Unix Epoch with 80 random bits
+ * UnixTimeGenerator生成字节，将从Unix纪元开始的48位时间戳（以毫秒为单位）与80个随机位相结合。
  *
  * Code and concepts within this class are borrowed from the symfony/uid package and are used under the terms of the MIT
  * license distributed with symfony/uid.
+ * 本类中的代码和概念借鉴自 symfony/uid 包，并依据随 symfony/uid 一起分发的 MIT 许可证使用。
  *
  * symfony/uid is copyright (c) Fabien Potencier.
  *

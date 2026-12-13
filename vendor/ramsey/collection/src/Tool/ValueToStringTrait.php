@@ -30,7 +30,7 @@ use function is_scalar;
 
 /**
  * Provides functionality to express a value as string
- * 提供将值表示为字符串的功能
+ * 提供将值表示为字符串的功能。
  */
 trait ValueToStringTrait
 {

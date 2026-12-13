@@ -201,6 +201,7 @@ class Application implements ResetInterface
         } finally {
             // if the exception handler changed, keep it
             // otherwise, unregister $renderException
+			// 如果异常处理程序发生了更改，请保留它；否则，取消注册 $renderException。
             if (!$phpHandler) {
                 if (set_exception_handler($renderException) === $renderException) {
                     restore_exception_handler();
@@ -270,6 +271,7 @@ class Application implements ResetInterface
         try {
             $this->runningCommand = null;
             // the command name MUST be the first element of the input
+			// 命令名必须是输入的第一个元素
             $command = $this->find($name);
         } catch (\Throwable $e) {
             if (($e instanceof CommandNotFoundException && !$e instanceof NamespaceNotFoundException) && 1 === \count($alternatives = $e->getAlternatives()) && $input->isInteractive()) {
@@ -396,6 +398,7 @@ class Application implements ResetInterface
         ) {
             foreach ($this->all() as $name => $command) {
                 // skip hidden commands and aliased commands as they already get added below
+				// 跳过隐藏命令和别名命令，因为它们已经在下面添加了。
                 if ($command->isHidden() || $command->getName() !== $name) {
                     continue;
                 }
@@ -546,6 +549,7 @@ class Application implements ResetInterface
 	 * 添加命令对象数组。
      *
      * If a Command is not enabled it will not be added.
+	 * 如果命令未启用，则不会添加该命令。
      *
      * @param Command[] $commands An array of commands
      *
@@ -564,6 +568,7 @@ class Application implements ResetInterface
      *
      * If a command with the same name already exists, it will be overridden.
      * If the command is not enabled it will not be added.
+	 * 如果已存在同名命令，则会被覆盖。如果该命令未启用，则不会添加。
      *
      * @return Command|null
      */
@@ -581,6 +586,7 @@ class Application implements ResetInterface
 
         if (!$command instanceof LazyCommand) {
             // Will throw if the command is not correctly initialized.
+			// 如果命令未正确初始化，将抛出。
             $command->getDefinition();
         }
 
@@ -614,6 +620,7 @@ class Application implements ResetInterface
         }
 
         // When the command has a different name than the one used at the command loader level
+		// 当命令的名称与命令加载器级别使用的名称不同时
         if (!isset($this->commands[$name])) {
             throw new CommandNotFoundException(\sprintf('The "%s" command cannot be found because it is registered under multiple names. Make sure you don\'t set a different name via constructor or "setName()".', $name));
         }
@@ -743,9 +750,11 @@ class Application implements ResetInterface
         }
 
         // if no commands matched or we just matched namespaces
+		// 如果没有匹配的命令，或者只匹配了名称空间。
         if (empty($commands) || \count(preg_grep('{^'.$expr.'$}i', $commands)) < 1) {
             if (false !== $pos = strrpos($name, ':')) {
                 // check if a namespace exists and contains commands
+				// 检查命名空间是否存在并包含命令
                 $this->findNamespace(substr($name, 0, $pos));
             }
 
@@ -753,6 +762,7 @@ class Application implements ResetInterface
 
             if ($alternatives = $this->findAlternatives($name, $allCommands)) {
                 // remove hidden commands
+				// 删除隐藏命令
                 $alternatives = array_filter($alternatives, fn ($name) => !$this->get($name)->isHidden());
 
                 if (1 == \count($alternatives)) {
@@ -767,6 +777,7 @@ class Application implements ResetInterface
         }
 
         // filter out aliases for commands which are already on the list
+		// 过滤掉列表中已经存在的命令的别名
         if (\count($commands) > 1) {
             $commandList = $this->commandLoader ? array_merge(array_flip($this->commandLoader->getNames()), $this->commands) : $this->commands;
             $commands = array_unique(array_filter($commands, function ($nameOrAlias) use (&$commandList, $commands, &$aliases) {
@@ -819,9 +830,10 @@ class Application implements ResetInterface
 
     /**
      * Gets the commands (registered in the given namespace if provided).
-	 * 获取命令（如果提供，则在给定的名称空间中注册）
+	 * 获取命令（如果提供，则在给定的名称空间中注册）。
      *
      * The array keys are the full names and the values the command instances.
+	 * 数组键是命令实例的全名和值。
      *
      * @return Command[]
      */
@@ -941,6 +953,7 @@ class Application implements ResetInterface
                 $output->writeln('<comment>Exception trace:</comment>', OutputInterface::VERBOSITY_QUIET);
 
                 // exception related properties
+				// 异常相关属性
                 $trace = $e->getTrace();
 
                 array_unshift($trace, [
@@ -1030,10 +1043,11 @@ class Application implements ResetInterface
 
     /**
      * Runs the current command.
-	 * 执行当前命令
+	 * 执行当前命令。
      *
      * If an event dispatcher has been attached to the application,
      * events are also dispatched during the life-cycle of the command.
+	 * 如果已为应用程序附加事件调度器，则在命令的生命周期内也会分发事件。
      *
      * @return int 0 if everything went fine, or an error code
      */
@@ -1061,6 +1075,7 @@ class Application implements ResetInterface
 
             if ($this->dispatcher) {
                 // We register application signals, so that we can dispatch the event
+				// 我们注册应用信号,以便我们可以调度事件。
                 foreach ($this->signalsToDispatchEvent as $signal) {
                     $event = new ConsoleSignalEvent($command, $input, $output, $signal);
 
@@ -1069,6 +1084,7 @@ class Application implements ResetInterface
                         $exitCode = $event->getExitCode();
 
                         // If the command is signalable, we call the handleSignal() method
+						// 如果命令是可信号的，我们调用handlessignal（）方法。
                         if (\in_array($signal, $commandSignals, true)) {
                             $exitCode = $command->handleSignal($signal, $exitCode);
                             // BC layer for Symfony <= 5
@@ -1088,6 +1104,7 @@ class Application implements ResetInterface
                 }
 
                 // then we register command signals, but not if already handled after the dispatcher
+				// 然后我们注册命令信号，但如果在调度器之后已经处理了，则不注册。
                 $commandSignals = array_diff($commandSignals, $this->signalsToDispatchEvent);
             }
 
@@ -1112,11 +1129,13 @@ class Application implements ResetInterface
         }
 
         // bind before the console.command event, so the listeners have access to input options/arguments
+		// 在console.command事件之前绑定，这样侦听器就可以访问输入选项/参数。
         try {
             $command->mergeApplicationDefinition();
             $input->bind($command->getDefinition());
         } catch (ExceptionInterface) {
             // ignore invalid options/arguments for now, to allow the event listeners to customize the InputDefinition
+			// 在console.command事件之前绑定，这样侦听器就可以访问输入选项/参数。
         }
 
         $event = new ConsoleCommandEvent($command, $input, $output);
@@ -1318,11 +1337,13 @@ class Application implements ResetInterface
 
             foreach (preg_split('//u', $m[0]) as $char) {
                 // test if $char could be appended to current line
+				// 测试$char是否可以追加到当前行
                 if (Helper::width($line.$char) <= $width) {
                     $line .= $char;
                     continue;
                 }
                 // if not, push current line to array and make new line
+				// 如果不是，将当前行推入数组并生成新行。
                 $lines[] = str_pad($line, $width);
                 $line = $char;
             }

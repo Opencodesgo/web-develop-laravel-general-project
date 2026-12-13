@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Cli 解析器，必需的选项参数丢失异常
+ */
+
 /*
  * This file is part of sebastian/cli-parser.
  *

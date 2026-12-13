@@ -51,6 +51,7 @@ final class InheritStyles
 
     /**
      * Applies flex-1 to child elements with the class.
+	 * 将flex-1应用于类的子元素
      *
      * @param  array<int, Element>  $elements
      * @return array<int, Element>
@@ -87,6 +88,7 @@ final class InheritStyles
 
     /**
      * Applies the space between the elements.
+	 * 应用元素之间的空格
      *
      * @param  array<int, Element>  $elements
      * @return array<int, Element|string>
@@ -109,6 +111,7 @@ final class InheritStyles
         foreach ($elements as $index => &$element) {
             if ($index !== 0) {
                 // Since there is no float pixel, on the last one it should round up...
+				// 因为没有浮动像素，最后一个应该四舍五入…
                 $length = $index === count($elements) - 1 ? ceil($space) : floor($space);
                 $arr[] = str_repeat(' ', (int) $length);
             }
@@ -121,6 +124,7 @@ final class InheritStyles
 
     /**
      * Applies the space between and around the elements.
+	 * 应用元素之间和周围的空间
      *
      * @param  array<int, Element>  $elements
      * @return array<int, Element|string>
@@ -148,6 +152,7 @@ final class InheritStyles
 
     /**
      * Applies the space around the elements.
+	 * 应用元素周围的空间
      *
      * @param  array<int, Element>  $elements
      * @return array<int, Element|string>
@@ -186,6 +191,7 @@ final class InheritStyles
 
     /**
      * Applies the space on before first element and after last element.
+	 * 在第一个元素之前和最后一个元素之后应用空格
      *
      * @param  array<int, Element>  $elements
      * @return array<int, Element|string>
@@ -208,6 +214,7 @@ final class InheritStyles
 
     /**
      * Gets the total width for the elements and their parent width.
+	 * 获取元素的总宽度和其父宽度
      *
      * @param  array<int, Element>  $elements
      * @return int[]

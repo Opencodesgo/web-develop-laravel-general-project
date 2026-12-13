@@ -24,7 +24,7 @@ use const UUID_TYPE_RANDOM;
 
 /**
  * PeclUuidRandomGenerator generates strings of random binary data using ext-uuid
- * PeclUuidRandomGenerator 使用ext-uuid生成随机二进制数据字符串
+ * PeclUuidRandomGenerator 使用ext-uuid生成随机二进制数据字符串。
  *
  * @link https://pecl.php.net/package/uuid ext-uuid
  */

@@ -9,9 +9,10 @@ interface StreamFactoryInterface
 {
     /**
      * Create a new stream from a string.
-	 * 从字符串创建一个新流
+	 * 从字符串创建一个新流。
      *
      * The stream SHOULD be created with a temporary resource.
+	 * 该流应该使用临时资源创建。
      *
      * @param string $content String content with which to populate the stream.
      *
@@ -21,10 +22,11 @@ interface StreamFactoryInterface
 
     /**
      * Create a stream from an existing file.
-	 * 从现有文件创建流
+	 * 从现有文件创建流。
      *
      * The file MUST be opened using the given mode, which may be any mode
      * supported by the `fopen` function.
+	 * 该文件必须使用给定的模式打开,这可能是由“fopen”函数支持的任何模式。
      *
      * The `$filename` MAY be any string supported by `fopen()`.
      *
@@ -39,9 +41,10 @@ interface StreamFactoryInterface
 
     /**
      * Create a new stream from an existing resource.
-	 * 从现有资源创建新流
+	 * 从现有资源创建新流。
      *
      * The stream MUST be readable and may be writable.
+	 * 流必须可读,而且可能是可写的。
      *
      * @param resource $resource PHP resource to use as basis of stream.
      *

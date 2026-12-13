@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，Mailer，时延相关解调
+ * Symfony，Component，Mailer，延迟的Envelope
  */
 
 /*

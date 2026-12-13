@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Test Dox，测试盒打印机
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -264,6 +269,7 @@ class TestDoxPrinter extends DefaultResultPrinter
                 } else {
                     // This test(name) cannot found in original execution order,
                     // flush result to output stream right away
+					// 这个测试(名称)不能在原始的执行顺序中找到,并立即将结果输入输出流。
                     $result = $this->testResults[$this->testFlushIndex];
                 }
 

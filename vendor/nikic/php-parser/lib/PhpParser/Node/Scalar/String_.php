@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，标量，String_
+ */
+
 namespace PhpParser\Node\Scalar;
 
 use PhpParser\Error;
@@ -29,6 +33,7 @@ class String_ extends Scalar {
 
     /**
      * Constructs a string scalar node.
+	 * 构造一个字符串标量节点
      *
      * @param string $value Value of the string
      * @param array<string, mixed> $attributes Additional attributes
@@ -62,6 +67,7 @@ class String_ extends Scalar {
      * @internal
      *
      * Parses a string token.
+	 * 解析字符串令牌
      *
      * @param string $str String token content
      * @param bool $parseUnicodeEscape Whether to parse PHP 7 \u escapes
@@ -91,6 +97,7 @@ class String_ extends Scalar {
      * @internal
      *
      * Parses escape sequences in strings (all string types apart from single quoted).
+	 * 解析字符串中的转义序列（除了单引号以外的所有字符串类型）
      *
      * @param string $str String without quotes
      * @param null|string $quote Quote type
@@ -122,6 +129,7 @@ class String_ extends Scalar {
                 if ('u' === $str[0]) {
                     $dec = hexdec($matches[2]);
                     // If it overflowed to float, treat as INT_MAX, it will throw an error anyway.
+					// 如果溢出为float，将其视为INT_MAX，无论如何都会抛出错误。
                     return self::codePointToUtf8(\is_int($dec) ? $dec : \PHP_INT_MAX);
                 } else {
                     return chr(octdec($str));
@@ -133,6 +141,7 @@ class String_ extends Scalar {
 
     /**
      * Converts a Unicode code point to its UTF-8 encoded representation.
+	 * 将Unicode代码点转换为其UTF-8编码表示形式
      *
      * @param int $num Code point
      *

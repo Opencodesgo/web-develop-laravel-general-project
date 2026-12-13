@@ -92,10 +92,12 @@ class GithubActionReporter
     private function log(string $type, string $message, ?string $file = null, ?int $line = null, ?int $col = null): void
     {
         // Some values must be encoded.
+		// 有些值必须被编码
         $message = strtr($message, self::ESCAPED_DATA);
 
         if (!$file) {
             // No file provided, output the message solely:
+			// 没有提供文件,只输出消息:
             $this->output->writeln(\sprintf('::%s::%s', $type, $message));
 
             return;

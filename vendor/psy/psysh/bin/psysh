@@ -1,5 +1,8 @@
 #!/usr/bin/env php
 <?php
+/**
+ * Psy，psysh
+ */
 
 /*
  * This file is part of Psy Shell.
@@ -12,6 +15,7 @@
 
 // Try to find an autoloader for a local psysh version.
 // We'll wrap this whole mess in a Closure so it doesn't leak any globals.
+// 试着为当地的心理版本找到一个自动续查。我们会把整个混乱包裹起来,这样它就不会泄漏任何全局。
 call_user_func(function () {
     $cwd = null;
 

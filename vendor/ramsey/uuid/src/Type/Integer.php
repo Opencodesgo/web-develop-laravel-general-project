@@ -130,6 +130,7 @@ final class Integer implements NumberInterface
         $sign = '+';
 
         // If the value contains a sign, remove it for the digit pattern check.
+		// 如果值包含符号，则删除该符号以进行数字模式检查。
         if (str_starts_with($value, '-') || str_starts_with($value, '+')) {
             $sign = substr($value, 0, 1);
             $value = substr($value, 1);
@@ -143,14 +144,17 @@ final class Integer implements NumberInterface
         }
 
         // Trim any leading zeros.
+		// 删去任何前导零
         $value = ltrim($value, '0');
 
         // Set to zero if the string is empty after trimming zeros.
+		// 如果字符串在剔除零后为空，则设置为零。
         if ($value === '') {
             $value = '0';
         }
 
         // Add the negative sign back to the value.
+		// 将负号加回值
         if ($sign === '-' && $value !== '0') {
             $value = $sign . $value;
 

@@ -16,7 +16,7 @@ namespace Symfony\Component\HttpFoundation;
 
 /**
  * HTTP header utility functions.
- * HTTP报头实用函数
+ * HTTP报头实用函数。
  *
  * @author Christian Schmidt <github@chsc.dk>
  */
@@ -184,16 +184,19 @@ class HeaderUtils
         }
 
         // filenameFallback is not ASCII.
+		// filenameFallback不是ASCII
         if (!preg_match('/^[\x20-\x7e]*$/', $filenameFallback)) {
             throw new \InvalidArgumentException('The filename fallback must only contain ASCII characters.');
         }
 
         // percent characters aren't safe in fallback.
+		// 百分比字符在回退中不安全
         if (str_contains($filenameFallback, '%')) {
             throw new \InvalidArgumentException('The filename fallback cannot contain the "%" character.');
         }
 
         // path separators aren't allowed in either.
+		// 两者都不允许使用路径分隔符
         if (str_contains($filename, '/') || str_contains($filename, '\\') || str_contains($filenameFallback, '/') || str_contains($filenameFallback, '\\')) {
             throw new \InvalidArgumentException('The filename and the fallback cannot contain the "/" and "\\" characters.');
         }
@@ -208,6 +211,7 @@ class HeaderUtils
 
     /**
      * Like parse_str(), but preserves dots in variable names.
+	 * 类似于parse_str()，但保留变量名中的点。
      */
     public static function parseQuery(string $query, bool $ignoreBrackets = false, string $separator = '&'): array
     {

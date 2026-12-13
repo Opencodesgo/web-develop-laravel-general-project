@@ -30,7 +30,7 @@ class PropertyHook extends NodeAbstract implements FunctionLike {
 
     /**
      * Constructs a property hook node.
-	 * 构造属性钩子节点。
+	 * 构造属性钩子节点
      *
      * @param string|Identifier $name Hook name
      * @param null|Expr|Stmt[] $body Hook body

@@ -182,7 +182,7 @@ class ShellOutput extends ConsoleOutput
 
     /**
      * Flush and close the output pager.
-	 * 刷新并关闭输出页。
+	 * 刷新并关闭输出页
      */
     private function closePager()
     {

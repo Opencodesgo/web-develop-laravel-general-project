@@ -40,6 +40,7 @@ use function substr;
  * Lazy version of a UUID: its format has not been determined yet, so it is mostly only usable for string/bytes
  * conversion. This object optimizes instantiation, serialization and string conversion time, at the cost of increased
  * overhead for more advanced UUID operations.
+ * UUID 的“偷懒”版本：其格式尚未确定，因此主要仅适用于字符串/字节之间的转换。该对象优化了实例化、序列化和字符串转换的时间，但代价是更高级的 UUID 操作开销增加。
  *
  * > [!NOTE]
  * > The {@see FieldsInterface} does not declare methods that deprecated API relies upon: the API has been ported from

@@ -1,4 +1,7 @@
 <?php
+/**
+ * Psy，Readline，Hoa，文件不存在异常
+ */
 
 /**
  * Hoa

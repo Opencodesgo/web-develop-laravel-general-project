@@ -21,7 +21,7 @@ use RuntimeException as PhpRuntimeException;
 
 /**
  * Thrown to indicate that the bytes being operated on are invalid in some way
- * 抛出以指示正在操作的字节在某种程度上是无效的
+ * 抛出以指示正在操作的字节在某种程度上是无效的。
  */
 class InvalidBytesException extends PhpRuntimeException implements UuidExceptionInterface
 {

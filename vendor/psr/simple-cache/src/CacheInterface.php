@@ -9,7 +9,7 @@ interface CacheInterface
 {
     /**
      * Fetches a value from the cache.
-	 * 从缓存中获取一个值。
+	 * 从缓存中获取一个值
      *
      * @param string $key     The unique key of this item in the cache.
      * @param mixed  $default Default value to return if the key does not exist.
@@ -40,7 +40,7 @@ interface CacheInterface
 
     /**
      * Delete an item from the cache by its unique key.
-	 * 根据项的唯一键从缓存中删除项。
+	 * 根据项的唯一键从缓存中删除项
      *
      * @param string $key The unique cache key of the item to delete.
      *

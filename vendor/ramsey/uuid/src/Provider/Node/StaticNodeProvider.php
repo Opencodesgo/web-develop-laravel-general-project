@@ -30,7 +30,7 @@ use const STR_PAD_LEFT;
 
 /**
  * StaticNodeProvider provides a static node value with the multicast bit set
- * StaticNodeProvider 提供带有组播位集的静态节点值
+ * StaticNodeProvider 提供带有组播位集的静态节点值。
  *
  * @link https://www.rfc-editor.org/rfc/rfc9562#section-6.10 RFC 9562, 6.10. UUIDs That Do Not Identify the Host
  */

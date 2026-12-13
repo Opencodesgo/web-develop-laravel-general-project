@@ -27,6 +27,7 @@ use Symfony\Component\Console\Output\OutputInterface;
  * Psy Shell 历史命令。
  *
  * Shows, searches and replays readline history. Not too shabby.
+ * 展示,搜索和重新播放读写历史。不太破旧的。
  */
 class HistoryCommand extends Command
 {

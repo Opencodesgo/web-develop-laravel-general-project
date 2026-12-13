@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Test Dox，结果打印机
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -118,6 +123,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Flush buffer and close output.
+	 * 刷新缓冲区和关闭输出
      */
     public function flush(): void
     {
@@ -168,6 +174,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Incomplete test.
+	 * 不完整的测试
      */
     public function addIncompleteTest(Test $test, Throwable $t, float $time): void
     {
@@ -181,6 +188,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Risky test.
+	 * 风险测试
      */
     public function addRiskyTest(Test $test, Throwable $t, float $time): void
     {
@@ -194,6 +202,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Skipped test.
+	 * 跳过测试
      */
     public function addSkippedTest(Test $test, Throwable $t, float $time): void
     {
@@ -207,6 +216,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * A testsuite started.
+	 * 测试套件开始
      */
     public function startTestSuite(TestSuite $suite): void
     {
@@ -277,6 +287,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Handler for 'start run' event.
+	 * 处理“开始运行”事件
      */
     protected function startRun(): void
     {
@@ -284,6 +295,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Handler for 'start class' event.
+	 * “启动类”事件的处理程序
      */
     protected function startClass(string $name): void
     {
@@ -291,6 +303,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Handler for 'on test' event.
+	 * 处理“测试”事件的处理程序
      */
     protected function onTest(string $name, bool $success = true): void
     {
@@ -298,6 +311,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Handler for 'end class' event.
+	 * “结束类”事件的处理程序
      */
     protected function endClass(string $name): void
     {
@@ -305,6 +319,7 @@ abstract class ResultPrinter extends Printer implements ResultPrinterInterface
 
     /**
      * Handler for 'end run' event.
+	 * 处理“结束运行”事件的处理程序
      */
     protected function endRun(): void
     {

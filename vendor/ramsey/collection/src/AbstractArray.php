@@ -25,6 +25,7 @@ use function count;
 /**
  * This class provides a basic implementation of `ArrayInterface`, to minimize
  * the effort required to implement this interface.
+ * 该类提供了 `ArrayInterface` 的基本实现，以尽量减少实现该接口所需的努力。
  *
  * @template T
  * @implements ArrayInterface<T>
@@ -69,6 +70,7 @@ abstract class AbstractArray implements ArrayInterface
 
     /**
      * Returns `true` if the given offset exists in this array.
+	 * 如果给定的偏移量存在于此数组中，则返回‘ true ’。
      *
      * @link http://php.net/manual/en/arrayaccess.offsetexists.php ArrayAccess::offsetExists()
      *
@@ -81,6 +83,7 @@ abstract class AbstractArray implements ArrayInterface
 
     /**
      * Returns the value at the specified offset.
+	 * 返回指定偏移量处的值
      *
      * @link http://php.net/manual/en/arrayaccess.offsetget.php ArrayAccess::offsetGet()
      *
@@ -96,6 +99,7 @@ abstract class AbstractArray implements ArrayInterface
 
     /**
      * Sets the given value to the given offset in the array.
+	 * 将给定值设置为数组中的给定偏移量
      *
      * @link http://php.net/manual/en/arrayaccess.offsetset.php ArrayAccess::offsetSet()
      *

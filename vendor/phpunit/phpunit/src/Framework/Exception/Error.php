@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，错误
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -16,6 +21,7 @@ final class Error extends Exception implements SelfDescribing
 {
     /**
      * Wrapper for getMessage() which is declared as final.
+	 * 声明为final的getMessage（）的包装器
      */
     public function toString(): string
     {

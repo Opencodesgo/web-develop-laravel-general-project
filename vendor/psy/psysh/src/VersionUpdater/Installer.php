@@ -77,6 +77,7 @@ class Installer
 
     /**
      * Extract the "psysh" phar from the archive and move it, replacing the currently installed phar.
+	 * 从归档文件中提取“psysh”phar并移动它，替换当前安装的phar。
      */
     public function install(string $sourceArchive): bool
     {
@@ -84,6 +85,7 @@ class Installer
         $outputDirectory = \tempnam($this->tempDirectory, 'psysh-');
 
         // remove the temp file, and replace it with a sub-directory
+		// 删除临时文件，并用子目录替换它。
         if (!\unlink($outputDirectory) || !\mkdir($outputDirectory, 0700)) {
             return false;
         }
@@ -93,6 +95,7 @@ class Installer
         $renamed = \rename($outputDirectory.'/psysh', $this->installLocation);
 
         // Remove the sub-directory created to extract the psysh binary/phar
+		// 删除创建的子目录来提取psysh二进制/ phar
         \rmdir($outputDirectory);
 
         return $renamed;

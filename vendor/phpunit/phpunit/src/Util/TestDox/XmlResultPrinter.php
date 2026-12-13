@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Test Dox，Html结果打印机
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -75,6 +80,7 @@ final class XmlResultPrinter extends Printer implements TestListener
 
     /**
      * Flush buffer and close output.
+	 * 刷新缓冲区和关闭输出
      */
     public function flush(): void
     {
@@ -115,6 +121,7 @@ final class XmlResultPrinter extends Printer implements TestListener
 
     /**
      * Risky test.
+	 * 风险测试
      */
     public function addRiskyTest(Test $test, Throwable $t, float $time): void
     {
@@ -122,6 +129,7 @@ final class XmlResultPrinter extends Printer implements TestListener
 
     /**
      * Skipped test.
+	 * 跳过测试
      */
     public function addSkippedTest(Test $test, Throwable $t, float $time): void
     {

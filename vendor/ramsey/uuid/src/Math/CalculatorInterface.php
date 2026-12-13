@@ -23,7 +23,7 @@ use Ramsey\Uuid\Type\NumberInterface;
 
 /**
  * A calculator performs arithmetic operations on numbers
- * 计算器对数字进行算术运算
+ * 计算器对数字进行算术运算。
  *
  * @immutable
  */

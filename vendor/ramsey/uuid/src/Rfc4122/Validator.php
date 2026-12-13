@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，Validator
+ */
 
 /**
  * This file is part of the ramsey/uuid library
@@ -22,6 +25,7 @@ use function str_replace;
 
 /**
  * Rfc4122\Validator validates strings as UUIDs of the RFC 9562 (formerly RFC 4122) variant
+ * 验证器将字符串验证为RFC 9562（以前的RFC 4122）变体的uuid。
  *
  * @immutable
  */

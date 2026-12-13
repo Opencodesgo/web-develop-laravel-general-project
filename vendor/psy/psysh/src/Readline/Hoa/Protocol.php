@@ -1,4 +1,7 @@
 <?php
+/**
+ * Psy，Readline，Hoa，协议
+ */
 
 /**
  * Hoa
@@ -43,6 +46,7 @@ class Protocol extends ProtocolNode
 {
     /**
      * No resolution value.
+	 * 没有分辨率值
      *
      * @const string
      */
@@ -50,11 +54,13 @@ class Protocol extends ProtocolNode
 
     /**
      * Singleton.
+	 * 单例
      */
     private static $_instance = null;
 
     /**
      * Cache of resolver.
+	 * 解析器的缓存
      */
     private static $_cache = [];
 

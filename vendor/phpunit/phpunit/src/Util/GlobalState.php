@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，全局状态
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -146,9 +151,11 @@ final class GlobalState
         }
 
         // Do not process bootstrap script
+		// 不要处理引导脚本
         array_shift($files);
 
         // If bootstrap script was a Composer bin proxy, skip the second entry as well
+		// 如果bootstrap脚本是一个作曲家bin代理,则跳过第二个条目。
         if (substr(strtr($files[0], '\\', '/'), -24) === '/phpunit/phpunit/phpunit') {
             array_shift($files);
         }

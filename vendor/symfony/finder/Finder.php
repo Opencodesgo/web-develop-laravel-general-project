@@ -356,6 +356,7 @@ class Finder implements \IteratorAggregate, \Countable
 
     /**
      * Excludes "hidden" directories and files (starting with a dot).
+	 * 排除“隐藏”目录和文件（以点开始）。
      *
      * This option is enabled by default.
      *
@@ -416,6 +417,7 @@ class Finder implements \IteratorAggregate, \Countable
 
     /**
      * Adds VCS patterns.
+	 * 添加VCS模式
      *
      * @see ignoreVCS()
      *

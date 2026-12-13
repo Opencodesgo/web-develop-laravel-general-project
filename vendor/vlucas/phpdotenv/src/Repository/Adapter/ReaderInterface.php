@@ -11,7 +11,7 @@ interface ReaderInterface
 {
     /**
      * Read an environment variable, if it exists.
-	 * 读取环境变量（如果存在）
+	 * 读取环境变量，如果存在。
      *
      * @param non-empty-string $name
      *

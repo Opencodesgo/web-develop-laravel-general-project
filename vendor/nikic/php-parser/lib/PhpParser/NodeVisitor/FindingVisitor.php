@@ -12,6 +12,7 @@ use PhpParser\NodeVisitorAbstract;
 /**
  * This visitor can be used to find and collect all nodes satisfying some criterion determined by
  * a filter callback.
+ * 该访问器可用于查找并收集所有满足由过滤回调函数确定的条件的节点。
  */
 class FindingVisitor extends NodeVisitorAbstract {
     /** @var callable Filter callback */

@@ -27,6 +27,7 @@ use function array_key_first;
 /**
  * This class provides a basic implementation of `QueueInterface`, to minimize
  * the effort required to implement this interface.
+ * 该类提供了 `QueueInterface` 的基本实现，以尽量减少实现该接口所需的努力。
  *
  * @template T
  * @extends AbstractArray<T>
@@ -40,6 +41,7 @@ class Queue extends AbstractArray implements QueueInterface
     /**
      * Constructs a queue object of the specified type, optionally with the
      * specified data.
+	 * 创建指定类型的队列对象，可选择性地包含指定数据。
      *
      * @param string $queueType The type or class name associated with this queue.
      * @param array<array-key, T> $data The initial items to store in the queue.

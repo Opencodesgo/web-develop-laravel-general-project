@@ -56,6 +56,7 @@ final class IsEqualCanonicalizing extends Constraint
         // If $this->value and $other are identical, they are also equal.
         // This is the most common path and will allow us to skip
         // initialization of all the comparators.
+		// 如果$ this - >值和$ other是相同的,它们也相等。这是最常见的路径,并允许我们跳过所有比较器的初始化。
         if ($this->value === $other) {
             return true;
         }

@@ -16,7 +16,7 @@ namespace Symfony\Component\HttpFoundation\File\Exception;
 
 /**
  * Thrown when a file was not found.
- * 当找不到文件时抛出
+ * 当找不到文件时抛出。
  *
  * @author Bernhard Schussek <bschussek@gmail.com>
  */

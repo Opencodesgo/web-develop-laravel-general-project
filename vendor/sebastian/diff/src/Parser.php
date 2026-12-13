@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Diff，Parser
+ */
+
 /*
  * This file is part of sebastian/diff.
  *
@@ -17,6 +22,7 @@ use function preg_split;
 
 /**
  * Unified diff parser.
+ * 统一的diff解析器。
  */
 final class Parser
 {

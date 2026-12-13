@@ -139,6 +139,7 @@ abstract class ReflectingCommand extends Command implements ContextAware
         }
 
         // Check $name against the current namespace and use statements.
+		// 在当前名称空间和使用语句上查看$名称
         if (self::couldBeClassName($name)) {
             try {
                 $name = $this->resolveCode($name.'::class');
@@ -170,6 +171,7 @@ abstract class ReflectingCommand extends Command implements ContextAware
 
     /**
      * Get a Reflector and documentation for a function, class or instance, constant, method or property.
+	 * 获取一个函数、类或实例、常量、方法或属性的反射器和文档。
      *
      * @param string $valueName Function, class, variable, constant, method or property name
      *
@@ -259,6 +261,7 @@ abstract class ReflectingCommand extends Command implements ContextAware
      * Given a Reflector instance, set command-scope variables in the shell
      * execution context. This is used to inject magic $__class, $__method and
      * $__file variables (as well as a handful of others).
+	 * 考虑到反射器实例,在shell执行上下文中设置命令范围变量。
      *
      * @param \Reflector $reflector
      */

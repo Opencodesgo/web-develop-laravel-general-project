@@ -28,6 +28,7 @@ final class Printer implements \PHPUnit\TextUI\ResultPrinter
 	 * 保存样式的实例。
      *
      * Style is a class we use to interact with output.
+	 * Style是一个我们用来与输出交互的类。
      *
      * @var Style
      */
@@ -44,6 +45,7 @@ final class Printer implements \PHPUnit\TextUI\ResultPrinter
     /**
      * Holds the state of the test
      * suite. The number of tests, etc.
+	 * 保存测试套件的状态，包括测试数量等信息。
      *
      * @var State
      */
@@ -182,6 +184,7 @@ final class Printer implements \PHPUnit\TextUI\ResultPrinter
         $testCase = $this->testCaseFromTest($testCase);
 
         // Let's check first if the testCase is over.
+		// 让我们先检查一下testCase是否结束了
         if ($this->state->testCaseHasChanged($testCase)) {
             $this->style->writeCurrentTestCaseSummary($this->state);
 

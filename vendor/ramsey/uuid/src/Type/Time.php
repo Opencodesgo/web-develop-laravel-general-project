@@ -31,6 +31,7 @@ use function sprintf;
  *
  * This class exists for type-safety purposes, to ensure that timestamps used by ramsey/uuid are truly timestamp
  * integers and not some other kind of string or integer.
+ * 此类型定义旨在实现类型安全，以确保 ramsey/uuid 使用的时间戳确实是时间戳整数，而不是其他类型的字符串或整数。
  *
  * @immutable
  */

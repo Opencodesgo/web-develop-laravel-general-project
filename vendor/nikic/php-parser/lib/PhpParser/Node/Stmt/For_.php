@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，For_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -16,6 +20,7 @@ class For_ extends Node\Stmt {
 
     /**
      * Constructs a for loop node.
+	 * 构造for循环节点
      *
      * @param array{
      *     init?: Node\Expr[],

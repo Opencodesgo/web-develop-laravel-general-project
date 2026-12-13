@@ -33,7 +33,7 @@ use function substr;
 
 /**
  * StringCodec encodes and decodes RFC 9562 (formerly RFC 4122) UUIDs
- * StringCodec编码和解码RFC 9562（以前的RFC 4122）
+ * StringCodec编码和解码RFC 9562（以前的RFC 4122）。
  *
  * @immutable
  */

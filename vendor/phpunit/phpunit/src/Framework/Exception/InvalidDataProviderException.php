@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，无效数据提供程序异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *

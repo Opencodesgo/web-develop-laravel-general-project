@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，Console，描述符，描述符
+ * Symfony，Component，Console，描述符，Descriptor
  */
 
 /*

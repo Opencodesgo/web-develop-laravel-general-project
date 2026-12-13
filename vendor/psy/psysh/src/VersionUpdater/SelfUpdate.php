@@ -24,6 +24,7 @@ use Symfony\Component\Console\Output\OutputInterface;
  * 自我更新命令。
  *
  * If a new version is available, this command will download it and replace the currently installed version
+ * 如果有新版本可用，此命令将下载新版本并替换当前安装的版本。
  */
 class SelfUpdate
 {
@@ -83,6 +84,7 @@ class SelfUpdate
         $downloadFilename = \sprintf('psysh-%s%s.tar.gz', $latestVersion, $versionPostfix);
 
         // check if latest release data contains an asset matching the filename?
+		// 检查最新发布数据是否包含与文件名匹配的资产？
 
         return \sprintf('%s/%s/%s', self::URL_PREFIX, $latestVersion, $downloadFilename);
     }
@@ -98,6 +100,7 @@ class SelfUpdate
         $currentVersion = Shell::VERSION;
 
         // already have the latest version?
+		// 已经有最新版本了吗？
         if ($this->checker->isLatest()) {
             // current version is latest version...
             $output->writeln('<info>Current version is up-to-date.</info>');
@@ -106,12 +109,14 @@ class SelfUpdate
         }
 
         // can overwrite current version?
+		// 可以覆盖当前版本吗？
         if (!$this->installer->isInstallLocationWritable()) {
             $output->writeln('<error>Installed version is not writable.</error>');
 
             return self::FAILURE;
         }
         // can download to, and create a backup in the temp directory?
+		// 能否下载到，并在临时目录中创建备份？
         if (!$this->installer->isTempDirectoryWritable()) {
             $output->writeln('<error>Temporary directory is not writable.</error>');
 
@@ -153,6 +158,7 @@ class SelfUpdate
         }
 
         // create backup as bin.old-version in the temporary directory
+		// 创建备份为bin。临时目录中的旧版本。
         $backupCreated = $this->installer->createBackup($currentVersion);
         if (!$backupCreated) {
             $downloader->cleanup();

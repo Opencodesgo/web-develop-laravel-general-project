@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Catch_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -15,6 +19,7 @@ class Catch_ extends Node\Stmt {
 
     /**
      * Constructs a catch node.
+	 * 构造捕获节点
      *
      * @param Node\Name[] $types Types of exceptions to catch
      * @param Expr\Variable|null $var Variable for exception

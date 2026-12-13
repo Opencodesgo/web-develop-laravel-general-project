@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，类方法
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Modifiers;
@@ -45,6 +49,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Constructs a class method node.
+	 * 构造一个类方法节点
      *
      * @param string|Node\Identifier $name Name
      * @param array{
@@ -100,6 +105,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Whether the method is explicitly or implicitly public.
+	 * 方法是显式地还是隐式地公开
      */
     public function isPublic(): bool {
         return ($this->flags & Modifiers::PUBLIC) !== 0
@@ -108,6 +114,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Whether the method is protected.
+	 * 该方法是否得到保护
      */
     public function isProtected(): bool {
         return (bool) ($this->flags & Modifiers::PROTECTED);
@@ -115,6 +122,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Whether the method is private.
+	 * 方法是否是私有的
      */
     public function isPrivate(): bool {
         return (bool) ($this->flags & Modifiers::PRIVATE);
@@ -122,6 +130,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Whether the method is abstract.
+	 * 这种方法是否抽象
      */
     public function isAbstract(): bool {
         return (bool) ($this->flags & Modifiers::ABSTRACT);
@@ -129,6 +138,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Whether the method is final.
+	 * 方法是否为final
      */
     public function isFinal(): bool {
         return (bool) ($this->flags & Modifiers::FINAL);
@@ -136,6 +146,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Whether the method is static.
+	 * 该方法是否静态
      */
     public function isStatic(): bool {
         return (bool) ($this->flags & Modifiers::STATIC);
@@ -143,6 +154,7 @@ class ClassMethod extends Node\Stmt implements FunctionLike {
 
     /**
      * Whether the method is magic.
+	 * 这种方法是否魔法
      */
     public function isMagic(): bool {
         return isset(self::$magicNames[$this->name->toLowerString()]);

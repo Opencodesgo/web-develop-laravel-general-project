@@ -20,7 +20,7 @@ use Psy\ParserFactory;
 
 /**
  * Class CodeArgumentParser.
- * 类 CodeArgumentParser
+ * 类 CodeArgumentParser。
  */
 class CodeArgumentParser
 {
@@ -53,10 +53,12 @@ class CodeArgumentParser
             }
 
             // If we got an unexpected EOF, let's try it again with a semicolon.
+			// 如果我们得到一个意外的EOF，让我们用分号再试一次。
             try {
                 return $this->parser->parse($code.';');
             } catch (\PhpParser\Error $_e) {
                 // Throw the original error, not the semicolon one.
+				// 抛出原始错误，而不是分号那个错误。
                 throw ParseErrorException::fromParseError($e);
             }
         }

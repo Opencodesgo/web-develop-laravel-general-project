@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，测试监听器
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -15,6 +20,7 @@ use Throwable;
  * This interface, as well as the associated mechanism for extending PHPUnit,
  * will be removed in PHPUnit 10. There is no alternative available in this
  * version of PHPUnit.
+ * 此接口以及用于扩展 PHPUnit 的相关机制将在 PHPUnit 10 中被移除。在该版本的 PHPUnit 中没有可用的替代方案。
  *
  * @no-named-arguments Parameter names are not covered by the backward compatibility promise for PHPUnit
  *

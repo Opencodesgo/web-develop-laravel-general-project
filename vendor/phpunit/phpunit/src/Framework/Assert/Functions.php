@@ -177,6 +177,7 @@ if (!function_exists('PHPUnit\Framework\assertNotContainsEquals')) {
 if (!function_exists('PHPUnit\Framework\assertContainsOnly')) {
     /**
      * Asserts that a haystack contains only values of a given type.
+	 * 断言一个干草堆只包含给定类型的值
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -194,6 +195,7 @@ if (!function_exists('PHPUnit\Framework\assertContainsOnly')) {
 if (!function_exists('PHPUnit\Framework\assertContainsOnlyInstancesOf')) {
     /**
      * Asserts that a haystack contains only instances of a given class name.
+	 * 断言一个haystack只包含给定类名的实例
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -211,6 +213,7 @@ if (!function_exists('PHPUnit\Framework\assertContainsOnlyInstancesOf')) {
 if (!function_exists('PHPUnit\Framework\assertNotContainsOnly')) {
     /**
      * Asserts that a haystack does not contain only values of a given type.
+	 * 断言干草堆不只包含给定类型的值
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -228,6 +231,7 @@ if (!function_exists('PHPUnit\Framework\assertNotContainsOnly')) {
 if (!function_exists('PHPUnit\Framework\assertCount')) {
     /**
      * Asserts the number of elements of an array, Countable or Traversable.
+	 * 断言数组（可数或可遍历）的元素数量
      *
      * @param Countable|iterable $haystack
      *
@@ -248,6 +252,7 @@ if (!function_exists('PHPUnit\Framework\assertCount')) {
 if (!function_exists('PHPUnit\Framework\assertNotCount')) {
     /**
      * Asserts the number of elements of an array, Countable or Traversable.
+	 * 断言数组的元素的数量,可数的或可穿越的。
      *
      * @param Countable|iterable $haystack
      *
@@ -268,6 +273,7 @@ if (!function_exists('PHPUnit\Framework\assertNotCount')) {
 if (!function_exists('PHPUnit\Framework\assertEquals')) {
     /**
      * Asserts that two variables are equal.
+	 * 断言两个变量是相等的
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -285,6 +291,7 @@ if (!function_exists('PHPUnit\Framework\assertEquals')) {
 if (!function_exists('PHPUnit\Framework\assertEqualsCanonicalizing')) {
     /**
      * Asserts that two variables are equal (canonicalizing).
+	 * 断言两个变量是相等的(规范化)
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -302,6 +309,7 @@ if (!function_exists('PHPUnit\Framework\assertEqualsCanonicalizing')) {
 if (!function_exists('PHPUnit\Framework\assertEqualsIgnoringCase')) {
     /**
      * Asserts that two variables are equal (ignoring case).
+	 * 断言两个变量相等(忽略大小写)
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -319,6 +327,7 @@ if (!function_exists('PHPUnit\Framework\assertEqualsIgnoringCase')) {
 if (!function_exists('PHPUnit\Framework\assertEqualsWithDelta')) {
     /**
      * Asserts that two variables are equal (with delta).
+	 * 断言两个变量相等（用delta）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -336,6 +345,7 @@ if (!function_exists('PHPUnit\Framework\assertEqualsWithDelta')) {
 if (!function_exists('PHPUnit\Framework\assertNotEquals')) {
     /**
      * Asserts that two variables are not equal.
+	 * 断言两个变量不相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -353,6 +363,7 @@ if (!function_exists('PHPUnit\Framework\assertNotEquals')) {
 if (!function_exists('PHPUnit\Framework\assertNotEqualsCanonicalizing')) {
     /**
      * Asserts that two variables are not equal (canonicalizing).
+	 * 断言两个变量不相等（规范化）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -370,6 +381,7 @@ if (!function_exists('PHPUnit\Framework\assertNotEqualsCanonicalizing')) {
 if (!function_exists('PHPUnit\Framework\assertNotEqualsIgnoringCase')) {
     /**
      * Asserts that two variables are not equal (ignoring case).
+	 * 断言两个变量不相等（忽略大小写）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -387,6 +399,7 @@ if (!function_exists('PHPUnit\Framework\assertNotEqualsIgnoringCase')) {
 if (!function_exists('PHPUnit\Framework\assertNotEqualsWithDelta')) {
     /**
      * Asserts that two variables are not equal (with delta).
+	 * 断言两个变量不相等（用delta）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -418,6 +431,7 @@ if (!function_exists('PHPUnit\Framework\assertObjectEquals')) {
 if (!function_exists('PHPUnit\Framework\assertEmpty')) {
     /**
      * Asserts that a variable is empty.
+	 * 断言变量为空
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -437,6 +451,7 @@ if (!function_exists('PHPUnit\Framework\assertEmpty')) {
 if (!function_exists('PHPUnit\Framework\assertNotEmpty')) {
     /**
      * Asserts that a variable is not empty.
+	 * 返回风险测试的TestFailure对象数组
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -456,6 +471,7 @@ if (!function_exists('PHPUnit\Framework\assertNotEmpty')) {
 if (!function_exists('PHPUnit\Framework\assertGreaterThan')) {
     /**
      * Asserts that a value is greater than another value.
+	 * 断言一个值是否大于另一个值
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -473,6 +489,7 @@ if (!function_exists('PHPUnit\Framework\assertGreaterThan')) {
 if (!function_exists('PHPUnit\Framework\assertGreaterThanOrEqual')) {
     /**
      * Asserts that a value is greater than or equal to another value.
+	 * 断言一个值是否大于或等于另一个值
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -490,6 +507,7 @@ if (!function_exists('PHPUnit\Framework\assertGreaterThanOrEqual')) {
 if (!function_exists('PHPUnit\Framework\assertLessThan')) {
     /**
      * Asserts that a value is smaller than another value.
+	 * 断言一个值小于另一个值
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -507,6 +525,7 @@ if (!function_exists('PHPUnit\Framework\assertLessThan')) {
 if (!function_exists('PHPUnit\Framework\assertLessThanOrEqual')) {
     /**
      * Asserts that a value is smaller than or equal to another value.
+	 * 断言一个值小于或等于另一个值
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -525,6 +544,7 @@ if (!function_exists('PHPUnit\Framework\assertFileEquals')) {
     /**
      * Asserts that the contents of one file is equal to the contents of another
      * file.
+	 * 断言一个文件的内容与另一个文件的内容相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -543,6 +563,7 @@ if (!function_exists('PHPUnit\Framework\assertFileEqualsCanonicalizing')) {
     /**
      * Asserts that the contents of one file is equal to the contents of another
      * file (canonicalizing).
+	 * 断言一个文件的内容等于另一个文件的内容（进行规范化）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -561,6 +582,7 @@ if (!function_exists('PHPUnit\Framework\assertFileEqualsIgnoringCase')) {
     /**
      * Asserts that the contents of one file is equal to the contents of another
      * file (ignoring case).
+	 * 断言一个文件的内容与另一个文件的内容相等（忽略大小写）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -579,6 +601,7 @@ if (!function_exists('PHPUnit\Framework\assertFileNotEquals')) {
     /**
      * Asserts that the contents of one file is not equal to the contents of
      * another file.
+	 * 断言一个文件的内容与另一个文件的内容不相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -597,6 +620,7 @@ if (!function_exists('PHPUnit\Framework\assertFileNotEqualsCanonicalizing')) {
     /**
      * Asserts that the contents of one file is not equal to the contents of another
      * file (canonicalizing).
+	 * 断言一个文件的内容不等于另一个文件的内容（规范化）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -615,6 +639,7 @@ if (!function_exists('PHPUnit\Framework\assertFileNotEqualsIgnoringCase')) {
     /**
      * Asserts that the contents of one file is not equal to the contents of another
      * file (ignoring case).
+	 * 断言一个文件的内容不等于另一个文件的内容（忽略大小写）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -633,6 +658,7 @@ if (!function_exists('PHPUnit\Framework\assertStringEqualsFile')) {
     /**
      * Asserts that the contents of a string is equal
      * to the contents of a file.
+	 * 判断字符串内容是否等于文件内容
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -651,6 +677,7 @@ if (!function_exists('PHPUnit\Framework\assertStringEqualsFileCanonicalizing')) 
     /**
      * Asserts that the contents of a string is equal
      * to the contents of a file (canonicalizing).
+	 * 判断字符串内容是否等于文件内容（进行规范化）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -669,6 +696,7 @@ if (!function_exists('PHPUnit\Framework\assertStringEqualsFileIgnoringCase')) {
     /**
      * Asserts that the contents of a string is equal
      * to the contents of a file (ignoring case).
+	 * 判断字符串内容是否与文件内容相等（忽略大小写）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -687,6 +715,7 @@ if (!function_exists('PHPUnit\Framework\assertStringNotEqualsFile')) {
     /**
      * Asserts that the contents of a string is not equal
      * to the contents of a file.
+	 * 断言字符串的内容不等于文件的内容
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -705,6 +734,7 @@ if (!function_exists('PHPUnit\Framework\assertStringNotEqualsFileCanonicalizing'
     /**
      * Asserts that the contents of a string is not equal
      * to the contents of a file (canonicalizing).
+	 * 断言字符串的内容不等于文件的内容（规范化）
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -723,6 +753,7 @@ if (!function_exists('PHPUnit\Framework\assertStringNotEqualsFileIgnoringCase'))
     /**
      * Asserts that the contents of a string is not equal
      * to the contents of a file (ignoring case).
+	 * 断言字符串的内容不等于文件的内容(忽略案例)
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -740,6 +771,7 @@ if (!function_exists('PHPUnit\Framework\assertStringNotEqualsFileIgnoringCase'))
 if (!function_exists('PHPUnit\Framework\assertIsReadable')) {
     /**
      * Asserts that a file/dir is readable.
+	 * 断言文件/ dir可读
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -757,6 +789,7 @@ if (!function_exists('PHPUnit\Framework\assertIsReadable')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotReadable')) {
     /**
      * Asserts that a file/dir exists and is not readable.
+	 * 断言文件/ dir存在并不可读
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -774,6 +807,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotReadable')) {
 if (!function_exists('PHPUnit\Framework\assertNotIsReadable')) {
     /**
      * Asserts that a file/dir exists and is not readable.
+	 * 断言文件/ dir存在并不可读
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -795,6 +829,7 @@ if (!function_exists('PHPUnit\Framework\assertNotIsReadable')) {
 if (!function_exists('PHPUnit\Framework\assertIsWritable')) {
     /**
      * Asserts that a file/dir exists and is writable.
+	 * 断言文件/ dir存在并可写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -812,6 +847,7 @@ if (!function_exists('PHPUnit\Framework\assertIsWritable')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotWritable')) {
     /**
      * Asserts that a file/dir exists and is not writable.
+	 * 断言文件/ dir存在并无法写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -829,6 +865,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotWritable')) {
 if (!function_exists('PHPUnit\Framework\assertNotIsWritable')) {
     /**
      * Asserts that a file/dir exists and is not writable.
+	 * 断言文件/ dir存在并无法写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -850,6 +887,7 @@ if (!function_exists('PHPUnit\Framework\assertNotIsWritable')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryExists')) {
     /**
      * Asserts that a directory exists.
+	 * 断言存在一个目录
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -867,6 +905,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryExists')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryDoesNotExist')) {
     /**
      * Asserts that a directory does not exist.
+	 * 断言目录不存在
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -884,6 +923,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryDoesNotExist')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryNotExists')) {
     /**
      * Asserts that a directory does not exist.
+	 * 断言目录不存在
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -905,6 +945,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryNotExists')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryIsReadable')) {
     /**
      * Asserts that a directory exists and is readable.
+	 * 断言目录存在并可读
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -922,6 +963,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryIsReadable')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryIsNotReadable')) {
     /**
      * Asserts that a directory exists and is not readable.
+	 * 断言目录存在,并不可读。
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -939,6 +981,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryIsNotReadable')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryNotIsReadable')) {
     /**
      * Asserts that a directory exists and is not readable.
+	 * 断言目录存在,并不可读。
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -960,6 +1003,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryNotIsReadable')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryIsWritable')) {
     /**
      * Asserts that a directory exists and is writable.
+	 * 断言目录存在并可写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -977,6 +1021,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryIsWritable')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryIsNotWritable')) {
     /**
      * Asserts that a directory exists and is not writable.
+	 * 断言目录存在并无法写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -994,6 +1039,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryIsNotWritable')) {
 if (!function_exists('PHPUnit\Framework\assertDirectoryNotIsWritable')) {
     /**
      * Asserts that a directory exists and is not writable.
+	 * 断言目录存在并无法写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1015,6 +1061,7 @@ if (!function_exists('PHPUnit\Framework\assertDirectoryNotIsWritable')) {
 if (!function_exists('PHPUnit\Framework\assertFileExists')) {
     /**
      * Asserts that a file exists.
+	 * 断言存在一个文件
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1032,6 +1079,7 @@ if (!function_exists('PHPUnit\Framework\assertFileExists')) {
 if (!function_exists('PHPUnit\Framework\assertFileDoesNotExist')) {
     /**
      * Asserts that a file does not exist.
+	 * 断言一个文件不存在
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1049,6 +1097,7 @@ if (!function_exists('PHPUnit\Framework\assertFileDoesNotExist')) {
 if (!function_exists('PHPUnit\Framework\assertFileNotExists')) {
     /**
      * Asserts that a file does not exist.
+	 * 断言一个文件不存在
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1070,6 +1119,7 @@ if (!function_exists('PHPUnit\Framework\assertFileNotExists')) {
 if (!function_exists('PHPUnit\Framework\assertFileIsReadable')) {
     /**
      * Asserts that a file exists and is readable.
+	 * 断言文件存在并可读
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1087,6 +1137,7 @@ if (!function_exists('PHPUnit\Framework\assertFileIsReadable')) {
 if (!function_exists('PHPUnit\Framework\assertFileIsNotReadable')) {
     /**
      * Asserts that a file exists and is not readable.
+	 * 断言文件存在并不可读
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1104,6 +1155,7 @@ if (!function_exists('PHPUnit\Framework\assertFileIsNotReadable')) {
 if (!function_exists('PHPUnit\Framework\assertFileNotIsReadable')) {
     /**
      * Asserts that a file exists and is not readable.
+	 * 断言文件存在并不可读
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1125,6 +1177,7 @@ if (!function_exists('PHPUnit\Framework\assertFileNotIsReadable')) {
 if (!function_exists('PHPUnit\Framework\assertFileIsWritable')) {
     /**
      * Asserts that a file exists and is writable.
+	 * 断言文件存在并可写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1142,6 +1195,7 @@ if (!function_exists('PHPUnit\Framework\assertFileIsWritable')) {
 if (!function_exists('PHPUnit\Framework\assertFileIsNotWritable')) {
     /**
      * Asserts that a file exists and is not writable.
+	 * 断言文件存在并无法写
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1345,6 +1399,7 @@ if (!function_exists('PHPUnit\Framework\assertNan')) {
 if (!function_exists('PHPUnit\Framework\assertClassHasAttribute')) {
     /**
      * Asserts that a class has a specified attribute.
+	 * 断言一个类具有指定的属性
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1363,6 +1418,7 @@ if (!function_exists('PHPUnit\Framework\assertClassHasAttribute')) {
 if (!function_exists('PHPUnit\Framework\assertClassNotHasAttribute')) {
     /**
      * Asserts that a class does not have a specified attribute.
+	 * 断言一个类没有指定的属性
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1381,6 +1437,7 @@ if (!function_exists('PHPUnit\Framework\assertClassNotHasAttribute')) {
 if (!function_exists('PHPUnit\Framework\assertClassHasStaticAttribute')) {
     /**
      * Asserts that a class has a specified static attribute.
+	 * 断言类具有指定的静态属性
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1399,6 +1456,7 @@ if (!function_exists('PHPUnit\Framework\assertClassHasStaticAttribute')) {
 if (!function_exists('PHPUnit\Framework\assertClassNotHasStaticAttribute')) {
     /**
      * Asserts that a class does not have a specified static attribute.
+	 * 断言类没有指定的静态属性
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1417,6 +1475,7 @@ if (!function_exists('PHPUnit\Framework\assertClassNotHasStaticAttribute')) {
 if (!function_exists('PHPUnit\Framework\assertObjectHasAttribute')) {
     /**
      * Asserts that an object has a specified attribute.
+	 * 断言对象是否具有指定的属性
      *
      * @param object $object
      *
@@ -1437,6 +1496,7 @@ if (!function_exists('PHPUnit\Framework\assertObjectHasAttribute')) {
 if (!function_exists('PHPUnit\Framework\assertObjectNotHasAttribute')) {
     /**
      * Asserts that an object does not have a specified attribute.
+	 * 断言对象没有指定的属性
      *
      * @param object $object
      *
@@ -1457,6 +1517,7 @@ if (!function_exists('PHPUnit\Framework\assertObjectNotHasAttribute')) {
 if (!function_exists('PHPUnit\Framework\assertObjectHasProperty')) {
     /**
      * Asserts that an object has a specified property.
+	 * 断言对象是否具有指定的属性
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1475,6 +1536,7 @@ if (!function_exists('PHPUnit\Framework\assertObjectHasProperty')) {
 if (!function_exists('PHPUnit\Framework\assertObjectNotHasProperty')) {
     /**
      * Asserts that an object does not have a specified property.
+	 * 断言对象不具有指定属性
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1495,6 +1557,7 @@ if (!function_exists('PHPUnit\Framework\assertSame')) {
      * Asserts that two variables have the same type and value.
      * Used on objects, it asserts that two variables reference
      * the same object.
+	 * 断言两个变量具有相同的类型和值。用于对象时，断言两个变量引用同一个对象。
      *
      * @psalm-template ExpectedType
      *
@@ -1520,6 +1583,7 @@ if (!function_exists('PHPUnit\Framework\assertNotSame')) {
      * Asserts that two variables do not have the same type and value.
      * Used on objects, it asserts that two variables do not reference
      * the same object.
+	 * 断言两个变量不具有相同的类型和值。用于对象时，断言两个变量不引用同一个对象。
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1537,6 +1601,7 @@ if (!function_exists('PHPUnit\Framework\assertNotSame')) {
 if (!function_exists('PHPUnit\Framework\assertInstanceOf')) {
     /**
      * Asserts that a variable is of a given type.
+	 * 断言变量是否属于给定类型
      *
      * @psalm-template ExpectedType of object
      *
@@ -1561,6 +1626,7 @@ if (!function_exists('PHPUnit\Framework\assertInstanceOf')) {
 if (!function_exists('PHPUnit\Framework\assertNotInstanceOf')) {
     /**
      * Asserts that a variable is not of a given type.
+	 * 断言变量不是给定类型
      *
      * @psalm-template ExpectedType of object
      *
@@ -1585,6 +1651,7 @@ if (!function_exists('PHPUnit\Framework\assertNotInstanceOf')) {
 if (!function_exists('PHPUnit\Framework\assertIsArray')) {
     /**
      * Asserts that a variable is of type array.
+	 * 断言变量是否为数组类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1604,6 +1671,7 @@ if (!function_exists('PHPUnit\Framework\assertIsArray')) {
 if (!function_exists('PHPUnit\Framework\assertIsBool')) {
     /**
      * Asserts that a variable is of type bool.
+	 * 断言变量是bool类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1623,6 +1691,7 @@ if (!function_exists('PHPUnit\Framework\assertIsBool')) {
 if (!function_exists('PHPUnit\Framework\assertIsFloat')) {
     /**
      * Asserts that a variable is of type float.
+	 * 断言变量为float类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1642,6 +1711,7 @@ if (!function_exists('PHPUnit\Framework\assertIsFloat')) {
 if (!function_exists('PHPUnit\Framework\assertIsInt')) {
     /**
      * Asserts that a variable is of type int.
+	 * 断言变量为int类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1661,6 +1731,7 @@ if (!function_exists('PHPUnit\Framework\assertIsInt')) {
 if (!function_exists('PHPUnit\Framework\assertIsNumeric')) {
     /**
      * Asserts that a variable is of type numeric.
+	 * 断言变量是否是数值类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1680,6 +1751,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNumeric')) {
 if (!function_exists('PHPUnit\Framework\assertIsObject')) {
     /**
      * Asserts that a variable is of type object.
+	 * 断言变量为对象类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1699,6 +1771,7 @@ if (!function_exists('PHPUnit\Framework\assertIsObject')) {
 if (!function_exists('PHPUnit\Framework\assertIsResource')) {
     /**
      * Asserts that a variable is of type resource.
+	 * 断言变量为资源类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1718,6 +1791,7 @@ if (!function_exists('PHPUnit\Framework\assertIsResource')) {
 if (!function_exists('PHPUnit\Framework\assertIsClosedResource')) {
     /**
      * Asserts that a variable is of type resource and is closed.
+	 * 断言变量为资源类型并且已关闭
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1737,6 +1811,7 @@ if (!function_exists('PHPUnit\Framework\assertIsClosedResource')) {
 if (!function_exists('PHPUnit\Framework\assertIsString')) {
     /**
      * Asserts that a variable is of type string.
+	 * 断言变量是否为字符串类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1756,6 +1831,7 @@ if (!function_exists('PHPUnit\Framework\assertIsString')) {
 if (!function_exists('PHPUnit\Framework\assertIsScalar')) {
     /**
      * Asserts that a variable is of type scalar.
+	 * 断言变量是否是标量类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1775,6 +1851,7 @@ if (!function_exists('PHPUnit\Framework\assertIsScalar')) {
 if (!function_exists('PHPUnit\Framework\assertIsCallable')) {
     /**
      * Asserts that a variable is of type callable.
+	 * 断言变量的类型是可调用的
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1794,6 +1871,7 @@ if (!function_exists('PHPUnit\Framework\assertIsCallable')) {
 if (!function_exists('PHPUnit\Framework\assertIsIterable')) {
     /**
      * Asserts that a variable is of type iterable.
+	 * 断言变量的类型为iterable
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1813,6 +1891,7 @@ if (!function_exists('PHPUnit\Framework\assertIsIterable')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotArray')) {
     /**
      * Asserts that a variable is not of type array.
+	 * 断言变量不是数组类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1832,6 +1911,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotArray')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotBool')) {
     /**
      * Asserts that a variable is not of type bool.
+	 * 断言变量不是bool类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1851,6 +1931,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotBool')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotFloat')) {
     /**
      * Asserts that a variable is not of type float.
+	 * 断言变量不是float类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1870,6 +1951,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotFloat')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotInt')) {
     /**
      * Asserts that a variable is not of type int.
+	 * 断言变量不是int类型
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1889,6 +1971,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotInt')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotNumeric')) {
     /**
      * Asserts that a variable is not of type numeric.
+	 * 断言变量不是类型数字
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1908,6 +1991,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotNumeric')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotObject')) {
     /**
      * Asserts that a variable is not of type object.
+	 * 断言变量不是类型对象
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1927,6 +2011,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotObject')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotResource')) {
     /**
      * Asserts that a variable is not of type resource.
+	 * 断言变量不是类型资源
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1946,6 +2031,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotResource')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotClosedResource')) {
     /**
      * Asserts that a variable is not of type resource.
+	 * 断言变量不是类型资源
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1965,6 +2051,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotClosedResource')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotString')) {
     /**
      * Asserts that a variable is not of type string.
+	 * 断言变量不是类型字符串
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -1984,6 +2071,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotString')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotScalar')) {
     /**
      * Asserts that a variable is not of type scalar.
+	 * 断言变量不是类型标量
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2003,6 +2091,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotScalar')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotCallable')) {
     /**
      * Asserts that a variable is not of type callable.
+	 * 断言变量不是类型可调用的
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2022,6 +2111,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotCallable')) {
 if (!function_exists('PHPUnit\Framework\assertIsNotIterable')) {
     /**
      * Asserts that a variable is not of type iterable.
+	 * 断言变量不是可迭代的
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2041,6 +2131,7 @@ if (!function_exists('PHPUnit\Framework\assertIsNotIterable')) {
 if (!function_exists('PHPUnit\Framework\assertMatchesRegularExpression')) {
     /**
      * Asserts that a string matches a given regular expression.
+	 * 断言字符串匹配给定的正则表达式
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2058,6 +2149,7 @@ if (!function_exists('PHPUnit\Framework\assertMatchesRegularExpression')) {
 if (!function_exists('PHPUnit\Framework\assertRegExp')) {
     /**
      * Asserts that a string matches a given regular expression.
+	 * 断言字符串匹配给定的正则表达式
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2079,6 +2171,7 @@ if (!function_exists('PHPUnit\Framework\assertRegExp')) {
 if (!function_exists('PHPUnit\Framework\assertDoesNotMatchRegularExpression')) {
     /**
      * Asserts that a string does not match a given regular expression.
+	 * 断言字符串与给定正则表达式不匹配
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2096,6 +2189,7 @@ if (!function_exists('PHPUnit\Framework\assertDoesNotMatchRegularExpression')) {
 if (!function_exists('PHPUnit\Framework\assertNotRegExp')) {
     /**
      * Asserts that a string does not match a given regular expression.
+	 * 断言字符串与给定正则表达式不匹配
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2118,6 +2212,7 @@ if (!function_exists('PHPUnit\Framework\assertSameSize')) {
     /**
      * Assert that the size of two arrays (or `Countable` or `Traversable` objects)
      * is the same.
+	 * 断言两个数组的大小(或“可数”或“可移动的”对象)是一样的。
      *
      * @param Countable|iterable $expected
      * @param Countable|iterable $actual
@@ -2140,6 +2235,7 @@ if (!function_exists('PHPUnit\Framework\assertNotSameSize')) {
     /**
      * Assert that the size of two arrays (or `Countable` or `Traversable` objects)
      * is not the same.
+	 * 断言两个数组(或“可数”或“可移动”对象的大小不相同)。
      *
      * @param Countable|iterable $expected
      * @param Countable|iterable $actual
@@ -2161,6 +2257,7 @@ if (!function_exists('PHPUnit\Framework\assertNotSameSize')) {
 if (!function_exists('PHPUnit\Framework\assertStringMatchesFormat')) {
     /**
      * Asserts that a string matches a given format string.
+	 * 断言字符串匹配给定的格式字符串
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2195,6 +2292,7 @@ if (!function_exists('PHPUnit\Framework\assertStringNotMatchesFormat')) {
 if (!function_exists('PHPUnit\Framework\assertStringMatchesFormatFile')) {
     /**
      * Asserts that a string matches a given format file.
+	 * 断言字符串是否与给定的格式文件匹配
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2212,6 +2310,7 @@ if (!function_exists('PHPUnit\Framework\assertStringMatchesFormatFile')) {
 if (!function_exists('PHPUnit\Framework\assertStringNotMatchesFormatFile')) {
     /**
      * Asserts that a string does not match a given format string.
+	 * 断言字符串与给定格式字符串不匹配
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2229,6 +2328,7 @@ if (!function_exists('PHPUnit\Framework\assertStringNotMatchesFormatFile')) {
 if (!function_exists('PHPUnit\Framework\assertStringStartsWith')) {
     /**
      * Asserts that a string starts with a given prefix.
+	 * 断言字符串是否以给定的前缀开始
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2326,6 +2426,7 @@ if (!function_exists('PHPUnit\Framework\assertStringNotContainsStringIgnoringCas
 if (!function_exists('PHPUnit\Framework\assertStringEndsWith')) {
     /**
      * Asserts that a string ends with a given suffix.
+	 * 断言字符串是否以给定后缀结束
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2343,6 +2444,7 @@ if (!function_exists('PHPUnit\Framework\assertStringEndsWith')) {
 if (!function_exists('PHPUnit\Framework\assertStringEndsNotWith')) {
     /**
      * Asserts that a string ends not with a given suffix.
+	 * 断言字符串是否以给定后缀结束
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2360,6 +2462,7 @@ if (!function_exists('PHPUnit\Framework\assertStringEndsNotWith')) {
 if (!function_exists('PHPUnit\Framework\assertXmlFileEqualsXmlFile')) {
     /**
      * Asserts that two XML files are equal.
+	 * 断言两个XML文件是否相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2378,6 +2481,7 @@ if (!function_exists('PHPUnit\Framework\assertXmlFileEqualsXmlFile')) {
 if (!function_exists('PHPUnit\Framework\assertXmlFileNotEqualsXmlFile')) {
     /**
      * Asserts that two XML files are not equal.
+	 * 断言两个XML文件不相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2517,6 +2621,7 @@ if (!function_exists('PHPUnit\Framework\assertThat')) {
 if (!function_exists('PHPUnit\Framework\assertJson')) {
     /**
      * Asserts that a string is a valid JSON string.
+	 * 断言字符串是否为有效的JSON字符串
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2534,6 +2639,7 @@ if (!function_exists('PHPUnit\Framework\assertJson')) {
 if (!function_exists('PHPUnit\Framework\assertJsonStringEqualsJsonString')) {
     /**
      * Asserts that two given JSON encoded objects or arrays are equal.
+	 * 断言两个给定的JSON编码对象或数组是否相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2551,6 +2657,7 @@ if (!function_exists('PHPUnit\Framework\assertJsonStringEqualsJsonString')) {
 if (!function_exists('PHPUnit\Framework\assertJsonStringNotEqualsJsonString')) {
     /**
      * Asserts that two given JSON encoded objects or arrays are not equal.
+	 * 断言两个给定的JSON编码对象或数组不相等
      *
      * @param string $expectedJson
      * @param string $actualJson
@@ -2571,6 +2678,7 @@ if (!function_exists('PHPUnit\Framework\assertJsonStringNotEqualsJsonString')) {
 if (!function_exists('PHPUnit\Framework\assertJsonStringEqualsJsonFile')) {
     /**
      * Asserts that the generated JSON encoded object and the content of the given file are equal.
+	 * 断言生成的JSON编码对象和给定文件的内容是否相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2588,6 +2696,7 @@ if (!function_exists('PHPUnit\Framework\assertJsonStringEqualsJsonFile')) {
 if (!function_exists('PHPUnit\Framework\assertJsonStringNotEqualsJsonFile')) {
     /**
      * Asserts that the generated JSON encoded object and the content of the given file are not equal.
+	 * 断言生成的JSON编码对象和给定文件的内容不相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2605,6 +2714,7 @@ if (!function_exists('PHPUnit\Framework\assertJsonStringNotEqualsJsonFile')) {
 if (!function_exists('PHPUnit\Framework\assertJsonFileEqualsJsonFile')) {
     /**
      * Asserts that two JSON files are equal.
+	 * 断言两个JSON文件是否相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2622,6 +2732,7 @@ if (!function_exists('PHPUnit\Framework\assertJsonFileEqualsJsonFile')) {
 if (!function_exists('PHPUnit\Framework\assertJsonFileNotEqualsJsonFile')) {
     /**
      * Asserts that two JSON files are not equal.
+	 * 断言两个JSON文件不相等
      *
      * @throws ExpectationFailedException
      * @throws InvalidArgumentException
@@ -2948,6 +3059,7 @@ if (!function_exists('PHPUnit\Framework\any')) {
     /**
      * Returns a matcher that matches when the method is executed
      * zero or more times.
+	 * 返回一个匹配器，当该方法执行零次或多次时进行匹配。
      */
     function any(): AnyInvokedCountMatcher
     {
@@ -2958,6 +3070,7 @@ if (!function_exists('PHPUnit\Framework\any')) {
 if (!function_exists('PHPUnit\Framework\never')) {
     /**
      * Returns a matcher that matches when the method is never executed.
+	 * 返回一个匹配器，该匹配器在该方法从未执行时匹配。
      */
     function never(): InvokedCountMatcher
     {
@@ -2969,6 +3082,7 @@ if (!function_exists('PHPUnit\Framework\atLeast')) {
     /**
      * Returns a matcher that matches when the method is executed
      * at least N times.
+	 * 返回一个匹配器，当方法执行至少 N 次时进行匹配。
      */
     function atLeast(int $requiredInvocations): InvokedAtLeastCountMatcher
     {
@@ -2981,6 +3095,7 @@ if (!function_exists('PHPUnit\Framework\atLeast')) {
 if (!function_exists('PHPUnit\Framework\atLeastOnce')) {
     /**
      * Returns a matcher that matches when the method is executed at least once.
+	 * 返回一个matcher,当该方法至少执行一次时匹配。
      */
     function atLeastOnce(): InvokedAtLeastOnceMatcher
     {
@@ -2991,6 +3106,7 @@ if (!function_exists('PHPUnit\Framework\atLeastOnce')) {
 if (!function_exists('PHPUnit\Framework\once')) {
     /**
      * Returns a matcher that matches when the method is executed exactly once.
+	 * 返回一个匹配方法只执行一次时匹配的匹配器
      */
     function once(): InvokedCountMatcher
     {
@@ -3002,6 +3118,7 @@ if (!function_exists('PHPUnit\Framework\exactly')) {
     /**
      * Returns a matcher that matches when the method is executed
      * exactly $count times.
+	 * 返回一个匹配器，当满足条件时进行匹配。
      */
     function exactly(int $count): InvokedCountMatcher
     {
@@ -3013,6 +3130,7 @@ if (!function_exists('PHPUnit\Framework\atMost')) {
     /**
      * Returns a matcher that matches when the method is executed
      * at most N times.
+	 * 返回一个匹配器，当满足条件时进行匹配。
      */
     function atMost(int $allowedInvocations): InvokedAtMostCountMatcher
     {
@@ -3024,6 +3142,7 @@ if (!function_exists('PHPUnit\Framework\at')) {
     /**
      * Returns a matcher that matches when the method is executed
      * at the given index.
+	 * 返回一个匹配器，当满足条件时进行匹配。
      */
     function at(int $index): InvokedAtIndexMatcher
     {
@@ -3062,8 +3181,10 @@ if (!function_exists('PHPUnit\Framework\returnCallback')) {
 if (!function_exists('PHPUnit\Framework\returnSelf')) {
     /**
      * Returns the current object.
+	 * 返回当前对象。
      *
      * This method is useful when mocking a fluent interface.
+	 * 此方法在模拟流畅接口时非常有用。
      */
     function returnSelf(): ReturnSelfStub
     {

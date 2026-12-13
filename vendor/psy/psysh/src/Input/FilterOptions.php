@@ -21,6 +21,7 @@ use Symfony\Component\Console\Input\InputOption;
 
 /**
  * Parse, validate and match --grep, --insensitive and --invert command options.
+ * 解析、验证和匹配——grep、——insensitive和——invert命令选项。
  */
 class FilterOptions
 {

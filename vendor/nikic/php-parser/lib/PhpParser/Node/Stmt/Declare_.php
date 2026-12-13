@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Declare_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -13,6 +17,7 @@ class Declare_ extends Node\Stmt {
 
     /**
      * Constructs a declare node.
+	 * 构造声明节点
      *
      * @param DeclareItem[] $declares List of declares
      * @param Node\Stmt[]|null $stmts Statements

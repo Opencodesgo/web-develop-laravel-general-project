@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Test Dox，Name Prettifier
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -70,6 +75,7 @@ final class NamePrettifier
 
     /**
      * Prettifies the name of a test class.
+	 * 美化测试类的名称
      *
      * @psalm-param class-string $className
      */
@@ -83,6 +89,7 @@ final class NamePrettifier
             }
         } catch (UtilException $e) {
             // ignore, determine className by parsing the provided name
+			// 通过解析所提供的名称,忽略,确定类名。
         }
 
         $parts     = explode('\\', $className);
@@ -175,6 +182,7 @@ final class NamePrettifier
 
     /**
      * Prettifies the name of a test method.
+	 * 美化测试方法的名称
      */
     public function prettifyTestMethod(string $name): string
     {

@@ -127,6 +127,7 @@ class RegisterListenersPass implements CompilerPassInterface
             $def = $container->getDefinition($id);
 
             // We must assume that the class value has been correctly filled, even if the service is created by a factory
+			// 我们必须假设类值已被正确填充，即使服务是由工厂创建的。
             $class = $def->getClass();
 
             if (!$r = $container->getReflectionClass($class)) {

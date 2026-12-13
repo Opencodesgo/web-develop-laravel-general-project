@@ -202,6 +202,7 @@ final class Styles
 
     /**
      * Adds a bold style to the element.
+	 * 向元素添加一个粗体样式
      */
     final public function strong(): self
     {
@@ -212,6 +213,7 @@ final class Styles
 
     /**
      * Adds an italic style to the element.
+	 * 向元素添加斜体样式
      */
     final public function italic(): self
     {
@@ -222,6 +224,7 @@ final class Styles
 
     /**
      * Adds an underline style.
+	 * 添加下划线样式
      */
     final public function underline(): self
     {
@@ -232,6 +235,7 @@ final class Styles
 
     /**
      * Adds the given margin left to the element.
+	 * 将给定的左边距添加到元素
      */
     final public function ml(int $margin): self
     {
@@ -657,6 +661,7 @@ final class Styles
     /**
      * Justifies childs along the element with an equal amount of space between
      * each item and half around.
+	 * 在元素周围以相等间距排列项目，并在每个项目之间留出一半的间距。
      */
     final public function justifyAround(): self
     {
@@ -1072,7 +1077,7 @@ final class Styles
 
     /**
      * Gets the width of the parent element.
-	 * 获取父元素的宽度。
+	 * 获取父元素的宽度
      *
      * @param  array<string, array<int|string>>  $styles
      */
@@ -1112,6 +1117,7 @@ final class Styles
     /**
      * It trims the text properly ignoring all escape codes and
      * `<bg;fg;options>` tags.
+	 * 它会对所有的逃逸码和“< bg;fg;选项>”的标签进行检查。
      */
     private static function trimText(string $text, int $width): string
     {

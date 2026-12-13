@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，测试监听器默认实现
+ */
+
 /*
  * This file is part of PHPUnit.
  *

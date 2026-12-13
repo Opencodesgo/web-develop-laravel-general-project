@@ -28,17 +28,20 @@ class ClassConstantEnumerator extends Enumerator
     protected function listItems(InputInterface $input, ?\Reflector $reflector = null, $target = null): array
     {
         // only list constants when a Reflector is present.
+		// 只有当反射器出现时只列出常量
         if ($reflector === null) {
             return [];
         }
 
         // We can only list constants on actual class (or object) reflectors.
+		// 我们只能在实际的类(或对象)反射器上列出常量。
         if (!$reflector instanceof \ReflectionClass) {
             // @todo handle ReflectionExtension as well
             return [];
         }
 
         // only list constants if we are specifically asked
+		// 只列出常数,如果我们特别问。
         if (!$input->getOption('constants')) {
             return [];
         }

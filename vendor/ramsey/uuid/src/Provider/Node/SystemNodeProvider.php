@@ -44,16 +44,19 @@ use const PREG_PATTERN_ORDER;
  * 如果可能的话，SystemNodeProvider检索系统节点ID。
  *
  * The system node ID, or host ID, is often the same as the MAC address for a network interface on the host.
+ * 系统节点ID或主机ID通常与主机网络接口的MAC地址相同。
  */
 class SystemNodeProvider implements NodeProviderInterface
 {
     /**
      * Pattern to match nodes in `ifconfig` and `ipconfig` output.
+	 * 模式匹配‘ ifconfig ’和‘ ipconfig ’输出中的节点。
      */
     private const IFCONFIG_PATTERN = '/[^:]([0-9a-f]{2}([:-])[0-9a-f]{2}(\2[0-9a-f]{2}){4})[^:]/i';
 
     /**
      * Pattern to match nodes in sysfs stream output.
+	 * 模式匹配sysfs流输出中的节点
      */
     private const SYSFS_PATTERN = '/^([0-9a-f]{2}:){5}[0-9a-f]{2}$/i';
 
@@ -82,10 +85,12 @@ class SystemNodeProvider implements NodeProviderInterface
         }
 
         // First, try a Linux-specific approach.
+		// 首先，尝试一种特定于linux的方法。
         $node = $this->getSysfs();
 
         if ($node === '') {
             // Search ifconfig output for MAC addresses & return the first one.
+			// 搜索ifconfig输出MAC地址并返回第一个
             $node = $this->getIfconfig();
         }
 
@@ -177,6 +182,7 @@ class SystemNodeProvider implements NodeProviderInterface
         $macs = array_map($trim, $macs);
 
         // Remove invalid entries.
+		// 删除无效条目
         $macs = array_filter($macs, function (mixed $address): bool {
             assert(is_string($address));
 

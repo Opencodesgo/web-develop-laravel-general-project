@@ -7,28 +7,25 @@
 Laravel Version: 9.52.20
 PHP Version: 8.1
 Start Date: 2026-08-25
+Version: v1.1
+
 Date: 2022-02-08
-Version2: v1.0.3
 ===============================
 下一版本：
-Laravel Version: 10
+Laravel Version: 10 或 12
 PHP Version: 8.3
-Start Date: 2026-12-30 计划启动
+Start Date: 2027-10-30 计划启动
+Version: v1.2
+
 Date:2023-02-07
-Version2: v1.0.4
 ===============================
 上一版本：
-Laravel Version: 8.83.29
-PHP Version: 7.4
-Start Date: 2025-06-30
-Date: 2020-09-08
-Version2: v1.0.2
+Laravel Version: 6.20.44
+PHP Version: 7.2
+Start Date: 2024-12-25
+Version: v1.0
 
-Laravel Version: 7.30.7
-PHP Version: 7.4
-Start Date: 2025-05-21
-Date: 2020-03-03
-Version2: v1.0.1
+Date: 2019-09-04
 ===============================
 主要版本与php要求：
 v12	2025-02-24	8.2-8.5	 8.3	AA

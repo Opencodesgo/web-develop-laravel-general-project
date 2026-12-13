@@ -1,6 +1,6 @@
 <?php
 /**
- * Ramsey，Uuid，异常，运行时异常
+ * Ramsey，Uuid，异常，名称异常
  */
 
 /**
@@ -21,7 +21,7 @@ use RuntimeException as PhpRuntimeException;
 
 /**
  * Thrown to indicate that an error occurred while attempting to hash a namespace and name
- * 抛出以指示在尝试散列命名空间和名称时发生错误
+ * 抛出以指示在尝试散列命名空间和名称时发生错误。
  */
 class NameException extends PhpRuntimeException implements UuidExceptionInterface
 {

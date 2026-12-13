@@ -27,9 +27,10 @@ class FirstFindingVisitor extends NodeVisitorAbstract {
 
     /**
      * Get found node satisfying the filter callback.
-	 * 获取满足过滤器回调的找到节点
+	 * 获取满足过滤器回调的找到节点。
      *
      * Returns null if no node satisfies the filter callback.
+	 * 如果没有节点满足过滤器回调，则返回null。
      *
      * @return null|Node Found node (or null if not found)
      */

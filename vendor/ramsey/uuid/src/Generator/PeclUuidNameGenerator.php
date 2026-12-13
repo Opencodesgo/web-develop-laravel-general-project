@@ -27,7 +27,7 @@ use function uuid_parse;
 
 /**
  * PeclUuidNameGenerator generates strings of binary data from a namespace and a name, using ext-uuid
- * PeclUuidNameGenerator 使用ext-uuid从名称空间和名称生成二进制数据字符串
+ * PeclUuidNameGenerator 使用ext-uuid从名称空间和名称生成二进制数据字符串。
  *
  * @link https://pecl.php.net/package/uuid ext-uuid
  */

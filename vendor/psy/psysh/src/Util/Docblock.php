@@ -31,6 +31,7 @@ class Docblock
      * Tags in the docblock that have a whitespace-delimited number of parameters
      * (such as `@param type var desc` and `@return type desc`) and the names of
      * those parameters.
+	 * 文档块中带有以空白分隔的参数数量（例如 `@param type var desc` 和 `@return type desc`）以及这些参数名称的标签。
      *
      * @var array
      */
@@ -56,6 +57,7 @@ class Docblock
      *
      * The array has keys which are the tag names (excluding the @) and values
      * that are arrays, each of which is an entry for the tag.
+	 * 数组有一个标记名称(不包括@)的键和数组的值,每个数组都是标记的条目。
      *
      * In the case where the tag name is defined in {@see DocBlock::$vectors} the
      * value within the tag-value array is an array in itself with keys as
@@ -114,22 +116,26 @@ class Docblock
     protected static function prefixLength(array $lines): int
     {
         // find only lines with interesting things
+		// 只找有有趣内容的行
         $lines = \array_filter($lines, function ($line) {
             return \substr($line, \strspn($line, "* \t\n\r\0\x0B"));
         });
 
         // if we sort the lines, we only have to compare two items
+		// 如果我们对行进行排序，我们只需要比较两个项。
         \sort($lines);
 
         $first = \reset($lines);
         $last = \end($lines);
 
         // Special case for single-line comments
+		// 单行注释的特殊情况
         if (\count($lines) === 1) {
             return \strspn($first, "* \t\n\r\0\x0B");
         }
 
         // find the longest common substring
+		// 找到最长的公共子串
         $count = \min(\strlen($first), \strlen($last));
         for ($i = 0; $i < $count; $i++) {
             if ($first[$i] !== $last[$i]) {
@@ -149,12 +155,15 @@ class Docblock
     protected function parseComment(string $comment)
     {
         // Strip the opening and closing tags of the docblock
+		// 剥离docblock的开始和结束标记
         $comment = \substr($comment, 3, -2);
 
         // Split into arrays of lines
+		// 分割成行数组
         $comment = \array_filter(\preg_split('/\r?\n\r?/', $comment));
 
         // Trim asterisks and whitespace from the beginning and whitespace from the end of lines
+		// 从行首和行尾修剪星号和空白
         $prefixLength = self::prefixLength($comment);
         $comment = \array_map(function ($line) use ($prefixLength) {
             return \rtrim(\substr($line, $prefixLength));
@@ -175,19 +184,23 @@ class Docblock
         }
 
         // Parse the blocks
+		// 解析数据块
         foreach ($blocks as $block => $body) {
             $body = \trim(\implode("\n", $body));
 
             if ($block === 0 && !self::isTagged($body)) {
                 // This is the description block
+				// 这是描述块
                 $this->desc = $body;
             } else {
                 // This block is tagged
+				// 这个块被标记
                 $tag = \substr(self::strTag($body), 1);
                 $body = \ltrim(\substr($body, \strlen($tag) + 2));
 
                 if (isset(self::$vectors[$tag])) {
                     // The tagged block is a vector
+					// 标记的块是一个向量
                     $count = \count(self::$vectors[$tag]);
                     if ($body) {
                         $parts = \preg_split('/\s+/', $body, $count);
@@ -196,6 +209,7 @@ class Docblock
                     }
 
                     // Default the trailing values
+					// 默认尾随值
                     $parts = \array_pad($parts, $count, null);
 
                     // Store as a mapped array

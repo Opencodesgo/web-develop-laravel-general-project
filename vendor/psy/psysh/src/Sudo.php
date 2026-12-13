@@ -17,6 +17,7 @@ namespace Psy;
 /**
  * Helpers for bypassing visibility restrictions, mostly used in code generated
  * by the `sudo` command.
+ * 用于绕过可见性限制的辅助工具，主要用于由 `sudo` 命令生成的代码中。
  */
 class Sudo
 {

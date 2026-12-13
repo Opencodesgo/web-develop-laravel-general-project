@@ -246,6 +246,8 @@ final class RawCodeCoverageData
      * e.g. a class definition, that line cannot be invoked from a test and results in confusing coverage. This engine
      * implementation detail therefore needs to be masked which is done here by simply ensuring that all empty lines
      * are skipped over for coverage purposes.
+	 * 在文件的末尾,PHP解释器总是看到一个隐式返回。如果这发生在一个文件中,例如一个类定义,那么这一行不能从测试中调用,并导致混淆覆盖。
+	 * 因此,这个引擎实现的细节需要被蒙面,它是通过确保所有的空行被跳过的覆盖目的来完成的。
      *
      * @see https://github.com/sebastianbergmann/php-code-coverage/issues/799
      */

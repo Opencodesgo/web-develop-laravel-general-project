@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，Time Trait
+ */
 
 /**
  * This file is part of the ramsey/uuid library
@@ -25,6 +28,7 @@ use const STR_PAD_LEFT;
 
 /**
  * Provides common functionality for getting the time from a time-based UUID
+ * 提供从基于时间的UUID获取时间的常用功能。
  *
  * @immutable
  */
@@ -32,6 +36,7 @@ trait TimeTrait
 {
     /**
      * Returns a DateTimeInterface object representing the timestamp associated with the UUID
+	 * 返回一个DateTimeInterface对象，表示与UUID关联的时间戳。
      *
      * @return DateTimeImmutable A PHP DateTimeImmutable instance representing the timestamp of a time-based UUID
      */

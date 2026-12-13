@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，模拟对象，构建器，Identity
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -16,6 +21,7 @@ interface Identity
 {
     /**
      * Sets the identification of the expectation to $id.
+	 * 将期望的标识设置为$id
      *
      * @note The identifier is unique per mock object.
      *

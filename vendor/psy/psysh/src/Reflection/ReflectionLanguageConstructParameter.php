@@ -19,6 +19,7 @@ namespace Psy\Reflection;
  * 一个假的ReflectionParameter，但用于语言构造参数。
  *
  * It stubs out all the important bits and returns whatever was passed in $opts.
+ * 它剔除所有重要的位，并返回在$ options中传递的内容。
  */
 class ReflectionLanguageConstructParameter extends \ReflectionParameter
 {
@@ -113,9 +114,10 @@ class ReflectionLanguageConstructParameter extends \ReflectionParameter
 
     /**
      * Is the param passed by reference?
-	 * 参数是通过引用传递的吗
+	 * 参数是通过引用传递的吗?
      *
      * (I don't think this is true for anything we need to fake a param for)
+	 * （我不认为这是正确的，我们需要一个参数）。
      *
      * @return bool
      */

@@ -57,7 +57,7 @@ class Specificity
     /**
      * Returns -1 if the object specificity is lower than the argument,
      * 0 if they are equal, and 1 if the argument is lower.
-	 * 如果对象特异性低于参数，则返回-1；
+	 * 如果对象特异性低于参数，则返回-1；如果它们相等，则为0，如果参数更小，则为1。
      */
     public function compareTo(self $specificity): int
     {

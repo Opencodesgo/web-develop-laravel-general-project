@@ -35,7 +35,7 @@ use const STR_PAD_LEFT;
 
 /**
  * Nonstandard UUID fields do not conform to the RFC 9562 (formerly RFC 4122) standard
- * 非标准UUID字段不符合RFC 9562（以前的RFC 4122）标准
+ * 非标准UUID字段不符合RFC 9562（以前的RFC 4122）标准。
  *
  * Since some systems may create nonstandard UUIDs, this implements the {@see FieldsInterface}, so that functionality of
  * a nonstandard UUID is not degraded, in the event these UUIDs are expected to contain RFC 9562 (formerly RFC 4122) fields.

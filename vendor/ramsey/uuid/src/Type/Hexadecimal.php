@@ -26,7 +26,7 @@ use function substr;
 
 /**
  * A value object representing a hexadecimal number
- * 表示十六进制数的值对象
+ * 表示十六进制数的值对象。
  *
  * This class exists for type-safety purposes, to ensure that hexadecimal numbers returned from ramsey/uuid methods as
  * strings are truly hexadecimal and not some other kind of string.

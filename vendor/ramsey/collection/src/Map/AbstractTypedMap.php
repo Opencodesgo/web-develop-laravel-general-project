@@ -24,6 +24,7 @@ use Ramsey\Collection\Tool\ValueToStringTrait;
 /**
  * This class provides a basic implementation of `TypedMapInterface`, to
  * minimize the effort required to implement this interface.
+ * 该类提供了 `TypedMapInterface` 的基本实现，以尽量减少实现该接口所需的努力。
  *
  * @template K of array-key
  * @template T

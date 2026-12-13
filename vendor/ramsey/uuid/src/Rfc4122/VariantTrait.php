@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，VariantTrait
+ */
 
 /**
  * This file is part of the ramsey/uuid library

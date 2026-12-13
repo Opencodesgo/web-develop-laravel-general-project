@@ -19,6 +19,7 @@ namespace Ramsey\Collection\Map;
 
 /**
  * A `TypedMap` represents a map of elements where key and value are typed.
+ * TypedMap表示键和值被键入的元素的映射。
  *
  * Each element is identified by a key with defined type and a value of defined
  * type. The keys of the map must be unique. The values on the map can be

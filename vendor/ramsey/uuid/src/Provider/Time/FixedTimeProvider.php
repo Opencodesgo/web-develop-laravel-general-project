@@ -35,6 +35,7 @@ class FixedTimeProvider implements TimeProviderInterface
 
     /**
      * Sets the `usec` component of the time
+	 * 设置时间的‘ usec ’组件
      *
      * @param IntegerObject | int | string $value The `usec` value to set
      */
@@ -45,6 +46,7 @@ class FixedTimeProvider implements TimeProviderInterface
 
     /**
      * Sets the `sec` component of the time
+	 * 设置时间的“秒”组件
      *
      * @param IntegerObject | int | string $value The `sec` value to set
      */

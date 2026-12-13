@@ -23,7 +23,7 @@ use Ramsey\Uuid\Type\Integer as IntegerObject;
 
 /**
  * GenericNumberConverter uses the provided calculator to convert decimal numbers to and from hexadecimal values
- * GenericNumberConverter 使用提供的计算器将十进制数与十六进制值进行转换
+ * GenericNumberConverter 使用提供的计算器将十进制数与十六进制值进行转换。
  *
  * @immutable
  */

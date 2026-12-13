@@ -22,6 +22,7 @@ use Ramsey\Uuid\UuidInterface;
 /**
  * A name generator generates strings of binary data created by hashing together a namespace with a name, according to a
  * hashing algorithm
+ * 名称生成器根据哈希算法，将命名空间与名称进行哈希组合，生成二进制数据字符串。
  */
 interface NameGeneratorInterface
 {

@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，Backtrace，参数，缩减，时间参数呈现
+ * Spatie，Backtrace，参数，缩减，时间参数减少
  */
 
 namespace Spatie\Backtrace\Arguments\Reducers;

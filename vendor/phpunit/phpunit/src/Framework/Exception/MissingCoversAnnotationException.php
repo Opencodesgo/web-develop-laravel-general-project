@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，缺失封面注释异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *

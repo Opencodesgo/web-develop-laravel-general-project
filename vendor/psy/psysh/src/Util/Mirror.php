@@ -35,6 +35,7 @@ class Mirror
      *
      * Optionally, pass a $filter param to restrict the types of members checked. For example, to only Reflectors for
      * static properties and constants, pass:
+	 * 可选地，传入 $filter 参数以限制要检查的成员类型。例如，如果只想检查静态属性和常量的反射器，请传入：
      *
      *    $filter = Mirror::CONSTANT | Mirror::STATIC_PROPERTY
      *
@@ -140,6 +141,7 @@ class Mirror
             $chunks = \explode('\\', \strtolower($name));
 
             // the last one is the function or class or whatever...
+			// 最后一个是函数或类之类的...
             \array_pop($chunks);
 
             while (!empty($chunks)) {

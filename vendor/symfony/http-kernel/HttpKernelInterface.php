@@ -40,6 +40,7 @@ interface HttpKernelInterface
      *
      * When $catch is true, the implementation must catch all exceptions
      * and do its best to convert them to a Response instance.
+	 * 当 $catch 为 true 时，实现必须捕获所有异常，并尽最大努力将其转换为 Response 实例。
      *
      * @param int  $type  The type of the request
      *                    (one of HttpKernelInterface::MAIN_REQUEST or HttpKernelInterface::SUB_REQUEST)

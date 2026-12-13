@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，LaravelIgnition，异常，Flare
+ * Spatie，LaravelIgnition，门面，Flare
  */
 
 namespace Spatie\LaravelIgnition\Facades;

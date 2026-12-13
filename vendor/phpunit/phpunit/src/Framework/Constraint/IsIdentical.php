@@ -44,6 +44,7 @@ final class IsIdentical extends Constraint
      *
      * If $returnResult is set to false (the default), an exception is thrown
      * in case of a failure. null is returned otherwise.
+	 * 如果将$ returnResult设置为false(默认值),则在失败时抛出异常。否则返回null。
      *
      * If $returnResult is true, the result of the evaluation is returned as
      * a boolean value instead: true in case of success, false in case of a
@@ -64,6 +65,7 @@ final class IsIdentical extends Constraint
             $f = null;
 
             // if both values are strings, make sure a diff is generated
+			// 如果两个值都是字符串，请确保生成一个diff。
             if (is_string($this->value) && is_string($other)) {
                 $f = new ComparisonFailure(
                     $this->value,
@@ -74,6 +76,7 @@ final class IsIdentical extends Constraint
             }
 
             // if both values are array, make sure a diff is generated
+			// 如果两个值都是数组，请确保生成diff。
             if (is_array($this->value) && is_array($other)) {
                 $f = new ComparisonFailure(
                     $this->value,
@@ -91,6 +94,7 @@ final class IsIdentical extends Constraint
 
     /**
      * Returns a string representation of the constraint.
+	 * 返回约束的字符串表示形式
      *
      * @throws InvalidArgumentException
      */
@@ -106,6 +110,7 @@ final class IsIdentical extends Constraint
 
     /**
      * Returns the description of the failure.
+	 * 返回失败的描述。
      *
      * The beginning of failure messages is "Failed asserting that" in most
      * cases. This method should return the second part of that sentence.

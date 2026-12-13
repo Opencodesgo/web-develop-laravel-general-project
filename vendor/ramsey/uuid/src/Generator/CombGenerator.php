@@ -31,7 +31,7 @@ use const STR_PAD_LEFT;
 
 /**
  * CombGenerator generates COMBs (combined UUID/timestamp)
- * CombGenerator 生成COMBs（组合UUID/时间戳）
+ * CombGenerator 生成COMBs（组合UUID/时间戳）。
  *
  * The CombGenerator, when used with the StringCodec (and, by proxy, the TimestampLastCombCodec) or the
  * TimestampFirstCombCodec, combines the current timestamp with a UUID (hence the name "COMB"). The timestamp either

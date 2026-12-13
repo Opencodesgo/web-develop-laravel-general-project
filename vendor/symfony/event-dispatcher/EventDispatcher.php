@@ -23,6 +23,7 @@ use Symfony\Component\EventDispatcher\Debug\WrappedListener;
  *
  * Listeners are registered on the manager and events are dispatched through the
  * manager.
+ * 监听器在管理器上注册，事件通过管理器分发。
  *
  * @author Guilherme Blanco <guilhermeblanco@hotmail.com>
  * @author Jonathan Wage <jonwage@gmail.com>
@@ -207,6 +208,7 @@ class EventDispatcher implements EventDispatcherInterface
      *
      * This method can be overridden to add functionality that is executed
      * for each listener.
+	 * 可以覆盖此方法，以添加针对每个监听器执行的功能。
      *
      * @param callable[] $listeners The event listeners
      * @param string     $eventName The name of the event to dispatch

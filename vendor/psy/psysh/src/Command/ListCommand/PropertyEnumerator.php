@@ -28,17 +28,20 @@ class PropertyEnumerator extends Enumerator
     protected function listItems(InputInterface $input, ?\Reflector $reflector = null, $target = null): array
     {
         // only list properties when a Reflector is present.
+		// 仅在存在反射器时列出属性
 
         if ($reflector === null) {
             return [];
         }
 
         // We can only list properties on actual class (or object) reflectors.
+		// 我们只能在实际的类（或对象）反射器上列出属性
         if (!$reflector instanceof \ReflectionClass) {
             return [];
         }
 
         // only list properties if we are specifically asked
+		// 只有在被特别要求时才列出属性
         if (!$input->getOption('properties')) {
             return [];
         }
@@ -161,6 +164,7 @@ class PropertyEnumerator extends Enumerator
 
         // If $target is a class or trait (try to) get the default
         // value for the property.
+		// 如果 $target 是类或特性，则（尝试）获取该属性的默认值。
         if (!\is_object($target)) {
             try {
                 $refl = new \ReflectionClass($target);

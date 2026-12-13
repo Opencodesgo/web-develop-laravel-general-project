@@ -74,6 +74,7 @@ class RequirePass extends CodeCleanerPass
 	 * 运行时验证$file可以解析为包含路径。
      *
      * If $file can be resolved, return $file. Otherwise throw a fatal error exception.
+	 * 如果需要解决$文件,则返回$ file。否则会抛出一个致命的错误异常。
      *
      * If $file collides with a path in the currently running PsySH phar, it will be resolved
      * relative to the include path, to prevent PHP from grabbing the phar version of the file.

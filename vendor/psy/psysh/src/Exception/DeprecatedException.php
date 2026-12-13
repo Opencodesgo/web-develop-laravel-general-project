@@ -21,4 +21,5 @@ namespace Psy\Exception;
 class DeprecatedException extends RuntimeException
 {
     // This space intentionally left blank.
+	// 这个空间故意留下空白
 }

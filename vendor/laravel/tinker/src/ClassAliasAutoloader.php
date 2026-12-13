@@ -1,4 +1,7 @@
 <?php
+/**
+ * Laravel，Tinker，类别名自动加载器
+ */
 
 namespace Laravel\Tinker;
 
@@ -9,6 +12,7 @@ class ClassAliasAutoloader
 {
     /**
      * The shell instance.
+	 * shell实例
      *
      * @var \Psy\Shell
      */
@@ -16,6 +20,7 @@ class ClassAliasAutoloader
 
     /**
      * All of the discovered classes.
+	 * 所有的发现类
      *
      * @var array
      */
@@ -23,6 +28,7 @@ class ClassAliasAutoloader
 
     /**
      * Path to the vendor directory.
+	 * 通往供应商目录的路径
      *
      * @var string
      */
@@ -30,6 +36,7 @@ class ClassAliasAutoloader
 
     /**
      * Explicitly included namespaces/classes.
+	 * 明确地包括名称空间/类
      *
      * @var \Illuminate\Support\Collection
      */
@@ -37,6 +44,7 @@ class ClassAliasAutoloader
 
     /**
      * Excluded namespaces/classes.
+	 * 排除了名称空间/类
      *
      * @var \Illuminate\Support\Collection
      */
@@ -44,6 +52,7 @@ class ClassAliasAutoloader
 
     /**
      * Register a new alias loader instance.
+	 * 注册一个新的别名加载器实例
      *
      * @param  \Psy\Shell  $shell
      * @param  string  $classMapPath

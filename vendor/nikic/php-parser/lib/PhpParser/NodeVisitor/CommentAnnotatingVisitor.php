@@ -30,6 +30,7 @@ class CommentAnnotatingVisitor extends NodeVisitorAbstract {
 
         // Collect positions of comments. We use this to avoid traversing parts of the AST where
         // there are no comments.
+		// 收集评论的位置。我们使用此方法来避免遍历那些没有评论的AST部分。
         foreach ($tokens as $i => $token) {
             if ($token->id === \T_COMMENT || $token->id === \T_DOC_COMMENT) {
                 $this->commentPositions[] = $i;
@@ -41,6 +42,7 @@ class CommentAnnotatingVisitor extends NodeVisitorAbstract {
         $nextCommentPos = current($this->commentPositions);
         if ($nextCommentPos === false) {
             // No more comments.
+			// 没有更多的评论
             return self::STOP_TRAVERSAL;
         }
 
@@ -78,6 +80,7 @@ class CommentAnnotatingVisitor extends NodeVisitorAbstract {
         $endPos = $node->getEndTokenPos();
         if ($nextCommentPos > $endPos) {
             // Skip children if there are no comments located inside this node.
+			// 如果在这个节点中没有任何注释,请跳过子。
             $this->pos = $endPos;
             return self::DONT_TRAVERSE_CHILDREN;
         }

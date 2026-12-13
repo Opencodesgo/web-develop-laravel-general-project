@@ -168,6 +168,7 @@ class Cookie
     private static function expiresTimestamp(int|string|\DateTimeInterface $expire = 0): int
     {
         // convert expiration time to a Unix timestamp
+		// 将过期时间转换为Unix时间戳
         if ($expire instanceof \DateTimeInterface) {
             $expire = $expire->format('U');
         } elseif (!is_numeric($expire)) {
@@ -378,6 +379,7 @@ class Cookie
 
     /**
      * Checks whether the cookie should only be transmitted over a secure HTTPS connection from the client.
+	 * 检查cookie是否只能通过安全的HTTPS连接从客户端传输
      */
     public function isSecure(): bool
     {

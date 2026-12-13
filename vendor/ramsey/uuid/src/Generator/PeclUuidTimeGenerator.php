@@ -24,7 +24,7 @@ use const UUID_TYPE_TIME;
 
 /**
  * PeclUuidTimeGenerator generates strings of binary data for time-base UUIDs, using ext-uuid
- * PeclUuidTimeGenerator 使用ext-uuid为基于时间的uuid生成二进制数据字符串
+ * PeclUuidTimeGenerator 使用ext-uuid为基于时间的uuid生成二进制数据字符串。
  *
  * @link https://pecl.php.net/package/uuid ext-uuid
  */

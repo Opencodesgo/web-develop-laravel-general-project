@@ -91,6 +91,7 @@ final class ErrorHandler
     {
         /*
          * Do not raise an exception when the error suppression operator (@) was used.
+		 * 在使用错误抑制操作符(@)时,不要引发异常。
          *
          * @see https://github.com/sebastianbergmann/phpunit/issues/3739
          */

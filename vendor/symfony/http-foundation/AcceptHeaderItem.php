@@ -16,6 +16,7 @@ namespace Symfony\Component\HttpFoundation;
 
 /**
  * Represents an Accept-* header item.
+ * 表示Accept-*报头项。
  *
  * @author Jean-François Simon <contact@jfsimon.fr>
  */

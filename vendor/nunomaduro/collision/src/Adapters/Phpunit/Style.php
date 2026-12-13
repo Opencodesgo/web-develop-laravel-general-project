@@ -51,6 +51,7 @@ final class Style
 
     /**
      * Prints the content similar too:.
+	 * 打印内容也类似:。
      *
      * ```
      *    PASS  Unit\ExampleTest
@@ -85,6 +86,7 @@ final class Style
 
     /**
      * Prints the content similar too:.
+	 * 打印内容也类似：。
      *
      * ```
      *    PASS  Unit\ExampleTest
@@ -174,6 +176,7 @@ final class Style
     /**
      * Displays the error using Collision's writer
      * and terminates with exit code === 1.
+	 * 使用 Collision 的写入器显示错误，并以退出码 === 1 结束。
      */
     public function writeError(Throwable $throwable): void
     {

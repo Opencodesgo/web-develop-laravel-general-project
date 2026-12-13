@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，模拟对象，Stub，Stub
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -20,6 +25,7 @@ interface Stub extends SelfDescribing
     /**
      * Fakes the processing of the invocation $invocation by returning a
      * specific value.
+	 * 通过返回特定值来模拟对调用 $invocation 的处理
      *
      * @param Invocation $invocation The invocation which was mocked and matched by the current method and argument matchers
      */

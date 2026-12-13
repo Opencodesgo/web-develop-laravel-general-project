@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，Console，输入，输入
+ * Symfony，Component，Console，输入，Input
  */
 
 /*

@@ -21,7 +21,7 @@ use RuntimeException as PhpRuntimeException;
 
 /**
  * Thrown to indicate that the source of time encountered an error
- * 抛出以指示时间源遇到错误
+ * 抛出以指示时间源遇到错误。
  */
 class TimeSourceException extends PhpRuntimeException implements UuidExceptionInterface
 {

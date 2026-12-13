@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Diff，Differ
+ */
+
 /*
  * This file is part of sebastian/diff.
  *
@@ -78,6 +83,7 @@ final class Differ
 
     /**
      * Returns the diff between two arrays or strings as string.
+	 * 返回两个数组或字符串作为字符串之间的diff
      *
      * @param array|string $from
      * @param array|string $to
@@ -95,6 +101,7 @@ final class Differ
 
     /**
      * Returns the diff between two arrays or strings as array.
+	 * 返回两个数组或字符串作为数组之间的diff。
      *
      * Each array element contains two elements:
      *   - [0] => mixed $token
@@ -174,6 +181,7 @@ final class Differ
 
     /**
      * Casts variable to string if it is not a string or array.
+	 * 如果不是字符串或数组,将变量转换为字符串。
      *
      * @return array|string
      */
@@ -188,6 +196,7 @@ final class Differ
 
     /**
      * Checks if input is string, if so it will split it line-by-line.
+	 * 如果输入是字符串,则检查它是否会将其分割成一行。
      */
     private function splitStringByLines(string $input): array
     {
@@ -211,6 +220,7 @@ final class Differ
 
     /**
      * Calculates the estimated memory footprint for the DP-based method.
+	 * 计算基于dpc的方法的内存内存占用
      *
      * @return float|int
      */
@@ -223,6 +233,7 @@ final class Differ
 
     /**
      * Returns true if line ends don't match in a diff.
+	 * 如果线结束不匹配,返回true。
      */
     private function detectUnmatchedLineEndings(array $diff): bool
     {
@@ -242,6 +253,7 @@ final class Differ
         }
 
         // if either input or output is a single line without breaks than no warning should be raised
+		// 如果输入或输出是单行,而不中断,则不应提出警告。
         if (['' => true] === $newLineBreaks || ['' => true] === $oldLineBreaks) {
             return false;
         }

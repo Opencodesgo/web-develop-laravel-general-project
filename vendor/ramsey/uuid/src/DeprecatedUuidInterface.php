@@ -22,7 +22,7 @@ use Ramsey\Uuid\Converter\NumberConverterInterface;
 
 /**
  * This interface encapsulates deprecated methods for ramsey/uuid
- * 这个接口封装了ramsey/uuid的已弃用方法
+ * 这个接口封装了ramsey/uuid的已弃用方法。
  *
  * @immutable
  */

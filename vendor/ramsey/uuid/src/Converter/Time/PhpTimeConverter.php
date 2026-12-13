@@ -39,6 +39,7 @@ use const STR_PAD_RIGHT;
 /**
  * PhpTimeConverter uses built-in PHP functions and standard math operations available to the PHP programming language
  * to provide facilities for converting parts of time into representations that may be used in UUIDs
+ * PhpTimeConverter 使用 PHP 编程语言内置的 PHP 函数和标准数学运算，提供将时间各部分转换为可用于 UUID 的表示形式的相关功能。
  *
  * @immutable
  */
@@ -46,17 +47,19 @@ class PhpTimeConverter implements TimeConverterInterface
 {
     /**
      * The number of 100-nanosecond intervals from the Gregorian calendar epoch to the Unix epoch.
-	 * 从公历历纪元到Unix纪元的100纳秒间隔数。
+	 * 从公历历纪元到Unix纪元的100纳秒间隔数
      */
     private const GREGORIAN_TO_UNIX_INTERVALS = 0x01b21dd213814000;
 
     /**
      * The number of 100-nanosecond intervals in one second.
+	 * 一秒钟内100纳秒间隔的次数
      */
     private const SECOND_INTERVALS = 10_000_000;
 
     /**
      * The number of 100-nanosecond intervals in one microsecond.
+	 * 一微秒内100纳秒间隔的次数
      */
     private const MICROSECOND_INTERVALS = 10;
 

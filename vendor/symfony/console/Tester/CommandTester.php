@@ -19,7 +19,7 @@ use Symfony\Component\Console\Input\ArrayInput;
 
 /**
  * Eases the testing of console commands.
- * 简化控制台命令的测试
+ * 简化控制台命令的测试。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  * @author Robin Chalas <robin.chalas@gmail.com>
@@ -40,6 +40,7 @@ class CommandTester
 	 * 执行命令。
      *
      * Available execution options:
+	 * 可用的执行选项：
      *
      *  * interactive:               Sets the input interactive flag
      *  * decorated:                 Sets the output decorated flag
@@ -65,6 +66,7 @@ class CommandTester
 
         $this->input = new ArrayInput($input);
         // Use an in-memory input stream even if no inputs are set so that QuestionHelper::ask() does not rely on the blocking STDIN.
+		// 即使没有设置输入，也要使用内存中的输入流，这样QuestionHelper::ask（）就不会依赖于阻塞的STDIN。
         $this->input->setStream(self::createStream($this->inputs));
 
         if (isset($options['interactive'])) {

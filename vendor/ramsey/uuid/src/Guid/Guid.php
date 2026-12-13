@@ -24,7 +24,7 @@ use Ramsey\Uuid\Uuid;
 
 /**
  * Guid represents a UUID with "native" (little-endian) byte order
- * Guid表示具有“本地”（小端）字节顺序的UUID
+ * Guid表示具有“本地”（小端）字节顺序的UUID。
  *
  * From Wikipedia:
  *

@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Diff，输出，唯一输出生成器
+ */
+
 /*
  * This file is part of sebastian/diff.
  *
@@ -19,6 +24,7 @@ use SebastianBergmann\Diff\Differ;
 /**
  * Builds a diff string representation in a loose unified diff format
  * listing only changes lines. Does not include line numbers.
+ * 在一个松散的统一diff格式列表中构建一个diff字符串表示只更改行。不包括行号。
  */
 final class DiffOnlyOutputBuilder implements DiffOutputBuilderInterface
 {

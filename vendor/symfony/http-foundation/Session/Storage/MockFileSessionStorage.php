@@ -112,6 +112,7 @@ class MockFileSessionStorage extends MockArraySessionStorage
 
         // this is needed when the session object is re-used across multiple requests
         // in functional tests.
+		// 在功能测试中，当会话对象在多个请求之间被重复使用时，就需要这样做。
         $this->started = false;
     }
 

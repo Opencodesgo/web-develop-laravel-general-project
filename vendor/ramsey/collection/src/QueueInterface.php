@@ -106,7 +106,7 @@ interface QueueInterface extends ArrayInterface
     /**
      * Ensures that this queue contains the specified element (optional
      * operation).
-	 * 确保该队列包含指定的元素(可选操作)。
+	 * 确保该队列包含指定元素（可选操作）。
      *
      * Returns `true` if this queue changed as a result of the call. (Returns
      * `false` if this queue does not permit duplicates and already contains the
@@ -154,6 +154,7 @@ interface QueueInterface extends ArrayInterface
     /**
      * Inserts the specified element into this queue if it is possible to do so
      * immediately without violating capacity restrictions.
+	 * 如果可以在不违反容量限制的情况下立即插入，则将该指定元素插入此队列。
      *
      * When using a capacity-restricted queue, this method is generally
      * preferable to `add()`, which can fail to insert an element only by
@@ -170,6 +171,7 @@ interface QueueInterface extends ArrayInterface
     /**
      * Retrieves, but does not remove, the head of this queue, or returns `null`
      * if this queue is empty.
+	 * 获取但不移除此队列的队头元素；如果此队列为空，则返回 `null`。
      *
      * @see self::element()
      *
@@ -180,6 +182,7 @@ interface QueueInterface extends ArrayInterface
     /**
      * Retrieves and removes the head of this queue, or returns `null`
      * if this queue is empty.
+	 * 获取并移除此队列的队头元素；如果此队列为空，则返回 `null`。
      *
      * @see self::remove()
      *

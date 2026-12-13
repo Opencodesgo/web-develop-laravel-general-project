@@ -48,6 +48,7 @@ final class Iterator implements RecursiveIterator
 
     /**
      * Checks if there is a current element after calls to rewind() or next().
+	 * 在调用rewind（）或next（）后检查是否存在当前元素
      */
     public function valid(): bool
     {
@@ -56,6 +57,7 @@ final class Iterator implements RecursiveIterator
 
     /**
      * Returns the key of the current element.
+	 * 返回当前元素的键
      */
     public function key(): int
     {
@@ -64,6 +66,7 @@ final class Iterator implements RecursiveIterator
 
     /**
      * Returns the current element.
+	 * 返回当前元素
      */
     public function current(): ?AbstractNode
     {
@@ -72,6 +75,7 @@ final class Iterator implements RecursiveIterator
 
     /**
      * Moves forward to next element.
+	 * 向前移动到下一个元素
      */
     public function next(): void
     {
@@ -80,6 +84,7 @@ final class Iterator implements RecursiveIterator
 
     /**
      * Returns the sub iterator for the current element.
+	 * 返回当前元素的子迭代器
      */
     public function getChildren(): self
     {
@@ -88,6 +93,7 @@ final class Iterator implements RecursiveIterator
 
     /**
      * Checks whether the current element has children.
+	 * 检查当前元素是否有子元素
      */
     public function hasChildren(): bool
     {

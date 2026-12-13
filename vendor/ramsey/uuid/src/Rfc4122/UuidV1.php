@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，UuidV1
+ */
 
 /**
  * This file is part of the ramsey/uuid library
@@ -23,6 +26,7 @@ use Ramsey\Uuid\Uuid;
 
 /**
  * Gregorian time, or version 1, UUIDs include timestamp, clock sequence, and node values, combined into a 128-bit unsigned integer
+ * 公历时间，或版本1，uuid包括时间戳、时钟序列和节点值，它们组合成一个128位无符号整数。
  *
  * @link https://www.rfc-editor.org/rfc/rfc9562#section-5.1 RFC 9562, 5.1. UUID Version 1
  *
@@ -34,6 +38,7 @@ final class UuidV1 extends Uuid implements UuidInterface
 
     /**
      * Creates a version 1 (Gregorian time) UUID
+	 * 创建版本1（公历时间）UUID
      *
      * @param Rfc4122FieldsInterface $fields The fields from which to construct a UUID
      * @param NumberConverterInterface $numberConverter The number converter to use for converting hex values to/from integers

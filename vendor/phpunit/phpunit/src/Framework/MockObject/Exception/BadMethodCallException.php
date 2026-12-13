@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，模拟对象，错误方法调用异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *

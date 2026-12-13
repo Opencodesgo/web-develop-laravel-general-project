@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Switch_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -12,6 +16,7 @@ class Switch_ extends Node\Stmt {
 
     /**
      * Constructs a case node.
+	 * 构造一个案例节点
      *
      * @param Node\Expr $cond Condition
      * @param Case_[] $cases Case list

@@ -22,7 +22,7 @@ use Symfony\Component\Console\Input\InputOption;
 
 /**
  * JSON descriptor.
- * Json 描述符
+ * Json 描述符。
  *
  * @author Jean-François Simon <contact@jfsimon.fr>
  *

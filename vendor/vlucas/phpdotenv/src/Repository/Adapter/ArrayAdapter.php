@@ -45,6 +45,7 @@ final class ArrayAdapter implements AdapterInterface
 
     /**
      * Read an environment variable, if it exists.
+	 * 读取环境变量,如果存在的话。
      *
      * @param non-empty-string $name
      *
@@ -57,6 +58,7 @@ final class ArrayAdapter implements AdapterInterface
 
     /**
      * Write to an environment variable, if possible.
+	 * 如果可能的话,写入环境变量。
      *
      * @param non-empty-string $name
      * @param string           $value
@@ -72,6 +74,7 @@ final class ArrayAdapter implements AdapterInterface
 
     /**
      * Delete an environment variable, if possible.
+	 * 如果可能的话,删除一个环境变量。
      *
      * @param non-empty-string $name
      *

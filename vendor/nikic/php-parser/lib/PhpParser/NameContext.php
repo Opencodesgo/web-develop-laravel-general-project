@@ -38,6 +38,7 @@ class NameContext {
 	 * 启动一个新的命名空间。
      *
      * This also resets the alias table.
+	 * 这也会重置别名表。
      *
      * @param Name|null $namespace Null is the global namespace
      */
@@ -109,6 +110,7 @@ class NameContext {
      */
     public function getResolvedName(Name $name, int $type): ?Name {
         // don't resolve special class names
+		// 不要解析特殊的类名
         if ($type === Stmt\Use_::TYPE_NORMAL && $name->isSpecialClassName()) {
             if (!$name->isUnqualified()) {
                 $this->errorHandler->handleError(new Error(
@@ -120,11 +122,13 @@ class NameContext {
         }
 
         // fully qualified names are already resolved
+		// 已经解析了完全限定的名称
         if ($name->isFullyQualified()) {
             return $name;
         }
 
         // Try to resolve aliases
+		// 尝试解析别名
         if (null !== $resolvedName = $this->resolveAlias($name, $type)) {
             return $resolvedName;
         }
@@ -132,10 +136,12 @@ class NameContext {
         if ($type !== Stmt\Use_::TYPE_NORMAL && $name->isUnqualified()) {
             if (null === $this->namespace) {
                 // outside of a namespace unaliased unqualified is same as fully qualified
+				// 在名称空间之外，未使用别名的不限定与完全限定相同。
                 return new FullyQualified($name, $name->getAttributes());
             }
 
             // Cannot resolve statically
+			// 无法静态解析
             return null;
         }
 
@@ -157,7 +163,7 @@ class NameContext {
 
     /**
      * Get possible ways of writing a fully qualified name (e.g., by making use of aliases).
-	 * 了解编写完全限定名的可能方法（例如，通过使用别名）
+	 * 了解编写完全限定名的可能方法（例如，通过使用别名）。
      *
      * @param string $name Fully-qualified name (without leading namespace separator)
      * @param Stmt\Use_::TYPE_* $type One of Stmt\Use_::TYPE_*
@@ -175,17 +181,20 @@ class NameContext {
         }
 
         // Collect possible ways to write this name, starting with the fully-qualified name
+		// 收集该名称的可能写法，从完全限定名称开始。
         $possibleNames = [new FullyQualified($name)];
 
         if (null !== $nsRelativeName = $this->getNamespaceRelativeName($name, $lcName, $type)) {
             // Make sure there is no alias that makes the normally namespace-relative name
             // into something else
+			// 确保没有别名会将通常相对于命名空间的名称变为其他内容。
             if (null === $this->resolveAlias($nsRelativeName, $type)) {
                 $possibleNames[] = $nsRelativeName;
             }
         }
 
         // Check for relevant namespace use statements
+		// 检查相关的名称空间使用语句
         foreach ($this->origAliases[Stmt\Use_::TYPE_NORMAL] as $alias => $orig) {
             $lcOrig = $orig->toLowerString();
             if (0 === strpos($lcName, $lcOrig . '\\')) {
@@ -194,15 +203,18 @@ class NameContext {
         }
 
         // Check for relevant type-specific use statements
+		// 检查相关的特定于类型的use语句
         foreach ($this->origAliases[$type] as $alias => $orig) {
             if ($type === Stmt\Use_::TYPE_CONSTANT) {
                 // Constants are complicated-sensitive
+				// 常量是复杂敏感的
                 $normalizedOrig = $this->normalizeConstName($orig->toString());
                 if ($normalizedOrig === $this->normalizeConstName($name)) {
                     $possibleNames[] = new Name($alias);
                 }
             } else {
                 // Everything else is case-insensitive
+				// 其他内容不区分大小写
                 if ($orig->toLowerString() === $lcName) {
                     $possibleNames[] = new Name($alias);
                 }
@@ -243,6 +255,7 @@ class NameContext {
 
         if ($name->isQualified()) {
             // resolve aliases for qualified names, always against class alias table
+			// 解析限定名的别名，总是针对类别名表。
             $checkName = strtolower($firstPart);
             if (isset($this->aliases[Stmt\Use_::TYPE_NORMAL][$checkName])) {
                 $alias = $this->aliases[Stmt\Use_::TYPE_NORMAL][$checkName];
@@ -250,6 +263,7 @@ class NameContext {
             }
         } elseif ($name->isUnqualified()) {
             // constant aliases are case-sensitive, function aliases case-insensitive
+			// 常量别名区分大小写，函数别名不区分大小写。
             $checkName = $type === Stmt\Use_::TYPE_CONSTANT ? $firstPart : strtolower($firstPart);
             if (isset($this->aliases[$type][$checkName])) {
                 // resolve unqualified aliases
@@ -269,6 +283,7 @@ class NameContext {
         if ($type === Stmt\Use_::TYPE_CONSTANT) {
             // The constants true/false/null always resolve to the global symbols, even inside a
             // namespace, so they may be used without qualification
+			// 常量 true/false/null 总是解析为全局符号，即使在命名空间内，因此可以无需限定直接使用。
             if ($lcName === "true" || $lcName === "false" || $lcName === "null") {
                 return new Name($name);
             }

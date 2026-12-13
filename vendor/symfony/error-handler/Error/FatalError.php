@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，ErrorHandler，错误， 致命的错误
+ * Symfony，Component，ErrorHandler，错误，致命的错误
  */
 
 /*
@@ -52,6 +52,7 @@ class FatalError extends \Error
                     }
 
                     // XDebug also has a different name for the parameters array
+					// XDebug对参数数组也有不同的名称
                     if (!$traceArgs) {
                         unset($frame['params'], $frame['args']);
                     } elseif (isset($frame['params']) && !isset($frame['args'])) {

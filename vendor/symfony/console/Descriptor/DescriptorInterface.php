@@ -18,7 +18,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 
 /**
  * Descriptor interface.
- * 描述符接口
+ * 描述符接口。
  *
  * @author Jean-François Simon <contact@jfsimon.fr>
  */

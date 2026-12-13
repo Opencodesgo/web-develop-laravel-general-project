@@ -24,7 +24,7 @@ use Symfony\Component\Console\Input\InputOption;
 
 /**
  * Text descriptor.
- * 文本描述符
+ * 文本描述符。
  *
  * @author Jean-François Simon <contact@jfsimon.fr>
  *
@@ -190,6 +190,7 @@ class TextDescriptor extends Descriptor
             $namespaces = $description->getNamespaces();
             if ($describedNamespace && $namespaces) {
                 // make sure all alias commands are included when describing a specific namespace
+				// 在描述特定名称空间时，请确保包含所有别名命令。
                 $describedNamespaceInfo = reset($namespaces);
                 foreach ($describedNamespaceInfo['commands'] as $name) {
                     $commands[$name] = $description->getCommand($name);
@@ -197,6 +198,7 @@ class TextDescriptor extends Descriptor
             }
 
             // calculate max. width based on available commands per namespace
+			// 计算最大。基于每个名称空间可用命令的宽度。
             $width = $this->getColumnWidth(array_merge(...array_values(array_map(fn ($namespace) => array_intersect($namespace['commands'], array_keys($commands)), array_values($namespaces)))));
 
             if ($describedNamespace) {
@@ -240,6 +242,7 @@ class TextDescriptor extends Descriptor
 
     /**
      * Formats command aliases to show them in the command description.
+	 * 格式化命令别名，以便在命令描述中显示它们。
      */
     private function getCommandAliasesText(Command $command): string
     {
@@ -255,6 +258,7 @@ class TextDescriptor extends Descriptor
 
     /**
      * Formats input option/argument default value.
+	 * 格式化输入选项/参数默认值
      */
     private function formatDefaultValue(mixed $default): string
     {

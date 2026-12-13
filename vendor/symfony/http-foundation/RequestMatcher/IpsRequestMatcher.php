@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，HttpFoundation，请求匹配器，属性请求匹配器
+ * Symfony，Component，HttpFoundation，请求匹配器，Ips请求匹配器
  */
 
 /*
@@ -20,7 +20,7 @@ use Symfony\Component\HttpFoundation\RequestMatcherInterface;
 
 /**
  * Checks the client IP of a Request.
- * 检查请求的客户端IP
+ * 检查请求的客户端IP。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  */

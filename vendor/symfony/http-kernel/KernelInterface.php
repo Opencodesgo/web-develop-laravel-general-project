@@ -23,6 +23,7 @@ use Symfony\Component\HttpKernel\Bundle\BundleInterface;
  * 内核是Symfony系统的核心。
  *
  * It manages an environment made of application kernel and bundles.
+ * 它管理一个由应用程序内核和包组成的环境。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  */

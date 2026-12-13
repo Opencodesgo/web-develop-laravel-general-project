@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，Finder，配置
+ * Symfony，Component，Finder，Gitignore
  */
 
 /*
@@ -16,7 +16,7 @@ namespace Symfony\Component\Finder;
 
 /**
  * Gitignore matches against text.
- * Gitignore匹配文本
+ * Gitignore匹配文本。
  *
  * @author Michael Voříšek <vorismi3@fel.cvut.cz>
  * @author Ahmed Abdou <mail@ahmd.io>

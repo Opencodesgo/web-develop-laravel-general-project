@@ -67,11 +67,13 @@ final class ImmutableWriter implements WriterInterface
         }
 
         // Set the value on the inner writer
+		// 将值设置为内部作者
         if (!$this->writer->write($name, $value)) {
             return false;
         }
 
         // Record that we have loaded the variable
+		// 记录我们加载了变量
         $this->loaded[$name] = '';
 
         return true;

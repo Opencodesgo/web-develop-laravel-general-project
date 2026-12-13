@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，代码清洁器
+ * Psy，代码清理器
  */
 
 /*
@@ -106,10 +106,12 @@ class CodeCleaner
 
         // Try to add implicit `use` statements and an implicit namespace,
         // based on the file in which the `debug` call was made.
+		// 请尝试根据发出 `debug` 调用的文件，添加隐式 `use` 语句和隐式命名空间。
         $this->addImplicitDebugContext([$useStatementPass, $namespacePass]);
 
         // A set of code cleaner passes that don't try to do any validation, and
         // only do minimal rewriting to make things work inside the REPL.
+		// 一组代码清理器转换规则，它们不尝试进行任何验证，只进行最小程度的重写，以便在 REPL 中正常运行。
         //
         // When in --yolo mode, these are the only code cleaner passes used.
         $rewritePasses = [
@@ -161,6 +163,7 @@ class CodeCleaner
      * This is useful, for example, for `UseStatementPass` and `NamespacePass`
      * which keep track of state between calls, to maintain the current
      * namespace and a map of use statements.
+	 * 例如，这对于 `UseStatementPass` 和 `NamespacePass` 很有用，因为它们需要在调用之间维护状态，以跟踪当前命名空间和使用语句映射。
      *
      * @param array $passes
      */
@@ -183,6 +186,7 @@ class CodeCleaner
             }
 
             // Set up a clean traverser for just these code cleaner passes
+			// 为这些代码清理器设置一个干净的遍历器
             // @todo Pass visitors directly to once we drop support for PHP-Parser 4.x
             $traverser = new NodeTraverser();
             foreach ($passes as $pass) {
@@ -237,7 +241,7 @@ class CodeCleaner
 
     /**
      * Clean the given array of code.
-	 * 清理给定的代码数组。
+	 * 清理给定的代码数组
      *
      * @throws ParseErrorException if the code is invalid PHP, and cannot be coerced into valid PHP
      *
@@ -254,6 +258,7 @@ class CodeCleaner
         }
 
         // Catch fatal errors before they happen
+		// 在致命错误发生之前抓住它们
         $stmts = $this->traverser->traverse($stmts);
 
         // Work around https://github.com/nikic/PHP-Parser/issues/399
@@ -263,6 +268,7 @@ class CodeCleaner
         $code = $this->printer->prettyPrint($stmts);
 
         // Now put the locale back
+		// 现在把区域设置放回去
         \setlocale(\LC_NUMERIC, $oldLocale);
 
         return $code;
@@ -326,6 +332,7 @@ class CodeCleaner
 
             try {
                 // Unexpected EOF, try again with an implicit semicolon
+				// 意外EOF，请使用隐式分号重试。
                 return $this->parser->parse($code.';');
             } catch (\PhpParser\Error $e) {
                 return false;

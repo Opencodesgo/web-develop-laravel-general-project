@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，CodeCoverage，写入操作失败异常
+ */
+
 /*
  * This file is part of phpunit/php-code-coverage.
  *

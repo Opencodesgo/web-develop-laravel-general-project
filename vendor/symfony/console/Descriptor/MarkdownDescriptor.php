@@ -24,7 +24,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 
 /**
  * Markdown descriptor.
- * Markdown 描述符
+ * Markdown 描述符。
  *
  * @author Jean-François Simon <contact@jfsimon.fr>
  *

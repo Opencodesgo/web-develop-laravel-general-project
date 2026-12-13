@@ -60,6 +60,7 @@ class ParseCommand extends Command implements ContextAware, PresenterAware
 
     /**
      * PresenterAware interface.
+	 * PresenterAware接口
      *
      * @param Presenter $presenter
      */

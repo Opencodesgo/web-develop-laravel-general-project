@@ -41,6 +41,7 @@ class NullOutput implements OutputInterface
     public function getFormatter(): OutputFormatterInterface
     {
         // to comply with the interface we must return a OutputFormatterInterface
+		// 为了遵从这个接口，我们必须返回一个OutputFormatterInterface。
         return $this->formatter ??= new NullOutputFormatter();
     }
 

@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Runner，测试监听器适配器
+ */
+
 /*
  * This file is part of PHPUnit.
  *

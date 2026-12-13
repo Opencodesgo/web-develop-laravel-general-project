@@ -32,6 +32,7 @@ final class ProcessedCodeCoverageData
      * Line coverage data.
      * An array of filenames, each having an array of linenumbers, each executable line having an array of testcase ids.
 	 * 线路覆盖数据。
+	 * 在文件的末尾,PHP解释器总是看到一个隐式返回。如果这发生在一个文件中,例如一个类定义,那么这一行不能从测试中调用,并导致混淆覆盖。因此,这个引擎实现的细节需要被蒙面,它是通过确保所有的空行被跳过的覆盖目的来完成的。
      *
      * @var array
      */
@@ -39,6 +40,7 @@ final class ProcessedCodeCoverageData
 
     /**
      * Function coverage data.
+	 * 功能覆盖数据。
      * Maintains base format of raw data (@see https://xdebug.org/docs/code_coverage), but each 'hit' entry is an array
      * of testcase ids.
      *
@@ -244,6 +246,7 @@ final class ProcessedCodeCoverageData
      * For a function we have seen before, only copy over and init the 'hit' array for any unseen branches and paths.
      * Techniques such as mocking and where the contents of a file are different vary during tests (e.g. compiling
      * containers) mean that the functions inside a file cannot be relied upon to be static.
+	 * 对于我们以前见过的函数,只有复制到任何看不见的分支和路径的“命中”数组。
      */
     private function initPreviouslySeenFunction(string $file, string $functionName, array $functionData): void
     {

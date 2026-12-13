@@ -23,7 +23,7 @@ use Ramsey\Uuid\Provider\TimeProviderInterface;
 
 /**
  * TimeGeneratorFactory retrieves a default time generator, based on the environment
- * TimeGeneratorFactory 根据环境检索默认的时间生成器
+ * TimeGeneratorFactory 根据环境检索默认的时间生成器。
  */
 class TimeGeneratorFactory
 {

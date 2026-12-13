@@ -19,6 +19,7 @@ use Symfony\Component\Console\Formatter\OutputFormatter;
 
 /**
  * A pretty-printer for code.
+ * 一个漂亮的代码打印机。
  */
 class CodeFormatter implements ReflectorFormatter
 {
@@ -123,6 +124,7 @@ class CodeFormatter implements ReflectorFormatter
 	 * 获取给定Reflector的起始线。
      *
      * Tries to incorporate doc comments if possible.
+	 * 如果可能的话，尝试合并文档注释。
      *
      * This is typehinted as \Reflector but we've narrowed the input via self::isReflectable already.
      *
@@ -208,6 +210,7 @@ class CodeFormatter implements ReflectorFormatter
 	 * 组突出显示跨越成一组线。
      *
      * Optionally, restrict by start and end line numbers.
+	 * 可选地,限制开始和结束线号。
      *
      * @param \Generator $spans     as [$spanType, $spanText] pairs
      * @param int        $startLine
@@ -276,8 +279,10 @@ class CodeFormatter implements ReflectorFormatter
 	 * 将行号前置到格式化的行。
      *
      * Lines must be in an associative array with the correct keys in order to be numbered properly.
+	 * 行必须在具有正确键的关联数组中，以便正确编号。
      *
      * Optionally, pass $markLine to add a line marker.
+	 * 可选地，传递$markLine来添加行标记。
      *
      * @param \Generator $lines    Formatted lines
      * @param int|null   $markLine
@@ -289,10 +294,12 @@ class CodeFormatter implements ReflectorFormatter
         $lines = \iterator_to_array($lines);
 
         // Figure out how much space to reserve for line numbers.
+		// 计算为行号保留多少空间
         \end($lines);
         $pad = \strlen(\key($lines));
 
         // If $markLine is before or after our line range, don't bother reserving space for the marker.
+		// 如果$markLine在行范围之前或之后，则不必为标记保留空间。
         if ($markLine !== null) {
             if ($markLine > \key($lines)) {
                 $markLine = null;
@@ -316,7 +323,7 @@ class CodeFormatter implements ReflectorFormatter
 
     /**
      * Check whether a Reflector instance is reflectable by this formatter.
-	 * 检查反射器实例是否可被此格式化程序反射。
+	 * 检查反射器实例是否可被此格式化程序反射
      *
      * @phpstan-assert-if-true \ReflectionClass|\ReflectionFunctionAbstract $reflector
      *

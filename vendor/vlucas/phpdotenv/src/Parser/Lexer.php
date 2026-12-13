@@ -36,6 +36,7 @@ final class Lexer
      *
      * Multibyte string processing is not needed here, and nether is error
      * handling, for performance reasons.
+	 * 这里不需要多字节字符串处理,而nether则是错误处理,因为性能原因。
      *
      * @param string $content
      *

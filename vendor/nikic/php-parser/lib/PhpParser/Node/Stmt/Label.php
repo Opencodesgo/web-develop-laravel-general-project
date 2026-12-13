@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Label
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\Identifier;
@@ -11,6 +15,7 @@ class Label extends Stmt {
 
     /**
      * Constructs a label node.
+	 * 构造标签节点
      *
      * @param string|Identifier $name Name
      * @param array<string, mixed> $attributes Additional attributes

@@ -45,6 +45,7 @@ interface StreamInterface
 	 * 从流中分离任何底层资源。
      *
      * After the stream has been detached, the stream is in an unusable state.
+	 * 在流被分离后,流处于不可使用的状态。
      *
      * @return resource|null Underlying PHP stream, if any
      */
@@ -85,6 +86,7 @@ interface StreamInterface
 
     /**
      * Seek to a position in the stream.
+	 * 寻找在数据流里的位置
      *
      * @link http://www.php.net/manual/en/function.fseek.php
      * @param int $offset Stream offset

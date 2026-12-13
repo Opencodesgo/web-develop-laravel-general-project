@@ -1381,6 +1381,7 @@ class Response
 
     /**
      * Checks if we need to remove Cache-Control for SSL encrypted downloads when using IE < 9.
+	 * 检查是否需要在使用IE < 9时删除SSL加密下载的缓存控制
      *
      * @see http://support.microsoft.com/kb/323308
      *

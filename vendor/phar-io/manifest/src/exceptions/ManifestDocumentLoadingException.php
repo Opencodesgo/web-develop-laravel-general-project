@@ -1,4 +1,9 @@
 <?php declare(strict_types = 1);
+
+/**
+ * PharIo，Manifest，Manifest文档加载异常
+ */
+
 /*
  * This file is part of PharIo\Manifest.
  *
@@ -19,6 +24,7 @@ class ManifestDocumentLoadingException extends \Exception implements Exception {
 
     /**
      * ManifestDocumentLoadingException constructor.
+	 * ManifestDocumentLoadingException构造器
      *
      * @param LibXMLError[] $libxmlErrors
      */

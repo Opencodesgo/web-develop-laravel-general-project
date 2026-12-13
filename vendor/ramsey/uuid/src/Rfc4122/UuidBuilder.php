@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，Uuid Builder
+ */
 
 /**
  * This file is part of the ramsey/uuid library

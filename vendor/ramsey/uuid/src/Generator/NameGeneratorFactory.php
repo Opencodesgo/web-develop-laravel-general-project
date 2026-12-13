@@ -19,7 +19,7 @@ namespace Ramsey\Uuid\Generator;
 
 /**
  * NameGeneratorFactory retrieves a default name generator, based on the environment
- * NameGeneratorFactory 根据环境检索默认名称生成器
+ * NameGeneratorFactory 根据环境检索默认名称生成器。
  */
 class NameGeneratorFactory
 {

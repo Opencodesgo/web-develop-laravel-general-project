@@ -54,6 +54,7 @@ class AutocompleterWord implements Autocompleter
 
     /**
      * Constructor.
+	 * 构造方法
      */
     public function __construct(array $words)
     {

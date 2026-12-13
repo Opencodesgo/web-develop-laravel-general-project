@@ -63,6 +63,7 @@ interface LoggerInterface
 
     /**
      * Exceptional occurrences that are not errors.
+	 * 异常的事件并不是错误。
      *
      * Example: Use of deprecated APIs, poor use of an API, undesirable things
      * that are not necessarily wrong.

@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，StaticVar
+ */
+
 namespace PhpParser\Node\Stmt;
 
 require __DIR__ . '/../StaticVar.php';

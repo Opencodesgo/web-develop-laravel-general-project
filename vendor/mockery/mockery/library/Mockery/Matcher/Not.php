@@ -1,6 +1,6 @@
 <?php
 /**
- * Mockery，匹配器，Not
+ * Mockery，匹配器，不是
  */
 
 /**

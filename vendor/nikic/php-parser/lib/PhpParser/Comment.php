@@ -128,6 +128,7 @@ class Comment implements \JsonSerializable {
      * starts of the lines. This is necessary because we receive the comments
      * without leading whitespace on the first line, but with leading whitespace
      * on all subsequent lines.
+	 * “重新格式化”在这里指的是我们尝试清理行首的空白字符。这是必要的，因为我们收到的注释在第一行没有前导空白，而后续所有行都有前导空白。
      *
      * Additionally, this normalizes CRLF newlines to LF newlines.
      */
@@ -136,6 +137,7 @@ class Comment implements \JsonSerializable {
         $newlinePos = strpos($text, "\n");
         if (false === $newlinePos) {
             // Single line comments don't need further processing
+			// 单行注释不需要进一步处理
             return $text;
         }
         if (preg_match('(^.*(?:\n\s+\*.*)+$)', $text)) {
@@ -208,6 +210,7 @@ class Comment implements \JsonSerializable {
      */
     public function jsonSerialize(): array {
         // Technically not a node, but we make it look like one anyway
+		// 从技术上讲，它不是一个节点，但我们让它看起来像一个节点。
         $type = $this instanceof Comment\Doc ? 'Comment_Doc' : 'Comment';
         return [
             'nodeType' => $type,

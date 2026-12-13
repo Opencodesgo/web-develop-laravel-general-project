@@ -38,6 +38,7 @@ interface UuidInterface extends
 {
     /**
      * Returns -1, 0, or 1 if the UUID is less than, equal to, or greater than the other UUID
+	 * 如果UUID小于、等于或大于另一个UUID，则返回-1、0或1。
      *
      * The first of two UUIDs is greater than the second if the most significant field in which the UUIDs differ is
      * greater for the first UUID.

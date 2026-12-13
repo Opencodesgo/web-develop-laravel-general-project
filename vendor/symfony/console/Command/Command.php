@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，Console，命令，命令
+ * Symfony，Component，Console，命令，Command
  */
 
 /*
@@ -32,7 +32,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 
 /**
  * Base class for all commands.
- * 所有命令的基类
+ * 所有命令的基类。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  */
@@ -204,6 +204,7 @@ class Command
      *
      * Override this to check for x or y and return false if the command cannot
      * run properly under the current conditions.
+	 * 如果命令不能在当前条件下运行,则重写它以检查x或y,并返回false。
      *
      * @return bool
      */
@@ -291,9 +292,11 @@ class Command
     public function run(InputInterface $input, OutputInterface $output): int
     {
         // add the application arguments and options
+		// 添加应用程序参数和选项
         $this->mergeApplicationDefinition();
 
         // bind the input against the command specific arguments/options
+		// 将输入与命令特定的参数/选项绑定
         try {
             $input->bind($this->getDefinition());
         } catch (ExceptionInterface $e) {
@@ -327,6 +330,7 @@ class Command
         // The command name argument is often omitted when a command is executed directly with its run() method.
         // It would fail the validation if we didn't make sure the command argument is present,
         // since it's required by the application.
+		// 当直接通过命令的 run() 方法执行命令时，通常会省略命令名称参数。如果不确保命令参数存在，验证将会失败，因为应用程序要求该参数必须提供。
         if ($input->hasArgument('command') && null === $input->getArgument('command')) {
             $input->setArgument('command', $this->getName());
         }
@@ -366,6 +370,7 @@ class Command
      *
      * If this method is used, it overrides the code defined
      * in the execute() method.
+	 * 如果使用此方法，它将覆盖 execute() 方法中定义的代码。
      *
      * @param callable $code A callable(InputInterface $input, OutputInterface $output)
      *

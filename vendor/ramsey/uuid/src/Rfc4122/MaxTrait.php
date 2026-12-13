@@ -1,4 +1,7 @@
 <?php
+/**
+ * Ramsey，Uuid，Rfc4122，MaxTrait
+ */
 
 /**
  * This file is part of the ramsey/uuid library
@@ -16,6 +19,7 @@ namespace Ramsey\Uuid\Rfc4122;
 
 /**
  * Provides common functionality for max UUIDs
+ * 为最大uuid提供通用功能。
  *
  * @immutable
  */
@@ -23,6 +27,7 @@ trait MaxTrait
 {
     /**
      * Returns the bytes that comprise the fields
+	 * 返回组成字段的字节
      *
      * @pure
      */
@@ -30,6 +35,7 @@ trait MaxTrait
 
     /**
      * Returns true if the byte string represents a max UUID
+	 * 如果字节字符串表示最大UUID，则返回true。
      *
      * @pure
      */

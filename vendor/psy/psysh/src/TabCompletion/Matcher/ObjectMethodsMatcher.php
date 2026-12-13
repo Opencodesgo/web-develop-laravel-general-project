@@ -22,6 +22,7 @@ use InvalidArgumentException;
  *
  * This matcher provides completion for methods of objects in the current
  * Context.
+ * 此匹配器为方法提供补全。
  *
  * @author Marc Garcia <markcial@gmail.com>
  */
@@ -37,6 +38,7 @@ class ObjectMethodsMatcher extends AbstractContextAwareMatcher
         $firstToken = \array_pop($tokens);
         if (self::tokenIs($firstToken, self::T_STRING)) {
             // second token is the object operator
+			// 第二个令牌是对象操作符
             \array_pop($tokens);
         }
         $objectToken = \array_pop($tokens);
@@ -60,6 +62,7 @@ class ObjectMethodsMatcher extends AbstractContextAwareMatcher
             function ($var) use ($input) {
                 return AbstractMatcher::startsWith($input, $var) &&
                     // also check that we do not suggest invoking a super method(__construct, __wakeup, …)
+					// 还要检查我们是否建议调用超方法（__construct, __wake，…）。
                     !AbstractMatcher::startsWith('__', $var);
             }
         );

@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Test Dox，Text结果打印机
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -22,6 +27,7 @@ final class TextResultPrinter extends ResultPrinter
 
     /**
      * Handler for 'start class' event.
+	 * “启动类”事件的处理程序
      */
     protected function startClass(string $name): void
     {
@@ -30,6 +36,7 @@ final class TextResultPrinter extends ResultPrinter
 
     /**
      * Handler for 'on test' event.
+	 * 处理“测试”事件的处理程序
      */
     protected function onTest(string $name, bool $success = true): void
     {
@@ -44,6 +51,7 @@ final class TextResultPrinter extends ResultPrinter
 
     /**
      * Handler for 'end class' event.
+	 * “结束类”事件的处理程序
      */
     protected function endClass(string $name): void
     {

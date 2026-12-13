@@ -39,7 +39,7 @@ final class EntryParser
 
     /**
      * Parse a raw entry into a proper entry.
-	 * 将原始条目解析为正确的条目
+	 * 将原始条目解析为正确的条目。
      *
      * That is, turn a raw environment variable entry into a name and possibly
      * a value. We wrap the answer in a result type.
@@ -161,6 +161,8 @@ final class EntryParser
      * special characters, and locating nested variables, but not resolving
      * them. Formally, we run a finite state automaton with an output tape: a
      * transducer. We wrap the answer in a result type.
+	 * 这有剥离报价和评论的效果,处理特殊字符,并定位嵌套变量,但不能解决它们。
+	 * 正式地,我们用一个输出带运行一个有限的状态自动机:一个换能器。我们在结果类型中结束答案。
      *
      * @param string $value
      *

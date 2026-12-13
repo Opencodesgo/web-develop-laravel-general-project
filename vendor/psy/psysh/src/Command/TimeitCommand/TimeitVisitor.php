@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，命令，时间命令，时间游客
+ * Psy，命令，性能测试命令，Timeit Command
  */
 
 /*
@@ -56,6 +56,7 @@ class TimeitVisitor extends NodeVisitorAbstract
     {
         // keep track of nested function-like nodes, because they can have
         // returns statements... and we don't want to call markEnd for those.
+		// 要跟踪嵌套的类函数节点，因为它们可能包含 return 语句……而我们不想为这些节点调用 markEnd。
         if ($node instanceof FunctionLike) {
             $this->functionDepth++;
 
@@ -100,6 +101,7 @@ class TimeitVisitor extends NodeVisitorAbstract
             $nodes[] = new Expression($this->getEndCall($last->expr), $last->getAttributes());
         } elseif ($last instanceof Return_) {
             // nothing to do here, we're already ending with a return call
+			// 这里没什么可做的，我们已经以回电结束了。
         } else {
             $nodes[] = new Expression($this->getEndCall(), []);
         }

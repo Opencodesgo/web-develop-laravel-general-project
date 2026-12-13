@@ -79,7 +79,6 @@ class Parameter
 	 * 获取参数的名称。
      *
      * Some internal classes have funny looking definitions!
-	 * 一些内部类有有趣的定义!
      *
      * @return string
      */

@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，没有子测试套件异常
+ */
+
 /*
  * This file is part of PHPUnit.
  *

@@ -90,6 +90,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * The test groups of the test suite.
+	 * 测试套件的测试组
      *
      * @psalm-var array<string,list<Test>>
      */
@@ -97,6 +98,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * The tests in the test suite.
+	 * 测试套件中的测试
      *
      * @var Test[]
      */
@@ -104,6 +106,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * The number of tests in the test suite.
+	 * 测试套件中的测试数
      *
      * @var int
      */
@@ -151,6 +154,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Constructs a new TestSuite.
+	 * 测试套件中的测试数
      *
      *   - PHPUnit\Framework\TestSuite() constructs an empty TestSuite.
      *
@@ -256,6 +260,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Returns a string representation of the test suite.
+	 * 返回测试套件的字符串表示形式
      */
     public function toString(): string
     {
@@ -264,6 +269,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Adds a test to the suite.
+	 * 向套件添加一个测试
      *
      * @param array $groups
      */
@@ -309,6 +315,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Adds the tests from the given class to the suite.
+	 * 将给定类中的测试添加到套件中
      *
      * @psalm-param object|class-string $testClass
      *
@@ -382,6 +389,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
     /**
      * Wraps both <code>addTest()</code> and <code>addTestSuite</code>
      * as well as the separate import statements for the user's convenience.
+	 * 为便于用户使用，同时封装了 <code>addTest()</code> 和 <code>addTestSuite</code>，以及单独的导入语句。
      *
      * If the named file cannot be read or there are no new tests that can be
      * added, a <code>PHPUnit\Framework\WarningTestCase</code> will be created instead,
@@ -403,6 +411,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
         // The given file may contain further stub classes in addition to the
         // test class itself. Figure out the actual test class.
+		// 给定的文件可能除了测试类本身外，还包含其他占位类。请找出实际的测试类。
         $filename   = FileLoader::checkAndLoad($filename);
         $newClasses = array_slice(get_declared_classes(), $this->declaredClassesPointer);
 
@@ -410,6 +419,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
         // AFTER a child class that inherited from it. To account for that case,
         // accumulate all discovered classes, so the parent class may be found in
         // a later invocation.
+		// 如果在继承自父类的子类之后添加了包含测试方法的父类，那么差异将为空。为处理这种情况，应收集所有发现的类，以便后续调用时能够找到父类。
         if (!empty($newClasses)) {
             // On the assumption that test classes are defined first in files,
             // process discovered classes in approximate LIFO order, so as to
@@ -422,6 +432,8 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
         // a PEAR/PSR-0 prefixed short name ('NameSpace_ShortName'), or as a
         // PSR-1 local short name ('NameSpace\ShortName'). The comparison must be
         // anchored to prevent false-positive matches (e.g., 'OtherShortName').
+		// 测试类的名称必须与文件名完全匹配，可以是完整名称，也可以是带有 PEAR/PSR-0 前缀的短名称（如 'NameSpace_ShortName'），或 PSR-1 的本地短名称（如 'NameSpace\ShortName'）。
+		// 比较必须锚定在特定名称上，以避免出现误匹配（例如 'OtherShortName'）。
         $shortName      = basename($filename, '.php');
         $shortNameRegEx = '/(?:^|_|\\\\)' . preg_quote($shortName, '/') . '$/';
 
@@ -536,6 +548,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Wrapper for addTestFile() that adds multiple test files.
+	 * addTestFile（）的包装器，用于添加多个测试文件。
      *
      * @throws Exception
      */
@@ -548,6 +561,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Counts the number of test cases that will be run by this test.
+	 * 计算将由该测试运行的测试用例的数量
      *
      * @todo refactor usage of numTests in DefaultResultPrinter
      */
@@ -564,6 +578,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Returns the name of the suite.
+	 * 返回套件的名称
      */
     public function getName(): string
     {
@@ -572,6 +587,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Returns the test groups of the suite.
+	 * 返回套件的测试组
      *
      * @psalm-return list<string>
      */
@@ -593,6 +609,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Set tests groups of the test case.
+	 * 设置测试用例的测试组
      */
     public function setGroupDetails(array $groups): void
     {
@@ -601,6 +618,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Runs the tests and collects their result in a TestResult.
+	 * 运行测试并在TestResult中收集测试结果
      *
      * @throws \SebastianBergmann\CodeCoverage\InvalidArgumentException
      * @throws \SebastianBergmann\RecursionContext\InvalidArgumentException
@@ -730,6 +748,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Returns the tests as an enumeration.
+	 * 将测试作为枚举返回
      *
      * @return Test[]
      */
@@ -740,6 +759,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Set tests of the test suite.
+	 * 设置测试套件的测试
      *
      * @param Test[] $tests
      */
@@ -750,6 +770,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Mark the test suite as skipped.
+	 * 将测试套件标记为跳过
      *
      * @param string $message
      *
@@ -794,6 +815,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Returns an iterator for this test suite.
+	 * 返回该测试套件的迭代器
      */
     public function getIterator(): Iterator
     {
@@ -883,6 +905,7 @@ class TestSuite implements IteratorAggregate, Reorderable, SelfDescribing, Test
 
     /**
      * Creates a default TestResult object.
+	 * 创建一个默认的TestResult对象
      */
     protected function createResult(): TestResult
     {

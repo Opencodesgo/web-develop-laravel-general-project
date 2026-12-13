@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Namespace_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -16,6 +20,7 @@ class Namespace_ extends Node\Stmt {
 
     /**
      * Constructs a namespace node.
+	 * 构造一个名称空间节点
      *
      * @param null|Node\Name $name Name
      * @param null|Node\Stmt[] $stmts Statements

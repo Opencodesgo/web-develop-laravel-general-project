@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，CodeCoverage，路径存在但不是目录异常
+ */
+
 /*
  * This file is part of phpunit/php-code-coverage.
  *

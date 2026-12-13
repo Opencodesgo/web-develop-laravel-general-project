@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Cli 解析器，未知选项异常
+ */
+
 /*
  * This file is part of sebastian/cli-parser.
  *

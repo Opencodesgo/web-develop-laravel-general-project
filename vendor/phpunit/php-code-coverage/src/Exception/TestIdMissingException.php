@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，CodeCoverage，测试Id缺失异常
+ */
+
 /*
  * This file is part of phpunit/php-code-coverage.
  *

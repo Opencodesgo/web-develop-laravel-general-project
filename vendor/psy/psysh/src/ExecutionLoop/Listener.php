@@ -49,6 +49,7 @@ interface Listener
 	 * 在用户输入时调用。
      *
      * Return a new string to override or rewrite user input.
+	 * 返回一个新的字符串来覆盖或重写用户输入。
      *
      * @param Shell  $shell
      * @param string $input
@@ -62,6 +63,7 @@ interface Listener
 	 * 在执行用户代码之前调用。
      *
      * Return a new string to override or rewrite user code.
+	 * 返回一个新的字符串来重写或重写用户代码。
      *
      * Note that this is run *after* the Code Cleaner, so if you return invalid
      * or unsafe PHP here, it'll be executed without any of the safety Code

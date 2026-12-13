@@ -25,6 +25,7 @@ namespace Ramsey\Collection;
  * The behavior of a set is not specified if the value of an object is changed
  * in a manner that affects equals comparisons while the object is an element in
  * the set.
+ * 如果将可变对象用作集合元素，必须格外小心。当对象作为集合元素期间，如果以影响 equals 比较的方式改变该对象的值，则集合的行为未作规定。
  *
  * Example usage:
  *

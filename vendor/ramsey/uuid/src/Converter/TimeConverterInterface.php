@@ -22,7 +22,7 @@ use Ramsey\Uuid\Type\Time;
 
 /**
  * A time converter converts timestamps into representations that may be used in UUIDs
- * 时间转换器将时间戳转换为可以在uid中使用的表示形式
+ * 时间转换器将时间戳转换为可以在uid中使用的表示形式。
  *
  * @immutable
  */
@@ -31,6 +31,7 @@ interface TimeConverterInterface
     /**
      * Uses the provided seconds and micro-seconds to calculate the count of 100-nanosecond intervals since
      * UTC 00:00:00.00, 15 October 1582, for RFC 9562 (formerly RFC 4122) variant UUIDs
+	 * 使用提供的秒数和微秒数，计算自 UTC 1582 年 10 月 15 日 00:00:00.00 以来 100 纳秒间隔的数量，用于 RFC 9562（原 RFC 4122）变体 UUID。
      *
      * @link https://www.rfc-editor.org/rfc/rfc9562#appendix-A RFC 9562, Appendix A. Test Vectors
      *

@@ -19,7 +19,7 @@ use Symfony\Component\Finder\SplFileInfo;
 
 /**
  * Extends the \RecursiveDirectoryIterator to support relative paths.
- * 扩展\RecursiveDirectoryIterator以支持相对路径
+ * 扩展\RecursiveDirectoryIterator以支持相对路径。
  *
  * @author Victor Berchet <victor@suumit.com>
  *
@@ -31,6 +31,7 @@ class RecursiveDirectoryIterator extends \RecursiveDirectoryIterator
     private bool $ignoreFirstRewind = true;
 
     // these 3 properties take part of the performance optimization to avoid redoing the same work in all iterations
+	// 这3个属性是性能优化的一部分，以避免在所有迭代中重新执行相同的工作。
     private string $rootPath;
     private string $subPath;
     private string $directorySeparator = '/';
@@ -59,6 +60,7 @@ class RecursiveDirectoryIterator extends \RecursiveDirectoryIterator
     public function current(): SplFileInfo
     {
         // the logic here avoids redoing the same work in all iterations
+		// 这里的逻辑避免了在所有迭代中重复相同的工作
 
         if (!isset($this->subPath)) {
             $this->subPath = $this->getSubPath();
@@ -105,9 +107,11 @@ class RecursiveDirectoryIterator extends \RecursiveDirectoryIterator
 
             if ($children instanceof self) {
                 // parent method will call the constructor with default arguments, so unreadable dirs won't be ignored anymore
+				// 父方法将使用默认参数调用构造函数，因此不可读的dir将不再被忽略。
                 $children->ignoreUnreadableDirs = $this->ignoreUnreadableDirs;
 
                 // performance optimization to avoid redoing the same work in all children
+				// 性能优化，以避免在所有子进程中重复相同的工作。
                 $children->rootPath = $this->rootPath;
             }
 

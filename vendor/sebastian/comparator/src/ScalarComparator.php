@@ -50,6 +50,7 @@ class ScalarComparator extends Comparator
 
     /**
      * Asserts that two values are equal.
+	 * 断言两个值是否相等
      *
      * @param mixed $expected     First value to compare
      * @param mixed $actual       Second value to compare
@@ -66,6 +67,7 @@ class ScalarComparator extends Comparator
 
         // always compare as strings to avoid strange behaviour
         // otherwise 0 == 'Foobar'
+		// 总是比较字符串以避免奇怪的行为,否则0 = = ' Foobar '。
         if ((is_string($expected) && !is_bool($actual)) || (is_string($actual) && !is_bool($expected))) {
             $expectedToCompare = (string) $expectedToCompare;
             $actualToCompare   = (string) $actualToCompare;

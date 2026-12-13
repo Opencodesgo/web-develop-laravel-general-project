@@ -21,7 +21,7 @@ use RuntimeException as PhpRuntimeException;
 
 /**
  * Thrown to indicate that no suitable builder could be found
- * 抛出以指示找不到合适的构建器
+ * 抛出以指示找不到合适的构建器。
  */
 class BuilderNotFoundException extends PhpRuntimeException implements UuidExceptionInterface
 {

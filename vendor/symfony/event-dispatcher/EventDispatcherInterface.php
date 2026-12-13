@@ -21,6 +21,7 @@ use Symfony\Contracts\EventDispatcher\EventDispatcherInterface as ContractsEvent
  * Listeners are registered on the manager and events are dispatched through the
  * manager.
  * EventDispatcherInterface是Symfony事件监听器系统的中心点。
+ * 监听器在管理器上注册，事件通过管理器分发。
  *
  * @author Bernhard Schussek <bschussek@gmail.com>
  */
@@ -28,7 +29,7 @@ interface EventDispatcherInterface extends ContractsEventDispatcherInterface
 {
     /**
      * Adds an event listener that listens on the specified events.
-	 * 添加侦听指定事件的事件侦听器。
+	 * 添加侦听指定事件的事件侦听器
      *
      * @param int $priority The higher this value, the earlier an event
      *                      listener will be triggered in the chain (defaults to 0)

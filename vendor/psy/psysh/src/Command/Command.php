@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，命令，命令
+ * Psy，命令，Command
  */
 
 /*
@@ -266,6 +266,7 @@ abstract class Command extends BaseCommand
         $style = new TableStyle();
 
         // Symfony 4.1 deprecated single-argument style setters.
+		// Symfony 4.1弃用单参数式setter
         if (\method_exists($style, 'setVerticalBorderChars')) {
             $style->setVerticalBorderChars(' ');
             $style->setHorizontalBorderChars('');

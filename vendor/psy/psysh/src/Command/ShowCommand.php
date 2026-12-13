@@ -110,6 +110,7 @@ HELP
             list($target, $reflector) = $this->getTargetAndReflector($input->getArgument('target'));
         } catch (UnexpectedTargetException $e) {
             // If we didn't get a target and Reflector, maybe we got a filename?
+			// 如果我们没有得到目标和反射器,也许我们得到了一个文件名?
             $target = $e->getTarget();
             if (\is_string($target) && \is_file($target) && $code = @\file_get_contents($target)) {
                 $file = \realpath($target);
@@ -129,6 +130,7 @@ HELP
         }
 
         // Set some magic local variables
+		// 设置一些神奇的局部变量
         $this->setCommandScopeVariables($reflector);
 
         try {

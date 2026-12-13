@@ -83,6 +83,7 @@ abstract class NamespaceAwarePass extends CodeCleanerPass
 	 * PHP-Parser 4.x的向后兼容性。
      *
      * At some point we might want to make $namespace a plain string, to match how Name works?
+	 * 在某个时候,我们可能想要使$名称空间为普通的字符串,以匹配名称是如何工作的?
      */
     protected function getParts(Name $name): array
     {

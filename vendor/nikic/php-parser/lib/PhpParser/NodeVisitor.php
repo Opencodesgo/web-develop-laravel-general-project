@@ -10,6 +10,7 @@ interface NodeVisitor {
     /**
      * If NodeVisitor::enterNode() returns DONT_TRAVERSE_CHILDREN, child nodes
      * of the current node will not be traversed for any visitors.
+	 * 如果 NodeVisitor::enterNode() 返回 DONT_TRAVERSE_CHILDREN，则当前节点的子节点将不会被任何访问器遍历。
      *
      * For subsequent visitors enterNode() will still be called on the current
      * node and leaveNode() will also be invoked for the current node.
@@ -27,6 +28,7 @@ interface NodeVisitor {
     /**
      * If NodeVisitor::leaveNode() returns REMOVE_NODE for a node that occurs
      * in an array, it will be removed from the array.
+	 * 如果NodeVisitor::leaveNode()返回在数组中发生的节点的REMOVE_NODE,它将从数组中删除。
      *
      * For subsequent visitors leaveNode() will still be invoked for the
      * removed node.
@@ -36,6 +38,7 @@ interface NodeVisitor {
     /**
      * If NodeVisitor::enterNode() returns DONT_TRAVERSE_CURRENT_AND_CHILDREN, child nodes
      * of the current node will not be traversed for any visitors.
+	 * 如果NodeVisitor::enterNode()返回dont_traverse_current_and_child,那么当前节点的子节点将不会被访问任何访问者。
      *
      * For subsequent visitors enterNode() will not be called as well.
      * leaveNode() will be invoked for visitors that has enterNode() method invoked.
@@ -65,6 +68,7 @@ interface NodeVisitor {
 
     /**
      * Called when entering a node.
+	 * 在输入节点时调用。
      *
      * Return value semantics:
      *  * null
@@ -93,6 +97,7 @@ interface NodeVisitor {
 
     /**
      * Called when leaving a node.
+	 * 在离开节点时调用。
      *
      * Return value semantics:
      *  * null

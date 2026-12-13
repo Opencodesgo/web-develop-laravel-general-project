@@ -22,7 +22,7 @@ namespace Ramsey\Collection;
  * 集合表示一组对象。
  *
  * Each object in the collection is of a specific, defined type.
- * 集合中的每个对象都是特定的、定义的类型。
+ * 集合中的每个对象都具有特定的已定义类型。
  *
  * This is a direct implementation of `CollectionInterface`, provided for
  * the sake of convenience.

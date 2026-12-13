@@ -1,6 +1,6 @@
 <?php
 /**
- * Psy，命令，时间命令，命令缓存
+ * Psy，命令，缓存命令
  */
 
 /*
@@ -24,6 +24,7 @@ use Symfony\Component\Console\Output\OutputInterface;
  * 与当前代码缓冲区交互。
  *
  * Shows and clears the buffer for the current multi-line expression.
+ * 显示并清除当前多行表达式的缓冲区。
  */
 class BufferCommand extends Command
 {

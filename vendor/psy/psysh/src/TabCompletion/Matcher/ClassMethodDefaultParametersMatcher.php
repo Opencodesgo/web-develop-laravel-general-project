@@ -28,6 +28,7 @@ class ClassMethodDefaultParametersMatcher extends AbstractDefaultParametersMatch
             $reflection = new \ReflectionClass($class);
         } catch (\ReflectionException $e) {
             // In this case the class apparently does not exist, so we can do nothing
+			// 在这种情况下,这个类显然不存在,所以我们什么也做不了。
             return [];
         }
 

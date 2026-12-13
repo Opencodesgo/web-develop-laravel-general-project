@@ -116,6 +116,7 @@ class Exporter
 
     /**
      * Exports a value into a single-line string.
+	 * 将值导出到单行字符串中。
      *
      * The output of this method is similar to the output of
      * SebastianBergmann\Exporter\Exporter::export().
@@ -166,6 +167,7 @@ class Exporter
     /**
      * Converts an object to an array containing all of its private, protected
      * and public properties.
+	 * 将对象转换为包含其私有、受保护和公共属性的数组。
      *
      * @return array
      */
@@ -181,6 +183,7 @@ class Exporter
             // Exception traces commonly reference hundreds to thousands of
             // objects currently loaded in memory. Including them in the result
             // has a severe negative performance impact.
+			// 异常跟踪通常引用当前加载在内存中的数千个对象。其中包括它们的结果有严重的负面影响。
             if ("\0Error\0trace" === $key || "\0Exception\0trace" === $key) {
                 continue;
             }
@@ -204,6 +207,8 @@ class Exporter
         // Some internal classes like SplObjectStorage don't work with the
         // above (fast) mechanism nor with reflection in Zend.
         // Format the output similarly to print_r() in this case
+		// 一些内部类,如SplObjectStorage,与上面的(fast)机制无关,也不与Zend的反射有关。
+		// 将输出类似于print_r()在本例中为print_r()。
         if ($value instanceof SplObjectStorage) {
             foreach ($value as $key => $val) {
                 $array[spl_object_hash($val)] = [
@@ -218,6 +223,7 @@ class Exporter
 
     /**
      * Recursive implementation of export.
+	 * 出口的递归实现
      *
      * @param mixed                                       $value       The value to export
      * @param int                                         $indentation The indentation level of the 2nd+ line
@@ -273,6 +279,7 @@ class Exporter
 
         if (is_string($value)) {
             // Match for most non printable chars somewhat taking multibyte chars into account
+			// 与大多数非打印的chars相匹配,在一定程度上考虑了多字节的chars。
             if (preg_match('/[^\x09-\x0d\x1b\x20-\xff]/', $value)) {
                 return 'Binary String: 0x' . bin2hex($value);
             }

@@ -19,19 +19,19 @@ namespace Ramsey\Collection;
 
 /**
  * Collection sorting
- * 分类收集
+ * 分类收集。
  */
 enum Sort: string
 {
     /**
      * Sort items in a collection in ascending order.
-	 * 按升序分类
+	 * 对集合中的项按升序排序
      */
     case Ascending = 'asc';
 
     /**
      * Sort items in a collection in descending order.
-	 * 按降序排序
+	 * 对集合中的项按降序排序
      */
     case Descending = 'desc';
 }

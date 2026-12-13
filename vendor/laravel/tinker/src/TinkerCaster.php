@@ -1,4 +1,7 @@
 <?php
+/**
+ * Laravel，Tinker，Tinker Caster
+ */
 
 namespace Laravel\Tinker;
 
@@ -9,6 +12,7 @@ class TinkerCaster
 {
     /**
      * Application methods to include in the presenter.
+	 * 在主持人中包括的应用程序
      *
      * @var array
      */
@@ -32,6 +36,7 @@ class TinkerCaster
 
     /**
      * Get an array representing the properties of an application.
+	 * 获取一个表示应用程序属性的数组
      *
      * @param  \Illuminate\Foundation\Application  $app
      * @return array
@@ -57,6 +62,7 @@ class TinkerCaster
 
     /**
      * Get an array representing the properties of a collection.
+	 * 获取一个表示集合属性的数组
      *
      * @param  \Illuminate\Support\Collection  $collection
      * @return array
@@ -70,6 +76,7 @@ class TinkerCaster
 
     /**
      * Get an array representing the properties of an html string.
+	 * 获取一个表示html字符串属性的数组
      *
      * @param  \Illuminate\Support\HtmlString  $htmlString
      * @return array
@@ -83,6 +90,7 @@ class TinkerCaster
 
     /**
      * Get an array representing the properties of a fluent string.
+	 * 获取一个表示流畅字符串属性的数组
      *
      * @param  \Illuminate\Support\Stringable  $stringable
      * @return array
@@ -96,6 +104,7 @@ class TinkerCaster
 
     /**
      * Get an array representing the properties of a process result.
+	 * 获取一个表示进程结果属性的数组
      *
      * @param  \Illuminate\Process\ProcessResult  $result
      * @return array
@@ -112,6 +121,7 @@ class TinkerCaster
 
     /**
      * Get an array representing the properties of a model.
+	 * 获取一个表示模型属性的数组
      *
      * @param  \Illuminate\Database\Eloquent\Model  $model
      * @return array

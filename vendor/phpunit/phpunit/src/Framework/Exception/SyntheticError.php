@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，合成错误
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -16,6 +21,7 @@ class SyntheticError extends AssertionFailedError
 {
     /**
      * The synthetic file.
+	 * 合成文件
      *
      * @var string
      */
@@ -23,6 +29,7 @@ class SyntheticError extends AssertionFailedError
 
     /**
      * The synthetic line number.
+	 * 合成行号
      *
      * @var int
      */
@@ -30,6 +37,7 @@ class SyntheticError extends AssertionFailedError
 
     /**
      * The synthetic trace.
+	 * 合成的痕迹
      *
      * @var array
      */

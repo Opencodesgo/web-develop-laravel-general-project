@@ -29,6 +29,7 @@ use Ramsey\Collection\Exception\UnsupportedOperationException;
  *
  * Some collections allow duplicate elements and others do not. Some are ordered
  * and others unordered.
+ * 有些集合允许包含重复元素，有些则不允许。有些集合是有序的，有些则无序。
  *
  * @template T
  * @extends ArrayInterface<T>
@@ -38,6 +39,7 @@ interface CollectionInterface extends ArrayInterface
     /**
      * Ensures that this collection contains the specified element (optional
      * operation).
+	 * 确保该集合包含指定元素（可选操作）。
      *
      * Returns `true` if this collection changed as a result of the call.
      * (Returns `false` if this collection does not permit duplicates and
@@ -66,6 +68,7 @@ interface CollectionInterface extends ArrayInterface
 
     /**
      * Returns `true` if this collection contains the specified element.
+	 * 如果此集合包含指定的元素，则返回‘ true ’。
      *
      * @param T $element The element to check whether the collection contains.
      * @param bool $strict Whether to perform a strict type check on the value.
@@ -74,12 +77,14 @@ interface CollectionInterface extends ArrayInterface
 
     /**
      * Returns the type associated with this collection.
+	 * 返回与此集合关联的类型
      */
     public function getType(): string;
 
     /**
      * Removes a single instance of the specified element from this collection,
      * if it is present.
+	 * 如果该集合中存在指定元素，则移除该元素的一个实例。
      *
      * @param T $element The element to remove from the collection.
      *
@@ -126,6 +131,7 @@ interface CollectionInterface extends ArrayInterface
     /**
      * Sort the collection by a property, method, or array key with the given
      * sort order.
+	 * 按指定的排序顺序，根据属性、方法或数组键对集合进行排序。
      *
      * If $propertyOrMethod is `null`, this will sort by comparing each element.
      *
@@ -148,6 +154,7 @@ interface CollectionInterface extends ArrayInterface
     /**
      * Filter out items of the collection which don't match the criteria of
      * given callback.
+	 * 筛选出集合中不符合给定回调函数条件的项。
      *
      * This will always leave the original collection untouched and will return
      * a new one.
@@ -164,6 +171,7 @@ interface CollectionInterface extends ArrayInterface
     /**
      * Create a new collection where the result of the given property, method,
      * or array key of each item in the collection equals the given value.
+	 * 创建一个新的集合，其中集合中每个项的指定属性、方法或数组键的结果等于指定值。
      *
      * This will always leave the original collection untouched and will return
      * a new one.
@@ -204,6 +212,7 @@ interface CollectionInterface extends ArrayInterface
     /**
      * Apply a given callback method on each item of the collection
      * to reduce it to a single value.
+	 * 对给定的回调方法执行操作。
      *
      * See the {@link http://php.net/manual/en/function.array-reduce.php PHP array_reduce() documentation}
      * for examples of how the `$callback` and `$initial` parameters work.
@@ -221,6 +230,7 @@ interface CollectionInterface extends ArrayInterface
     /**
      * Create a new collection with divergent items between current and given
      * collection.
+	 * 创建一个具有不同元素的新集合
      *
      * @param CollectionInterface<T> $other The collection to check for divergent
      *     items.
@@ -235,6 +245,7 @@ interface CollectionInterface extends ArrayInterface
     /**
      * Create a new collection with intersecting item between current and given
      * collection.
+	 * 创建一个新集合，使其与当前集合和给定集合都有交集。
      *
      * @param CollectionInterface<T> $other The collection to check for
      *     intersecting items.
@@ -248,7 +259,7 @@ interface CollectionInterface extends ArrayInterface
 
     /**
      * Merge current items and items of given collections into a new one.
-	 * 将当前项和给定集合中的项合并为一个新集合。
+	 * 将当前项和给定集合中的项合并为一个新集合
      *
      * @param CollectionInterface<T> ...$collections The collections to merge.
      *

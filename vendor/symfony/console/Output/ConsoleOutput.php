@@ -122,6 +122,7 @@ class ConsoleOutput extends StreamOutput implements ConsoleOutputInterface
     /**
      * Returns true if current environment supports writing console output to
      * STDERR.
+	 * 如果当前环境支持将控制台输出写入标准错误流，则返回 true。
      */
     protected function hasStderrSupport(): bool
     {
@@ -166,6 +167,7 @@ class ConsoleOutput extends StreamOutput implements ConsoleOutputInterface
         }
 
         // Use STDERR when possible to prevent from opening too many file descriptors
+		// 尽可能使用STDERR来防止打开过多的文件描述符
         return \defined('STDERR') ? \STDERR : (@fopen('php://stderr', 'w') ?: fopen('php://output', 'w'));
     }
 }

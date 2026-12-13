@@ -153,14 +153,17 @@ class Backtrace
         }
 
         // Omit arguments and object
+		// 省略参数和对象
         $options = DEBUG_BACKTRACE_IGNORE_ARGS;
 
         // Populate arguments
+		// 填充参数
         if ($this->withArguments) {
             $options = 0;
         }
 
         // Populate object
+		// 填充对象
         if ($this->withObject) {
             $options = $options | DEBUG_BACKTRACE_PROVIDE_OBJECT;
         }

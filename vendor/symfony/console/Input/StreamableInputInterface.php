@@ -28,6 +28,7 @@ interface StreamableInputInterface extends InputInterface
 	 * 设置与用户交互时要读取的输入流。
      *
      * This is mainly useful for testing purpose.
+	 * 这主要用于测试目的。
      *
      * @param resource $stream The input stream
      *

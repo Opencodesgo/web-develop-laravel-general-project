@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Runner，过滤器，工厂
+ */
+
 /*
  * This file is part of PHPUnit.
  *

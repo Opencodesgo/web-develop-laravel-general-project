@@ -16,7 +16,7 @@ namespace Symfony\Component\HttpFoundation;
 
 /**
  * RequestMatcherInterface is an interface for strategies to match a Request.
- * RequestMatcherInterface是用于匹配请求的策略的接口
+ * RequestMatcherInterface是用于匹配请求的策略的接口。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  */

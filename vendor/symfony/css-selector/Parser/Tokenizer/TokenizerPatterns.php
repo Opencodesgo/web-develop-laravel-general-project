@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，CssSelector，解析器，编译器，记号赋予器模式
+ * Symfony，Component，CssSelector，解析器，分词器，记号赋予器模式
  */
 
 /*

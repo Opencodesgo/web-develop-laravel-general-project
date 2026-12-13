@@ -82,6 +82,7 @@ abstract class BinaryOperator extends Operator
 
     /**
      * Counts the number of constraint elements.
+	 * 如果$约束需要用大括号包装，则返回true。
      */
     public function count(): int
     {
@@ -96,6 +97,7 @@ abstract class BinaryOperator extends Operator
 
     /**
      * Returns the nested constraints.
+	 * 返回嵌套约束
      */
     final protected function constraints(): array
     {
@@ -104,6 +106,7 @@ abstract class BinaryOperator extends Operator
 
     /**
      * Returns true if the $constraint needs to be wrapped with braces.
+	 * 返回约束的字符串表示形式
      */
     final protected function constraintNeedsParentheses(Constraint $constraint): bool
     {
@@ -114,6 +117,7 @@ abstract class BinaryOperator extends Operator
      * Reduces the sub-expression starting at $this by skipping degenerate
      * sub-expression and returns first descendant constraint that starts
      * a non-reducible sub-expression.
+	 * 通过跳过退化子表达式,并返回开始非可还原子表达式的第一个后代约束,从而减少从$ this开始的子表达式。
      *
      * See Constraint::reduce() for more.
      */
@@ -128,6 +132,7 @@ abstract class BinaryOperator extends Operator
 
     /**
      * Returns string representation of given operand in context of this operator.
+	 * 返回此操作符上下文中给定操作数的字符串表示形式
      *
      * @param Constraint $constraint operand constraint
      * @param int        $position   position of $constraint in this expression

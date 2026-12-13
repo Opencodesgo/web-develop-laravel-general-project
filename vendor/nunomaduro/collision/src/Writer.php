@@ -67,6 +67,7 @@ final class Writer implements WriterContract
     /**
      * Ignores traces where the file string matches one
      * of the provided regex expressions.
+	 * 忽略文件字符串与提供的正则表达式匹配的痕迹
      *
      * @var string[]
      */
@@ -210,12 +211,14 @@ final class Writer implements WriterContract
                 function ($frame) {
                     // If we are in verbose mode, we always
                     // display the full stack trace.
+					// 如果处于详细模式，我们始终会显示完整的堆栈跟踪信息。
                     if ($this->output->getVerbosity() >= OutputInterface::VERBOSITY_VERBOSE) {
                         return true;
                     }
 
                     foreach ($this->ignore as $ignore) {
                         // Ensure paths are linux-style (like the ones on $this->ignore)
+						// 确保路径是linux风格(如$ this - >忽略的)
                         // @phpstan-ignore-next-line
                         $sanitizedPath = (string) str_replace('\\', '/', $frame->getFile());
                         if (preg_match($ignore, $sanitizedPath)) {
@@ -282,6 +285,7 @@ final class Writer implements WriterContract
     /**
      * Renders the editor containing the code that was the
      * origin of the exception.
+	 * 使编辑器包含异常的来源的代码
      */
     protected function renderEditor(Frame $frame): WriterContract
     {
@@ -289,6 +293,7 @@ final class Writer implements WriterContract
             $file = $this->getFileRelativePath((string) $frame->getFile());
 
             // getLine() might return null so cast to int to get 0 instead
+			// getLine()可能返回null,从而将其抛向int以得到0。
             $line = (int) $frame->getLine();
             $this->render('at <fg=green>'.$file.'</>'.':<fg=green>'.$line.'</>');
 

@@ -170,6 +170,7 @@ class ViewExceptionMapper
     {
         // By default, Laravel views get two data keys:
         // __env and app. We try to filter them out.
+		// 默认情况下,Laravel视图得到两个数据键:__env和app。我们试着把它们过滤掉。
         return array_filter($data, function ($value, $key) {
             if ($key === 'app') {
                 return ! $value instanceof Application;

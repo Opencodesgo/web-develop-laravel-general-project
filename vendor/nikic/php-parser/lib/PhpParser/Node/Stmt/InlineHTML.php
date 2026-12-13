@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，InlineHTML
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\Stmt;
@@ -10,6 +14,7 @@ class InlineHTML extends Stmt {
 
     /**
      * Constructs an inline HTML node.
+	 * 构造内联HTML节点
      *
      * @param string $value String
      * @param array<string, mixed> $attributes Additional attributes

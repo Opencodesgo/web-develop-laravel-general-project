@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，测试失败
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -37,6 +42,7 @@ final class TestFailure
 
     /**
      * Returns a description for an exception.
+	 * 返回异常的描述
      */
     public static function exceptionToString(Throwable $e): string
     {
@@ -71,6 +77,7 @@ final class TestFailure
 
     /**
      * Constructs a TestFailure with the given test and exception.
+	 * 用给定的测试和异常构造一个TestFailure
      */
     public function __construct(Test $failedTest, Throwable $t)
     {
@@ -89,6 +96,7 @@ final class TestFailure
 
     /**
      * Returns a short description of the failure.
+	 * 返回故障的简短描述
      */
     public function toString(): string
     {
@@ -101,6 +109,7 @@ final class TestFailure
 
     /**
      * Returns a description for the thrown exception.
+	 * 返回抛出异常的描述
      */
     public function getExceptionAsString(): string
     {
@@ -109,6 +118,7 @@ final class TestFailure
 
     /**
      * Returns the name of the failing test (including data set, if any).
+	 * 返回失败测试的名称（包括数据集，如果有的话）。
      */
     public function getTestName(): string
     {
@@ -117,6 +127,7 @@ final class TestFailure
 
     /**
      * Returns the failing test.
+	 * 返回失败的测试
      *
      * Note: The test object is not set when the test is executed in process
      * isolation.
@@ -130,6 +141,7 @@ final class TestFailure
 
     /**
      * Gets the thrown exception.
+	 * 获取引发的异常
      */
     public function thrownException(): Throwable
     {
@@ -138,6 +150,7 @@ final class TestFailure
 
     /**
      * Returns the exception's message.
+	 * 返回异常消息
      */
     public function exceptionMessage(): string
     {
@@ -147,6 +160,7 @@ final class TestFailure
     /**
      * Returns true if the thrown exception
      * is of type AssertionFailedError.
+	 * 如果抛出的异常类型为 AssertionFailedError，则返回 true。
      */
     public function isFailure(): bool
     {

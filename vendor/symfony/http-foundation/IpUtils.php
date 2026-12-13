@@ -49,7 +49,7 @@ class IpUtils
 
     /**
      * Checks if an IPv4 or IPv6 address is contained in the list of given IPs or subnets.
-	 * 检查给定的ip或子网列表中是否包含IPv4或IPv6地址。
+	 * 检查给定的ip或子网列表中是否包含IPv4或IPv6地址
      *
      * @param string|array $ips List of IPs or subnets (can be a string if only a single one)
      */
@@ -73,6 +73,7 @@ class IpUtils
     /**
      * Compares two IPv4 addresses.
      * In case a subnet is given, it checks if it contains the request IP.
+	 * 比较两个 IPv4 地址。如果提供了子网，则检查该子网是否包含请求 IP。
      *
      * @param string $ip IPv4 address or subnet in CIDR notation
      *
@@ -114,6 +115,7 @@ class IpUtils
     /**
      * Compares two IPv6 addresses.
      * In case a subnet is given, it checks if it contains the request IP.
+	 * 比较两个 IPv6 地址。如果指定了子网，则检查该子网是否包含请求 IP。
      *
      * @author David Soria Parra <dsp at php dot net>
      *
@@ -135,6 +137,7 @@ class IpUtils
         }
 
         // Check to see if we were given a IP4 $requestIp or $ip by mistake
+		// 检查是否错误地给了IP4 $ requesttip或$ip
         if (!filter_var($requestIp, \FILTER_VALIDATE_IP, \FILTER_FLAG_IPV6)) {
             return self::setCacheResult($cacheKey, false);
         }
@@ -252,6 +255,7 @@ class IpUtils
     {
         if (1000 < \count(self::$checkedIps)) {
             // stop memory leak if there are many keys
+			// 如果有很多键，防止内存泄漏。
             self::$checkedIps = \array_slice(self::$checkedIps, 500, null, true);
         }
 

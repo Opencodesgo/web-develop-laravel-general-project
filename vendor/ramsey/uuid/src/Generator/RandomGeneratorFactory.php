@@ -19,7 +19,7 @@ namespace Ramsey\Uuid\Generator;
 
 /**
  * RandomGeneratorFactory retrieves a default random generator, based on the environment
- * RandomGeneratorFactory 根据环境获取一个默认的随机生成器
+ * RandomGeneratorFactory 根据环境获取一个默认的随机生成器。
  */
 class RandomGeneratorFactory
 {

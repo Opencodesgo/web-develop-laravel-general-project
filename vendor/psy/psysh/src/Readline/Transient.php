@@ -142,7 +142,7 @@ class Transient implements Readline
 
     /**
      * Get a STDIN file handle.
-	 * 获取一个STDIN文件句柄。
+	 * 获取一个STDIN文件句柄
      *
      * @throws BreakException if user hits Ctrl+D
      *

@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，ErrorHandler，错误增强器，错误增强接口
+ * Symfony，Component，ErrorHandler，错误增强器，错误增强器接口
  */
 
 /*

@@ -81,6 +81,7 @@ class Restorer
 
     /**
      * Restores all static attributes in user-defined classes from this snapshot.
+	 * 从这个快照中恢复用户定义类中的所有静态属性
      */
     public function restoreStaticAttributes(Snapshot $snapshot): void
     {
@@ -131,6 +132,7 @@ class Restorer
 
     /**
      * Restores a super-global variable array from this snapshot.
+	 * 从这个快照中恢复一个超全局变量数组
      */
     private function restoreSuperGlobalArray(Snapshot $snapshot, string $superGlobalArray): void
     {

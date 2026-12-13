@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Function_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -24,6 +28,7 @@ class Function_ extends Node\Stmt implements FunctionLike {
 
     /**
      * Constructs a function node.
+	 * 构造函数节点
      *
      * @param string|Node\Identifier $name Name
      * @param array{

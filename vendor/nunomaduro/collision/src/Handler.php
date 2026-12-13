@@ -1,6 +1,6 @@
 <?php
 /**
- * NunoMaduro，Collision，处理者
+ * NunoMaduro，Collision，处理程序
  */
 
 declare(strict_types=1);

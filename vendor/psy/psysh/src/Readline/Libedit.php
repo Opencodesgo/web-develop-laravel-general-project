@@ -63,17 +63,21 @@ class Libedit extends GNUReadline
         }
 
         // libedit doesn't seem to support non-unix line separators.
+		// Libedit似乎不支持非unix的行分隔符
         $history = \explode("\n", $history);
 
         // remove history signature if it exists
+		// 如果历史签名存在，请删除它。
         if ($history[0] === '_HiStOrY_V2_') {
             \array_shift($history);
         }
 
         // decode the line
+		// 解码线路
         $history = \array_map([$this, 'parseHistoryLine'], $history);
 
         // filter empty lines & comments
+		// 过滤空行和注释
         return \array_values(\array_filter($history));
     }
 
@@ -86,6 +90,7 @@ class Libedit extends GNUReadline
 
         // Libedit apparently refuses to save history if the history file is not
         // owned by the user, even if it is writable. Warn when this happens.
+		// Libedit 显然会在历史记录文件并非用户所有时拒绝保存历史记录，即使该文件可写也是如此。发生此情况时请发出警告。
         //
         // See https://github.com/bobthecow/psysh/issues/552
         if ($res === false && !$this->hasWarnedOwnership) {
@@ -112,6 +117,7 @@ class Libedit extends GNUReadline
     protected function parseHistoryLine(string $line)
     {
         // empty line, comment or timestamp
+		// 空行、注释或时间戳。
         if (!$line || $line[0] === "\0") {
             return;
         }

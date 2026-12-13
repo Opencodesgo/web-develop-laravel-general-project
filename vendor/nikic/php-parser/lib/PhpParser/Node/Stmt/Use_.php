@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Use_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\Stmt;
@@ -26,6 +30,7 @@ class Use_ extends Stmt {
 
     /**
      * Constructs an alias (use) list node.
+	 * 构造一个别名(使用)列表节点
      *
      * @param UseItem[] $uses Aliases
      * @param Stmt\Use_::TYPE_* $type Type of alias

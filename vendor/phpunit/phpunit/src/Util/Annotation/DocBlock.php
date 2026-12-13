@@ -62,6 +62,7 @@ use Traversable;
  * This is an abstraction around a PHPUnit-specific docBlock,
  * allowing us to ask meaningful questions about a specific
  * reflection symbol.
+ * 这是一个特定的docBlock的抽象,允许我们问一个特定的反射符号的有意义的问题。
  *
  * @internal This class is not covered by the backward compatibility promise for PHPUnit
  */
@@ -200,6 +201,7 @@ final class DocBlock
         ];
 
         // Trim docblock markers, split it into lines and rewind offset to start of docblock
+		// 将docblock标记,将其分割成行和再风偏移到docblock的开始。
         $lines = preg_replace(['#^/\*{2}#', '#\*/$#'], '', preg_split('/\r\n|\r|\n/', $this->docComment));
         $offset -= count($lines);
 
@@ -274,6 +276,7 @@ final class DocBlock
 
     /**
      * Returns the provided data for a method.
+	 * 返回提供的方法的数据
      *
      * @throws Exception
      */
@@ -511,6 +514,7 @@ final class DocBlock
     private static function parseDocBlock(string $docBlock): array
     {
         // Strip away the docblock header and footer to ease parsing of one line annotations
+		// 删除docblock header和footer,以轻松解析一行注释。
         $docBlock    = (string) substr($docBlock, 3, -2);
         $annotations = [];
 

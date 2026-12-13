@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Foreach_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -18,6 +22,7 @@ class Foreach_ extends Node\Stmt {
 
     /**
      * Constructs a foreach node.
+	 * 构造foreach节点
      *
      * @param Node\Expr $expr Expression to iterate
      * @param Node\Expr $valueVar Variable to assign value to

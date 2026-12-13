@@ -50,6 +50,7 @@ class NamespacePass extends CodeCleanerPass
      *
      * Otherwise, apply remembered namespaces to the code until a new namespace
      * is encountered.
+	 * 否则,在遇到新的名称空间之前,将记住的名称空间应用到代码中。
      *
      * @param array $nodes
      *
@@ -70,6 +71,7 @@ class NamespacePass extends CodeCleanerPass
             // even though we really have no way of knowing.
             if ($kind === null || $kind === Namespace_::KIND_SEMICOLON) {
                 // Save the current namespace for open namespaces
+				// 保存开放名称空间的当前名称空间
                 $this->setNamespace($last->name);
             } else {
                 // Clear the current namespace after a braced namespace
@@ -100,6 +102,7 @@ class NamespacePass extends CodeCleanerPass
 	 * PHP-Parser 4.x的向后兼容性。
      *
      * At some point we might want to make the namespace a plain string, to match how Name works?
+	 * 在某个时候,我们可能想要使名称空间为普通的字符串,以匹配名称如何工作?
      */
     protected function getParts(Name $name): array
     {

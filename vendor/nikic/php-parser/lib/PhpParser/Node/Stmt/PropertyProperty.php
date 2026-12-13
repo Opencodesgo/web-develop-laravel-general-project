@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，PropertyProperty
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node\PropertyItem;

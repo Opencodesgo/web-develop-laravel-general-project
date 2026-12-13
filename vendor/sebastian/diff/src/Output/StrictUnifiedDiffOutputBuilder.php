@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * SebastianBergmann，Diff，输出，StrictUnifiedDiffOutputBuilder
+ */
+
 /*
  * This file is part of sebastian/diff.
  *
@@ -28,6 +33,7 @@ use SebastianBergmann\Diff\Differ;
 
 /**
  * Strict Unified diff output builder.
+ * 严格统一的diff输出生成器。
  *
  * Generates (strict) Unified diff's (unidiffs) with hunks.
  */
@@ -168,6 +174,7 @@ final class StrictUnifiedDiffOutputBuilder implements DiffOutputBuilderInterface
         }
 
         // write hunks to output buffer
+		// 将hunks写入输出缓冲区
 
         $cutOff      = max($this->commonLineThreshold, $this->contextLines);
         $hunkCapture = false;
@@ -253,6 +260,7 @@ final class StrictUnifiedDiffOutputBuilder implements DiffOutputBuilderInterface
 
         // we end here when cutoff (commonLineThreshold) was not reached, but we where capturing a hunk,
         // do not render hunk till end automatically because the number of context lines might be less than the commonLineThreshold
+		// 当中断(commonLineThreshold)没有到达时,我们在这里结束,但我们捕获了一个hunk,不要将hunk渲染到最后,因为上下文线的数量可能小于常流道。
 
         $contextStartOffset = $hunkCapture - $this->contextLines < 0
             ? $hunkCapture
@@ -260,6 +268,7 @@ final class StrictUnifiedDiffOutputBuilder implements DiffOutputBuilderInterface
 
         // prevent trying to write out more common lines than there are in the diff _and_
         // do not write more than configured through the context lines
+		// 防止试图写出比在diff _and_中更常见的行,不要写更多的代码,而不是通过上下文行配置。
         $contextEndOffset = min($sameCount, $this->contextLines);
 
         $fromRange -= $sameCount;

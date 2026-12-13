@@ -1,6 +1,6 @@
 <?php
 /**
- * Symfony，Component，Translation，提取器，访问者，抽象文件提取器
+ * Symfony，Component，Translation，提取器，抽象文件提取器
  */
 
 /*

@@ -1,6 +1,6 @@
 <?php
 /**
- * NunoMaduro，Collision，适配器，Laravel，点火解决方案库
+ * NunoMaduro，Collision，适配器，Laravel，Ignition解决方案库
  */
 
 declare(strict_types=1);

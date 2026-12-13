@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，ElseIf_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -12,6 +16,7 @@ class ElseIf_ extends Node\Stmt {
 
     /**
      * Constructs an elseif node.
+	 * 构造一个elseif节点
      *
      * @param Node\Expr $cond Condition
      * @param Node\Stmt[] $stmts Statements

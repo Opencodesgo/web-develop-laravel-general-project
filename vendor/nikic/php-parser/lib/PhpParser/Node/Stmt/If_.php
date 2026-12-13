@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，If_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -16,6 +20,7 @@ class If_ extends Node\Stmt {
 
     /**
      * Constructs an if node.
+	 * 构造if节点
      *
      * @param Node\Expr $cond Condition
      * @param array{

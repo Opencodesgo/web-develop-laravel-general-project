@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，Interface_
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -10,6 +14,7 @@ class Interface_ extends ClassLike {
 
     /**
      * Constructs a class node.
+	 * 构造一个类节点
      *
      * @param string|Node\Identifier $name Name
      * @param array{

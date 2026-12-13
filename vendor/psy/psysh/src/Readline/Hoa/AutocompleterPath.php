@@ -59,6 +59,7 @@ class AutocompleterPath implements Autocompleter
 
     /**
      * Iterator factory. Please, see the self::setIteratorFactory method.
+	 * 迭代器工厂。请参阅self::setIteratorFactory方法。
      */
     protected $_iteratorFactory = null;
 

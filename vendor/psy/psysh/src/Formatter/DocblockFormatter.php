@@ -19,6 +19,7 @@ use Symfony\Component\Console\Formatter\OutputFormatter;
 
 /**
  * A pretty-printer for docblocks.
+ * 为文档块准备的漂亮打印机。
  */
 class DocblockFormatter implements ReflectorFormatter
 {

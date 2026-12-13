@@ -1,4 +1,7 @@
 <?php
+/**
+ * Spatie，Ignition，解决方案，OpenAi，OpenAi解决方案响应
+ */
 
 namespace Spatie\Ignition\Solutions\OpenAi;
 

@@ -29,7 +29,7 @@ final class ConfigureIO
     /**
      * Configures both given input and output with
      * options from the environment.
-	 * 配置给定的输入和输出来自环境的选项。
+	 * 配置给定的输入和输出来自环境的选项
      *
      * @throws \ReflectionException
      */

@@ -54,6 +54,7 @@ EOS;
 if (!\function_exists('Psy\\debug')) {
     /**
      * Invoke a Psy Shell from the current context.
+	 * 从当前上下文中调用Psy Shell。
      *
      * For example:
      *
@@ -102,7 +103,7 @@ if (!\function_exists('Psy\\debug')) {
         $sh->setScopeVariables($vars);
 
         // Show a couple of lines of call context for the debug session.
-        //
+        // 显示调试会话的几行调用上下文
         // @todo come up with a better way of doing this which doesn't involve injecting input :-P
         if ($sh->has('whereami')) {
             $sh->addInput('whereami -n2', true);
@@ -124,9 +125,11 @@ if (!\function_exists('Psy\\info')) {
     /**
      * Get a bunch of debugging info about the current PsySH environment and
      * configuration.
+	 * 获取大量关于当前的 PsySH 环境和配置调试信息。
      *
      * If a Configuration param is passed, that configuration is stored and
      * used for the current shell session, and no debugging info is returned.
+	 * 如果传递了 Configuration 参数，则该配置会被存储并用于当前 shell 会话，且不会返回任何调试信息。
      *
      * @param Configuration|null $config
      *
@@ -185,6 +188,7 @@ if (!\function_exists('Psy\\info')) {
         ];
 
         // Use an explicit, fresh update check here, rather than relying on whatever is in $config.
+		// 在这里使用显式的新鲜更新检查，而不是依赖于$config中的任何内容。
         $checker = new GitHubChecker();
         $updateAvailable = null;
         $latest = null;
@@ -306,6 +310,7 @@ if (!\function_exists('Psy\\info')) {
         ];
 
         // Shenanigans, but totally justified.
+		// 这是恶作剧，但完全合理。
         try {
             if ($shell = Sudo::fetchProperty($config, 'shell')) {
                 $shellClass = \get_class($shell);
@@ -343,6 +348,7 @@ if (!\function_exists('Psy\\info')) {
 if (!\function_exists('Psy\\bin')) {
     /**
      * `psysh` command line executable.
+	 * ‘ psysh ’命令行可执行。
      *
      * @return \Closure
      */
@@ -444,6 +450,7 @@ EOL;
             }
 
             // Handle --version
+			// 处理——版本
             if ($input->getOption('version')) {
                 echo Shell::getVersionHeader($config->useUnicode()).\PHP_EOL;
                 exit(0);
@@ -463,6 +470,7 @@ EOL;
             $shell = new Shell($config);
 
             // Pass additional arguments to Shell as 'includes'
+			// 向Shell传递附加参数为‘includes’
             $shell->setIncludes($input->getArgument('include'));
 
             try {

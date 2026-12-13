@@ -1,7 +1,7 @@
 <?php declare(strict_types=1);
 
 /**
- * PhpParser，节点，模型项目属性
+ * PhpParser，节点，属性项目
  */
 
 namespace PhpParser\Node;

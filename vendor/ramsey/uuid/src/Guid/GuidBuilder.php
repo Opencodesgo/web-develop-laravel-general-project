@@ -27,7 +27,7 @@ use Throwable;
 
 /**
  * GuidBuilder builds instances of Guid
- * GuidBuilder 构建Guid的实例
+ * GuidBuilder 构建Guid的实例。
  *
  * @see Guid
  *
@@ -70,7 +70,7 @@ class GuidBuilder implements UuidBuilderInterface
 
     /**
      * Proxy method to allow injecting a mock for testing
-	 * 代理方法，以允许注入模拟进行测试
+	 * 代理方法，以允许注入模拟进行测试。
      *
      * @pure
      */

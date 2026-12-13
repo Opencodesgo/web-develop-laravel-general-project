@@ -51,6 +51,7 @@ trait LoggerTrait
     /**
      * Runtime errors that do not require immediate action but should typically
      * be logged and monitored.
+	 * 不需要立即采取行动的运行时错误,但通常应该被记录和监视。
      */
     public function error(string|\Stringable $message, array $context = []): void
     {

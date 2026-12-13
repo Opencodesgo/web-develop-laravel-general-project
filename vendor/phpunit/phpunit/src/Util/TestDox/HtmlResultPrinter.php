@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Test Dox，Html结果打印机
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -108,6 +113,7 @@ EOT;
 
     /**
      * Handler for 'start run' event.
+	 * 处理“开始运行”事件
      */
     protected function startRun(): void
     {
@@ -116,6 +122,7 @@ EOT;
 
     /**
      * Handler for 'start class' event.
+	 * “启动类”事件的处理程序
      */
     protected function startClass(string $name): void
     {
@@ -129,6 +136,7 @@ EOT;
 
     /**
      * Handler for 'on test' event.
+	 * 处理“测试”事件的处理程序
      */
     protected function onTest(string $name, bool $success = true): void
     {
@@ -143,6 +151,7 @@ EOT;
 
     /**
      * Handler for 'end class' event.
+	 * “结束类”事件的处理程序
      */
     protected function endClass(string $name): void
     {
@@ -151,6 +160,7 @@ EOT;
 
     /**
      * Handler for 'end run' event.
+	 * 处理“结束运行”事件的处理程序
      */
     protected function endRun(): void
     {

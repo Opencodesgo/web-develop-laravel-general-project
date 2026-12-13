@@ -177,6 +177,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
     /**
      * Creates a pretty printer instance using the given options.
+	 * 使用给定的选项创建漂亮的打印机实例。
      *
      * Supported options:
      *  * PhpVersion $phpVersion: The PHP version to target (default to PHP 7.4). This option
@@ -296,6 +297,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
     /**
      * Pretty prints a file of statements (includes the opening <?php tag if it is required).
+	 * 漂亮的打印文件文件(包括打开< ?php标签)。
      *
      * @param Node[] $stmts Array of statements
      *
@@ -337,10 +339,12 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
     /**
      * Handles (and removes) doc-string-end tokens.
+	 * 处理(和删除)终止标记
      */
     protected function handleMagicTokens(string $str): string {
         if ($this->docStringEndToken !== null) {
             // Replace doc-string-end tokens with nothing or a newline
+			// 不要用任何东西或一条新行替换docto - end token
             $str = str_replace(
                 $this->docStringEndToken . ';' . $this->newline,
                 ';' . $this->newline,
@@ -440,6 +444,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
             ($operatorString === '-' && $printedArg[0] === '-')
         ) {
             // Avoid printing +(+$a) as ++$a and similar.
+			// 避免将+(+$a)打印成++$a或类似的形式
             $printedArg = '(' . $printedArg . ')';
         }
         return $prefix . $operatorString . $printedArg . $suffix;
@@ -511,6 +516,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 	 * Pretty以多行样式打印以逗号分隔的节点列表，包括注释。
      *
      * The result includes a leading newline and one level of indentation (same as pStmts).
+	 * 结果包括一个前导换行符和一级缩进（与pStmts相同）。
      *
      * @param Node[] $nodes Array of Nodes to be printed
      * @param bool $trailingComma Whether to use a trailing comma
@@ -566,6 +572,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
      *
      * The format preservation is best effort. For some changes to the AST the formatting will not
      * be preserved (at least not locally).
+	 * 格式保留只是尽力而为。对于某些 AST 变更，格式将不会被保留（至少本地不会）。
      *
      * In order to use this method a number of prerequisites must be satisfied:
      *  * The startTokenPos and endTokenPos attributes in the lexer must be enabled.
@@ -613,6 +620,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 	 * Pretty打印一个节点。
      *
      * This method also handles formatting preservation for nodes.
+	 * 此方法还处理节点的格式保存。
      *
      * @param Node $node Node to be pretty printed
      * @param int $precedence Precedence of parent operator
@@ -646,6 +654,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
         $fallbackNode = $node;
         if ($node instanceof Expr\New_ && $node->class instanceof Stmt\Class_) {
             // Normalize node structure of anonymous classes
+			// 规范化匿名类的节点结构
             assert($origNode instanceof Expr\New_);
             $node = PrintableNewAnonClassNode::fromNewNode($node);
             $origNode = PrintableNewAnonClassNode::fromNewNode($origNode);
@@ -655,6 +664,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
         // InlineHTML node does not contain closing and opening PHP tags. If the parent formatting
         // is not preserved, then we need to use the fallback code to make sure the tags are
         // printed.
+		// 内联HTML节点不包含PHP的开闭标签。如果父级格式未被保留，我们需要使用备用代码来确保标签能够正确打印。
         if ($node instanceof Stmt\InlineHTML && !$parentFormatPreserved) {
             return $this->pFallback($fallbackNode, $precedence, $lhsPrecedence);
         }
@@ -675,11 +685,13 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
             ) {
                 if ($subNode === $origSubNode) {
                     // Unchanged, can reuse old code
+					// 不变，可以重用旧代码。
                     continue;
                 }
 
                 if (is_array($subNode) && is_array($origSubNode)) {
                     // Array subnode changed, we might be able to reconstruct it
+					// 数组子节点改变了，我们也许能重建它。
                     $listResult = $this->pArray(
                         $subNode, $origSubNode, $pos, $indentAdjustment, $class, $subNodeName,
                         $fixupInfo[$subNodeName] ?? null
@@ -693,6 +705,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 }
 
                 // Check if this is a modifier change
+				// 检查这是否是一个修饰符更改
                 $key = $class . '->' . $subNodeName;
                 if (!isset($this->modifierChangeMap[$key])) {
                     return $this->pFallback($fallbackNode, $precedence, $lhsPrecedence);
@@ -717,6 +730,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 }
 
                 // A node has been inserted, check if we have insertion information for it
+				// 插入一个节点,检查是否有插入信息。
                 $key = $type . '->' . $subNodeName;
                 if (!isset($this->insertionMap[$key])) {
                     return $this->pFallback($fallbackNode, $precedence, $lhsPrecedence);
@@ -732,6 +746,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
                 if (null === $extraLeft && null !== $extraRight) {
                     // If inserting on the right only, skipping whitespace looks better
+					// 如果只插入右边,跳过空格看起来更好。
                     $subStartPos = $this->origTokens->skipRightWhitespace($subStartPos);
                 }
                 $subEndPos = $subStartPos - 1;
@@ -739,12 +754,14 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
             if (null === $subNode) {
                 // A node has been removed, check if we have removal information for it
+				// 一个节点已经被移除，检查我们是否有移除信息。
                 $key = $type . '->' . $subNodeName;
                 if (!isset($this->removalMap[$key])) {
                     return $this->pFallback($fallbackNode, $precedence, $lhsPrecedence);
                 }
 
                 // Adjust positions to account for additional tokens that must be skipped
+				// 调整位置以考虑必须跳过的其他令牌
                 $removalInfo = $this->removalMap[$key];
                 if (isset($removalInfo['left'])) {
                     $subStartPos = $this->origTokens->skipLeft($subStartPos - 1, $removalInfo['left']) + 1;
@@ -765,6 +782,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 // If it's the same node that was previously in this position, it certainly doesn't
                 // need fixup. It's important to check this here, because our fixup checks are more
                 // conservative than strictly necessary.
+				// 如果该节点之前就处于相同位置，则肯定不需要进行修复。此处需要检查这一点，因为我们的修复检查比严格必要的情况更为保守。
                 if (isset($fixupInfo[$subNodeName])
                     && $subNode->getAttribute('origNode') !== $origSubNode
                 ) {
@@ -789,7 +807,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
     /**
      * Perform a format-preserving pretty print of an array.
-	 * 对数组执行保持格式的漂亮打印。
+	 * 对数组执行保持格式的漂亮打印
      *
      * @param Node[] $nodes New nodes
      * @param Node[] $origNodes Original nodes
@@ -831,6 +849,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 // have been added, or the single statement has been removed. This requires the
                 // addition of braces. For now fall back.
                 // TODO: Try to preserve formatting
+				// 这是一个没有括号的单个语句，但可能添加了额外的语句，或者删除了该单个语句。这需要添加括号。目前暂且回退。
                 return null;
             }
         }
@@ -848,6 +867,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
                 if ($origArrItem === null || $arrItem === null) {
                     // We can only handle the case where both are null
+					// 我们只能处理两者都是空的情况
                     if ($origArrItem === $arrItem) {
                         continue;
                     }
@@ -856,6 +876,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
                 if (!$arrItem instanceof Node || !$origArrItem instanceof Node) {
                     // We can only deal with nodes. This can occur for Names, which use string arrays.
+					// 我们只能处理节点。这可能发生在使用字符串数组的name中。
                     return null;
                 }
 
@@ -875,6 +896,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 if ($commentStartPos < $pos) {
                     // Comments may be assigned to multiple nodes if they start at the same position.
                     // Make sure we don't try to print them multiple times.
+					// 如果评论从相同位置开始，可能会被分配到多个节点。请确保我们不会尝试多次打印它们。
                     $commentStartPos = $itemStartPos;
                 }
 
@@ -922,21 +944,25 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 }
 
                 // If we had to remove anything, we have done so now.
+				// 如果我们必须移除什么，我们现在已经这么做了。
                 $skipRemovedNode = false;
             } elseif ($diffType === DiffElem::TYPE_ADD) {
                 if (null === $insertStr) {
                     // We don't have insertion information for this list type
+					// 我们没有这个列表类型的插入信息
                     return null;
                 }
 
                 if (!$arrItem instanceof Node) {
                     // We only support list insertion of nodes.
+					// 我们只支持节点的列表插入
                     return null;
                 }
 
                 // We go multiline if the original code was multiline,
                 // or if it's an array item with a comment above it.
                 // Match always uses multiline formatting.
+				// 如果原始代码是多行的，或者是一个带有上方注释的数组元素，则我们使用多行格式。Match 始终采用多行格式。
                 if ($insertStr === ', ' &&
                     ($this->isMultiline($origNodes) || $arrItem->getComments() ||
                      $parentNodeClass === Expr\Match_::class)
@@ -947,6 +973,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
                 if ($beforeFirstKeepOrReplace) {
                     // Will be inserted at the next "replace" or "keep" element
+					// 会被插入到下一个“replace”或“keep”元素吗
                     $delayedAdd[] = $arrItem;
                     continue;
                 }
@@ -969,6 +996,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
             } elseif ($diffType === DiffElem::TYPE_REMOVE) {
                 if (!$origArrItem instanceof Node) {
                     // We only support removal for nodes
+					// 我们只支持删除节点
                     return null;
                 }
 
@@ -977,6 +1005,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 \assert($itemStartPos >= 0 && $itemEndPos >= 0);
 
                 // Consider comments part of the node.
+				// 考虑节点的注释部分
                 $origComments = $origArrItem->getComments();
                 if ($origComments) {
                     $itemStartPos = $origComments[0]->getStartTokenPos();
@@ -985,12 +1014,14 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 if ($i === 0) {
                     // If we're removing from the start, keep the tokens before the node and drop those after it,
                     // instead of the other way around.
+					// 如果我们从一开始就删除,将标记保存到节点之前,然后删除它,而不是另一种方式。
                     $result .= $this->origTokens->getTokenCode(
                         $pos, $itemStartPos, $indentAdjustment);
                     $skipRemovedNode = true;
                 } else {
                     if ($isStmtList && $this->origTokens->haveTagInRange($pos, $itemStartPos)) {
                         // We'd remove an opening/closing PHP tag.
+						// 我们将删除开始/结束PHP标记。
                         // TODO: Preserve formatting.
                         return null;
                     }
@@ -1055,6 +1086,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
      * Fixups here refer to the addition of extra parentheses, braces or other characters, that
      * are required to preserve program semantics in a certain context (e.g. to maintain precedence
      * or because only certain expressions are allowed in certain places).
+	 * 这里的Fixups指的是添加额外的圆括号、端套或其他字符,这些字符需要在某个上下文中保存程序语义(例如,为了保持优先级,或者因为在某些地方只有某些表达式是允许的)。
      *
      * @param int $fixup Fixup type
      * @param Node $subNode Subnode to print
@@ -1068,6 +1100,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
         switch ($fixup) {
             case self::FIXUP_PREC_LEFT:
                 // We use a conservative approximation where lhsPrecedence == precedence.
+				// 我们使用一个保守的近似,lhsPrecedence = =优先级。
                 if (!$this->origTokens->haveParens($subStartPos, $subEndPos)) {
                     $precedence = $this->precedenceMap[$parentClass][1];
                     return $this->p($subNode, $precedence, $precedence);
@@ -1133,6 +1166,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
         }
 
         // Nothing special to do
+		// 没什么特别的
         return $this->p($subNode);
     }
 
@@ -1163,7 +1197,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
     /**
      * Determines whether the LHS of a call must be wrapped in parenthesis.
-	 * 确定是否必须将调用的LHS包装在括号中。
+	 * 确定是否必须将调用的LHS包装在括号中
      *
      * @param Node $node LHS of a call
      *
@@ -1182,7 +1216,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
     /**
      * Determines whether the LHS of an array/object operation must be wrapped in parentheses.
-	 * 确定是否必须将数组/对象操作的LHS包装在括号中。
+	 * 确定是否必须将数组/对象操作的LHS包装在括号中
      *
      * @param Node $node LHS of dereferencing operation
      *
@@ -1196,7 +1230,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 
     /**
      * Determines whether the LHS of a static operation must be wrapped in parentheses.
-	 * 确定是否必须将静态操作的LHS包装在括号中。
+	 * 确定是否必须将静态操作的LHS包装在括号中
      *
      * @param Node $node LHS of dereferencing operation
      *
@@ -1292,6 +1326,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                     // We require that a newline is present between *every* item. If the formatting
                     // is inconsistent, with only some items having newlines, we don't consider it
                     // as multiline
+					// 我们要求在每个项目之间出现一条新线。如果格式不一致,只有一些有换行的项目,我们不认为它是多行。
                     return false;
                 }
             }
@@ -1306,6 +1341,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 	 * 惰性初始化标签char映射。
      *
      * The label char map determines whether a certain character may occur in a label.
+	 * 标签char映射确定一个字符是否会出现在标签中。
      */
     protected function initializeLabelCharMap(): void {
         if (isset($this->labelCharMap)) {
@@ -1328,6 +1364,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
 	 * 惰性初始化节点列表不同。
      *
      * The node list differ is used to determine differences between two array subnodes.
+	 * 节点列表的差异用于确定两个数组子节点之间的差异。
      */
     protected function initializeNodeListDiffer(): void {
         if (isset($this->nodeListDiffer)) {
@@ -1339,15 +1376,18 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
                 return $a === $b->getAttribute('origNode');
             }
             // Can happen for array destructuring
+			// 数组可破坏情况
             return $a === null && $b === null;
         });
     }
 
     /**
      * Lazily initializes fixup map.
+	 * 延迟初始化固定映射。
      *
      * The fixup map is used to determine whether a certain subnode of a certain node may require
      * some kind of "fixup" operation, e.g. the addition of parenthesis or braces.
+	 * 固定映射用于确定某个节点的某个子节点是否需要某种“fixup”操作,例如添加括号或括号。
      */
     protected function initializeFixupMap(): void {
         if (isset($this->fixupMap)) {
@@ -1438,6 +1478,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
      *
      * The removal map is used to determine which additional tokens should be removed when a
      * certain node is replaced by null.
+	 * 删除映射用于确定当某个节点被null替换时,应该删除哪些额外的令牌。
      */
     protected function initializeRemovalMap(): void {
         if (isset($this->removalMap)) {
@@ -1633,6 +1674,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
             Param::class . '->hooks' => "\n",
 
             // dummy for top-level context
+			// 顶级上下文虚拟器
             'File->stmts' => "\n",
         ];
     }
@@ -1722,6 +1764,7 @@ abstract class PrettyPrinterAbstract implements PrettyPrinter {
         ];
 
         // List of integer subnodes that are not modifiers:
+		// 非修饰符的整数子节点列表：
         // Expr_Include->type
         // Stmt_GroupUse->type
         // Stmt_Use->type

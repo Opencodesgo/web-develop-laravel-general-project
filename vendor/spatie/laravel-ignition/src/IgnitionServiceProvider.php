@@ -263,12 +263,14 @@ class IgnitionServiceProvider extends ServiceProvider
 
         // Reset before executing a queue job to make sure the job's log/query/dump recorders are empty.
         // When using a sync queue this also reports the queued reports from previous exceptions.
+		// 在执行队列工作之前重新设置,以确保工作日志/查询/转储记录器是空的。当使用同步队列时,它还会报告来自先前异常的队列报告。
         $queue->before(function () {
             $this->resetFlareAndLaravelIgnition();
             app(Flare::class)->sendReportsImmediately();
         });
 
         // Send queued reports (and reset) after executing a queue job.
+		// 执行队列作业后,发送排队报告(和重置)。
         $queue->after(function () {
             $this->resetFlareAndLaravelIgnition();
         });

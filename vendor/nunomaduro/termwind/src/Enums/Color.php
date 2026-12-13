@@ -1,4 +1,7 @@
 <?php
+/**
+ * Termwind，组件，Color
+ */
 
 declare(strict_types=1);
 

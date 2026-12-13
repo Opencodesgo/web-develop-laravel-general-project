@@ -75,6 +75,7 @@ class DOMNodeComparator extends ObjectComparator
     /**
      * Returns the normalized, whitespace-cleaned, and indented textual
      * representation of a DOMNode.
+	 * 返回归一化、whitespacclean,并对DOMNode进行缩缩文本表示。
      */
     private function nodeToText(DOMNode $node, bool $canonicalize, bool $ignoreCase): string
     {

@@ -51,6 +51,7 @@ interface MessageInterface
      *
      * The keys represent the header name as it will be sent over the wire, and
      * each value is an array of strings associated with the header.
+	 * 键表示标题的名称,因为它将被发送到线上,每个值是与标题关联的字符串数组。
      *
      *     // Represent the headers as a string
      *     foreach ($message->getHeaders() as $name => $values) {
@@ -75,7 +76,7 @@ interface MessageInterface
 
     /**
      * Checks if a header exists by the given case-insensitive name.
-	 * 根据给定的不区分大小写的名称检查标题是否存在。
+	 * 根据给定的不区分大小写的名称检查标题是否存在
      *
      * @param string $name Case-insensitive header field name.
      * @return bool Returns true if any header names match the given header
@@ -165,6 +166,7 @@ interface MessageInterface
 	 * 返回一个没有指定标头的实例。
      *
      * Header resolution MUST be done without case-sensitivity.
+	 * 必须在没有区分大小写的情况下完成头分辨率。
      *
      * This method MUST be implemented in such a way as to retain the
      * immutability of the message, and MUST return an instance that removes
@@ -177,7 +179,7 @@ interface MessageInterface
 
     /**
      * Gets the body of the message.
-	 * 获取消息的主体。
+	 * 获取消息的主体
      *
      * @return StreamInterface Returns the body as a stream.
      */
@@ -188,6 +190,7 @@ interface MessageInterface
 	 * 返回具有指定消息体的实例。
      *
      * The body MUST be a StreamInterface object.
+	 * 主体必须是一个StreamInterface对象。
      *
      * This method MUST be implemented in such a way as to retain the
      * immutability of the message, and MUST return a new instance that has the

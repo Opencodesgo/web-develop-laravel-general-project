@@ -1,6 +1,6 @@
 <?php
 /**
- * Spatie，Ignition，契约，可扔物品有解决方案吗
+ * Spatie，Ignition，契约，有可投掷的解决方案吗
  */
 
 namespace Spatie\Ignition\Contracts;

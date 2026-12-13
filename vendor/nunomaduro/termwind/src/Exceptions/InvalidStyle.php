@@ -1,4 +1,7 @@
 <?php
+/**
+ * Termwind，异常，颜色未找到
+ */
 
 declare(strict_types=1);
 

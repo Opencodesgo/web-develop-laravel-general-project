@@ -21,7 +21,7 @@ use Ramsey\Uuid\Type\Hexadecimal;
 
 /**
  * A node provider retrieves or generates a node ID
- * 节点提供程序检索或生成节点ID
+ * 节点提供程序检索或生成节点ID。
  */
 interface NodeProviderInterface
 {

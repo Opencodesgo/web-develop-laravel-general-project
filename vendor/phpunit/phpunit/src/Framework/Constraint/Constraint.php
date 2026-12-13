@@ -67,6 +67,7 @@ abstract class Constraint implements Countable, SelfDescribing
 
     /**
      * Counts the number of constraint elements.
+	 * 计算约束元素的数量
      */
     public function count(): int
     {
@@ -85,6 +86,7 @@ abstract class Constraint implements Countable, SelfDescribing
     /**
      * Evaluates the constraint for parameter $other. Returns true if the
      * constraint is met, false otherwise.
+	 * 评估参数 $other 的约束条件。如果满足约束条件则返回 true，否则返回 false。
      *
      * This method can be overridden to implement the evaluation algorithm.
      *
@@ -99,6 +101,7 @@ abstract class Constraint implements Countable, SelfDescribing
 
     /**
      * Throws an exception for the given compared value and test description.
+	 * 对给定的比较值和测试描述抛出一个异常
      *
      * @param mixed  $other       evaluated value or object
      * @param string $description Additional information about the test
@@ -133,6 +136,7 @@ abstract class Constraint implements Countable, SelfDescribing
 
     /**
      * Return additional failure description where needed.
+	 * 在需要的地方返回额外的故障描述。
      *
      * The function can be overridden to provide additional failure
      * information like a diff
@@ -146,6 +150,7 @@ abstract class Constraint implements Countable, SelfDescribing
 
     /**
      * Returns the description of the failure.
+	 * 返回失败的描述。
      *
      * The beginning of failure messages is "Failed asserting that" in most
      * cases. This method should return the second part of that sentence.
@@ -165,6 +170,7 @@ abstract class Constraint implements Countable, SelfDescribing
     /**
      * Returns a custom string representation of the constraint object when it
      * appears in context of an $operator expression.
+	 * 当约束对象出现在 $operator 表达式上下文中时，返回其自定义的字符串表示形式。
      *
      * The purpose of this method is to provide meaningful descriptive string
      * in context of operators such as LogicalNot. Native PHPUnit constraints
@@ -185,6 +191,7 @@ abstract class Constraint implements Countable, SelfDescribing
     /**
      * Returns the description of the failure when this constraint appears in
      * context of an $operator expression.
+	 * 当此约束出现在 $operator 表达式上下文中时，返回失败的描述。
      *
      * The purpose of this method is to provide meaningful failure description
      * in context of operators such as LogicalNot. Native PHPUnit constraints
@@ -213,6 +220,7 @@ abstract class Constraint implements Countable, SelfDescribing
      * Reduces the sub-expression starting at $this by skipping degenerate
      * sub-expression and returns first descendant constraint that starts
      * a non-reducible sub-expression.
+	 * 通过跳过退化子表达式,并返回开始非可还原子表达式的第一个后代约束,从而减少从$ this开始的子表达式。
      *
      * Returns $this for terminal constraints and for operators that start
      * non-reducible sub-expression, or the nearest descendant of $this that

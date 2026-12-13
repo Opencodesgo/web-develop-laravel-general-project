@@ -20,7 +20,7 @@ use Symfony\Component\DependencyInjection\Extension\ExtensionInterface;
 
 /**
  * BundleInterface.
- * 包的接口
+ * 包的接口。
  *
  * @author Fabien Potencier <fabien@symfony.com>
  */

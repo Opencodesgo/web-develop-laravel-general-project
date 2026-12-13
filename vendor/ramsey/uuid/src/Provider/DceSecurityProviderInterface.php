@@ -22,7 +22,7 @@ use Ramsey\Uuid\Type\Integer as IntegerObject;
 
 /**
  * A DCE provider provides access to local domain identifiers for version 2, DCE Security, UUIDs
- * DCE 提供程序提供对版本2、DCE Security、uuid的本地域标识符的访问
+ * DCE 提供程序提供对版本2、DCE Security、uuid的本地域标识符的访问。
  *
  * @see UuidV2
  */

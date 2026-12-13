@@ -104,6 +104,7 @@ HELP
             $traceCount = \count($exception->getTrace());
             $showLines = $count;
             // Show the whole trace if we'd only be hiding a few lines
+			// 如果我们只隐藏几行,就展示整个痕迹。
             if ($traceCount < \max($count * 1.2, $count + 2)) {
                 $showLines = \PHP_INT_MAX;
             }

@@ -87,6 +87,7 @@ class StreamOutput extends Output
 	 * 如果流支持着色，则返回true。
      *
      * Colorization is disabled if not supported by the stream:
+	 * 如果流不支持着色，则禁用：
      *
      * This is tricky on Windows, because Cygwin, Msys2 etc emulate pseudo
      * terminals via named pipes, so we can only check the environment.

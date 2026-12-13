@@ -196,9 +196,10 @@ HELP
 
     /**
      * Write the list items to $output.
-	 * 将列表项写入$output
+	 * 将列表项写入$output。
      *
      * Items are listed one per line, and include the item signature.
+	 * 项目列出一行,并包括项目签名。
      *
      * @param OutputInterface $output
      * @param array           $result List of enumerated items
@@ -247,6 +248,7 @@ HELP
     {
         if (!$input->getArgument('target')) {
             // if no target is passed, there can be no properties or methods
+			// 如果没有目标通过,就不会有任何属性或方法。
             foreach (['properties', 'methods', 'no-inherit'] as $option) {
                 if ($input->getOption($option)) {
                     throw new RuntimeException('--'.$option.' does not make sense without a specified target');
@@ -263,6 +265,7 @@ HELP
             $input->setOption('vars', true);
         } else {
             // if a target is passed, classes, functions, etc don't make sense
+			// 如果一个目标通过了,类,函数,等等都没有意义。
             foreach (['vars', 'globals'] as $option) {
                 if ($input->getOption($option)) {
                     throw new RuntimeException('--'.$option.' does not make sense with a specified target');

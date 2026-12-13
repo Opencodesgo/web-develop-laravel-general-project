@@ -125,6 +125,7 @@ class EditCommand extends Command implements ContextAware
         }
 
         // By default, code that is edited is executed if there was no given input file path
+		// 默认情况下,如果没有给定的输入文件路径,则执行编辑代码。
         return $filePath === null;
     }
 
@@ -138,6 +139,7 @@ class EditCommand extends Command implements ContextAware
     private function extractFilePath(?string $fileArgument = null)
     {
         // If the file argument was a variable, get it from the context
+		// 如果文件参数是一个变量,请从上下文获取它。
         if ($fileArgument !== null &&
             $fileArgument !== '' &&
             $fileArgument[0] === '$') {

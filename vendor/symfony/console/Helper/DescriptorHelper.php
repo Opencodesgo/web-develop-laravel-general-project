@@ -49,7 +49,7 @@ class DescriptorHelper extends Helper
 
     /**
      * Describes an object if supported.
-	 * 描述对象（如果支持）
+	 * 描述对象（如果支持）。
      *
      * Available options are:
      * * format: string, the output format name

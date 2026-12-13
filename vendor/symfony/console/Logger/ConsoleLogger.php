@@ -72,6 +72,7 @@ class ConsoleLogger extends AbstractLogger
         $output = $this->output;
 
         // Write to the error output if necessary and available
+		// 如果必要且可用，则写入错误输出。
         if (self::ERROR === $this->formatLevelMap[$level]) {
             if ($this->output instanceof ConsoleOutputInterface) {
                 $output = $output->getErrorOutput();
@@ -81,6 +82,7 @@ class ConsoleLogger extends AbstractLogger
 
         // the if condition check isn't necessary -- it's the same one that $output will do internally anyway.
         // We only do it for efficiency here as the message formatting is relatively expensive.
+		// 这个 if 条件检查没有必要——反正 $output 内部也会做同样的检查。我们在这里做它只是为了提高效率，因为消息格式化相对开销较大。
         if ($output->getVerbosity() >= $this->verbosityLevelMap[$level]) {
             $output->writeln(\sprintf('<%1$s>[%2$s] %3$s</%1$s>', $this->formatLevelMap[$level], $level, $this->interpolate($message, $context)), $this->verbosityLevelMap[$level]);
         }

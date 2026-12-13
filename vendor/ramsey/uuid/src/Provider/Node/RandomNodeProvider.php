@@ -33,7 +33,7 @@ use const STR_PAD_LEFT;
 
 /**
  * RandomNodeProvider generates a random node ID
- * RandomNodeProvider 生成一个随机节点ID
+ * RandomNodeProvider 生成一个随机节点ID。
  *
  * @link https://www.rfc-editor.org/rfc/rfc9562#section-6.10 RFC 9562, 6.10. UUIDs That Do Not Identify the Host
  */
@@ -48,10 +48,12 @@ class RandomNodeProvider implements NodeProviderInterface
         }
 
         // Split the node bytes for math on 32-bit systems.
+		// 在32位系统上分割节点字节用于数学
         $nodeMsb = substr($nodeBytes, 0, 3);
         $nodeLsb = substr($nodeBytes, 3);
 
         // Set the multicast bit; see RFC 9562, section 6.10.
+		// 设置组播位；参见RFC 9562，章节6.10。
         $nodeMsb = hex2bin(str_pad(dechex(hexdec(bin2hex($nodeMsb)) | 0x010000), 6, '0', STR_PAD_LEFT));
 
         return new Hexadecimal(str_pad(bin2hex($nodeMsb . $nodeLsb), 12, '0', STR_PAD_LEFT));

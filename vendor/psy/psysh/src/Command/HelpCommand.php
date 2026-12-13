@@ -21,9 +21,10 @@ use Symfony\Component\Console\Output\OutputInterface;
 
 /**
  * Help command.
- * 帮助命令
+ * 帮助命令。
  *
  * Lists available commands, and gives command-specific help when asked nicely.
+ * 列出可用的命令,当被询问时,给出命令特定的帮助。
  */
 class HelpCommand extends Command
 {
@@ -64,13 +65,16 @@ class HelpCommand extends Command
     {
         if ($this->command !== null) {
             // help for an individual command
+			// 对个人命令的帮助
             $output->page($this->command->asText());
             $this->command = null;
         } elseif ($name = $input->getArgument('command_name')) {
             // help for an individual command
+			// 对个人命令的帮助
             $output->page($this->getApplication()->get($name)->asText());
         } else {
             // list available commands
+			// 列表可用命令
             $commands = $this->getApplication()->all();
 
             $table = $this->getTable($output);

@@ -1,5 +1,9 @@
 <?php declare(strict_types=1);
 
+/**
+ * PhpParser，节点，Stmt，ClassLike
+ */
+
 namespace PhpParser\Node\Stmt;
 
 use PhpParser\Node;
@@ -57,6 +61,7 @@ abstract class ClassLike extends Node\Stmt {
 
     /**
      * Gets property with the given name defined directly in this class/interface/trait.
+	 * 获取直接在此类/接口/trait中定义的给定名称的属性
      *
      * @param string $name Name of the property
      *
@@ -77,6 +82,7 @@ abstract class ClassLike extends Node\Stmt {
 
     /**
      * Gets all methods defined directly in this class/interface/trait
+	 * 在这个类/接口/特性中直接定义所有的方法
      *
      * @return list<ClassMethod>
      */
@@ -92,6 +98,7 @@ abstract class ClassLike extends Node\Stmt {
 
     /**
      * Gets method with the given name defined directly in this class/interface/trait.
+	 * 通过在这个类/接口/特性中直接定义的给定名称获取方法
      *
      * @param string $name Name of the method (compared case-insensitively)
      *

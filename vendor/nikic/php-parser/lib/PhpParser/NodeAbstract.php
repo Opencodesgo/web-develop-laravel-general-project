@@ -1,7 +1,7 @@
 <?php declare(strict_types=1);
 
 /**
- * PhpParser，结点抽象
+ * PhpParser，节点抽象
  */
 
 namespace PhpParser;
@@ -36,6 +36,7 @@ abstract class NodeAbstract implements Node, \JsonSerializable {
 	 * 获取节点开始所在的行。
      *
      * Requires the 'startLine' attribute to be enabled in the lexer (enabled by default).
+	 * 要求词法分析器中启用‘startLine’属性（默认启用）。
      *
      * @return int Start line (or -1 if not available)
      * @phpstan-return -1|positive-int
@@ -49,6 +50,7 @@ abstract class NodeAbstract implements Node, \JsonSerializable {
 	 * 获取节点结束的行。
      *
      * Requires the 'endLine' attribute to be enabled in the lexer (enabled by default).
+	 * 要求词法分析器中启用‘endLine’属性（默认为启用）。
      *
      * @return int End line (or -1 if not available)
      * @phpstan-return -1|positive-int
@@ -144,6 +146,7 @@ abstract class NodeAbstract implements Node, \JsonSerializable {
 	 * 设置节点的文档注释。
      *
      * This will either replace an existing doc comment or add it to the comments array.
+	 * 这将替换现有的文档注释或将其添加到注释数组中。
      *
      * @param Comment\Doc $docComment Doc comment to set
      */
@@ -152,6 +155,7 @@ abstract class NodeAbstract implements Node, \JsonSerializable {
         for ($i = count($comments) - 1; $i >= 0; $i--) {
             if ($comments[$i] instanceof Comment\Doc) {
                 // Replace existing doc comment.
+				// 替换现有的文档注释
                 $comments[$i] = $docComment;
                 $this->setAttribute('comments', $comments);
                 return;
@@ -159,6 +163,7 @@ abstract class NodeAbstract implements Node, \JsonSerializable {
         }
 
         // Append new doc comment.
+		// 追加新的文档注释
         $comments[] = $docComment;
         $this->setAttribute('comments', $comments);
     }

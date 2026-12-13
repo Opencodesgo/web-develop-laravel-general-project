@@ -22,12 +22,13 @@ use Ramsey\Uuid\Type\Time;
 
 /**
  * A time provider retrieves the current time
- * 时间提供程序检索当前时间
+ * 时间提供程序检索当前时间。
  */
 interface TimeProviderInterface
 {
     /**
      * Returns a time object
+	 * 返回一个时间对象
      */
     public function getTime(): Time;
 }

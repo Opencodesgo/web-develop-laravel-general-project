@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，Util，Test Dox，Cli测试盒打印机
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -42,6 +47,7 @@ class CliTestDoxPrinter extends TestDoxPrinter
 {
     /**
      * The default Testdox left margin for messages is a vertical line.
+	 * 默认的Testdox的消息是一条垂直线
      */
     private const PREFIX_SIMPLE = [
         'default' => '│',
@@ -54,6 +60,7 @@ class CliTestDoxPrinter extends TestDoxPrinter
 
     /**
      * Colored Testdox use box-drawing for a more textured map of the message.
+	 * 彩色的Testdox使用box图来获得更有纹理的消息映射
      */
     private const PREFIX_DECORATED = [
         'default' => '│',
@@ -187,6 +194,7 @@ class CliTestDoxPrinter extends TestDoxPrinter
     protected function writeTestResult(array $prevResult, array $result): void
     {
         // spacer line for new suite headers and after verbose messages
+		// 新套件头和详细消息后的间隔线
         if ($prevResult['testName'] !== '' &&
             (!empty($prevResult['message']) || $prevResult['className'] !== $result['className'])) {
             $this->write(PHP_EOL);

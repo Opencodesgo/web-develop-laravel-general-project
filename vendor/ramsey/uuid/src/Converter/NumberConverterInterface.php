@@ -27,7 +27,7 @@ interface NumberConverterInterface
 {
     /**
      * Converts a hexadecimal number into a string integer representation of the number
-	 * 将十六进制数转换为该数字的字符串整数表示形式
+	 * 将十六进制数转换为该数字的字符串整数表示形式。
      *
      * The integer representation returned is a string representation of the integer to accommodate unsigned integers
      * that are greater than `PHP_INT_MAX`.

@@ -1,4 +1,9 @@
 <?php declare(strict_types=1);
+
+/**
+ * PHPUnit，框架，约束，可否认的包含
+ */
+
 /*
  * This file is part of PHPUnit.
  *
@@ -30,6 +35,7 @@ abstract class TraversableContains extends Constraint
 
     /**
      * Returns a string representation of the constraint.
+	 * 返回约束的字符串表示形式
      *
      * @throws InvalidArgumentException
      */
@@ -40,6 +46,7 @@ abstract class TraversableContains extends Constraint
 
     /**
      * Returns the description of the failure.
+	 * 返回失败的描述。
      *
      * The beginning of failure messages is "Failed asserting that" in most
      * cases. This method should return the second part of that sentence.

@@ -28,6 +28,7 @@ use function trim;
  * Arrays are equal if they contain the same key-value pairs.
  * The order of the keys does not matter.
  * The types of key-value pairs do not matter.
+ * 如果数组中包含相同的键值对,则数组是相等的。钥匙的顺序无关紧要。键值对的类型无关紧要。
  */
 class ArrayComparator extends Comparator
 {

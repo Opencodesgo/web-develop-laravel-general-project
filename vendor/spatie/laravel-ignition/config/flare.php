@@ -1,4 +1,7 @@
 <?php
+/**
+ * Spatie，LaravelIgnition，flare
+ */
 
 use Spatie\FlareClient\FlareMiddleware\AddGitInformation;
 use Spatie\FlareClient\FlareMiddleware\RemoveRequestIp;
@@ -16,10 +19,11 @@ return [
     /*
     |
     |--------------------------------------------------------------------------
-    | Flare API key
+    | Flare API key		Flare API键
     |--------------------------------------------------------------------------
     |
     | Specify Flare's API key below to enable error reporting to the service.
+	| 请指定在下面的Flare的API键,以使错误报告到服务。
     |
     | More info: https://flareapp.io/docs/general/projects
     |
@@ -29,10 +33,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Middleware
+    | Middleware	中间件
     |--------------------------------------------------------------------------
     |
     | These middleware will modify the contents of the report sent to Flare.
+	| 这些中间件将修改发送到信号弹的报告的内容
     |
     */
 
@@ -68,11 +73,12 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Reporting log statements
+    | Reporting log statements	报告日志语句
     |--------------------------------------------------------------------------
     |
     | If this setting is `false` log statements won't be sent as events to Flare,
     | no matter which error level you specified in the Flare log channel.
+	| 如果此设置是“假”日志语句,则不会被发送为事件,无论在耀斑日志通道中指定的错误级别。
     |
     */
 

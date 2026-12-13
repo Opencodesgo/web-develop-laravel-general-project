@@ -33,6 +33,7 @@ class TableCell
         $this->value = $value;
 
         // check option names
+		// 检查选项名称
         if ($diff = array_diff(array_keys($options), array_keys($this->options))) {
             throw new InvalidArgumentException(\sprintf('The TableCell does not support the following options: \'%s\'.', implode('\', \'', $diff)));
         }
@@ -46,6 +47,7 @@ class TableCell
 
     /**
      * Returns the cell value.
+	 * 返回单元格值
      */
     public function __toString(): string
     {

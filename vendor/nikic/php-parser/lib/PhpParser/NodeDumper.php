@@ -291,6 +291,7 @@ class NodeDumper {
     }
 
     // Copied from Error class
+	// 从错误类复制
     private function toColumn(string $code, int $pos): int {
         if ($pos > strlen($code)) {
             throw new \RuntimeException('Invalid position information');

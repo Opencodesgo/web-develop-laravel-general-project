@@ -72,10 +72,12 @@ class AutoCompleter
         $tokens = \token_get_all('<?php '.$line);
 
         // remove whitespaces
+		// 去除空格
         $tokens = \array_filter($tokens, function ($token) {
             return !AbstractMatcher::tokenIs($token, AbstractMatcher::T_WHITESPACE);
         });
         // reset index from 0 to remove missing index number
+		// 重置索引从0到删除丢失的索引号
         $tokens = \array_values($tokens);
 
         $matches = [];
@@ -114,6 +116,7 @@ class AutoCompleter
     {
         // PHP didn't implement the whole readline API when they first switched
         // to libedit. And they still haven't.
+		// 当PHP第一次切换到libedit时,PHP没有实现整个读写API。他们还没有。
         if (\function_exists('readline_callback_handler_remove')) {
             \readline_callback_handler_remove();
         }

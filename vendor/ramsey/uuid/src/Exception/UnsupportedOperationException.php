@@ -21,7 +21,7 @@ use LogicException as PhpLogicException;
 
 /**
  * Thrown to indicate that the requested operation is not supported
- * 抛出以指示不支持所请求的操作
+ * 抛出以指示不支持所请求的操作。
  */
 class UnsupportedOperationException extends PhpLogicException implements UuidExceptionInterface
 {
